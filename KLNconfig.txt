@@ -1,0 +1,35 @@
+###########################
+  DO NOT MODIFY THIS FILE!
+YOU SHOULDN'T EVEN READ IT!
+###########################
+#1                       
+#2    PRESS LEFT CRSR    
+#3      TO CUSTOMIZE     
+#4       THIS PAGE       
+#Timezone1
+#Barounit0
+#GPSHobbs237154.44147645
+#GPSTurnons103
+#LastAPT01ID
+#LastLat44.218399047852
+#LastLon43.088596343994
+#RWYminlength1000
+#RWYsurface1
+#Fuelunit5
+#Primary1
+#RealGPS0
+#Timerstart0
+#Turnanti1
+#HSIinterf1
+#Volume50
+#VNV GS0
+#NAV5RNG6
+#NAV5BRNG5
+#NAV5LNS111
+#NAV5SHOW0002
+#NAV5Clut0
+#NAV5ORIS3
+Ok, here's something
+to keep you entertained:
+Go to the STA 4 page
+and turn the left CRSR on

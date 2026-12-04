@@ -1,0 +1,60 @@
+//Короткая проверка систем
+dr:i:xfo/T134/full_short
+
+//Высотомеры
+dr:d:xfo/T134/TA
+dr:d:xfo/T134/TL
+dr:i:xfo/T134/QNH
+dr:d:xfo/T134/pressureQFE
+dr:i:cust/t134/testnav/bok_on_off
+dr:i:cust/t134/rsbn/LBU_control
+dr:i:cust/t134/rsbn/dataset
+dr:i:cust/t134/test/save_make
+dr:i:cust/t134/test/save_success
+
+dr:i:cust/t134/visual/ak_show
+dr:i:cust/t134/visual/lokator_show
+dr:i:cust/t134/visual/SH_show
+dr:i:cust/t134/visual/modern
+dr:i:cust/t134/visual/kln_show
+dr:i:cust/t134/visual/gns_show
+dr:i:cust/t134/visual/modern_ukv
+dr:i:cust/t134/visual/transas
+dr:i:cust/t134/visual/rdr
+
+-- dr:i:sim/custom/xap/An24_rsbn/channel
+-- dr:i:sim/custom/xap/An24_rsbn/channel1
+-- dr:i:sim/custom/xap/An24_rsbn/channel2
+-- dr:i:sim/custom/xap/An24_rsbn/regim
+-- dr:i:sim/custom/xap/An24_rsbn/azimut24
+-- dr:i:sim/custom/xap/An24_rsbn/orbita
+-- dr:i:sim/custom/xap/An24_rsbn/zpu
+-- dr:i:sim/custom/xap/An24_rsbn/uceli
+-- dr:i:sim/custom/xap/An24_rsbn/dceli
+-- dr:i:sim/custom/xap/An24_gauges/sc_ZK_curse_angleMy
+
+--//Загружать из файла или нет
+--dr:i:xfo/T134/file
+
+cw:Опции экипажа Ту-134
+cbx:LBU automatic control:cust/t134/rsbn/LBU_control
+cbx:Shturman tells you lateral displacement (bokovoe udalenye):cust/t134/testnav/bok_on_off
+cbx:Get values from xfo_config.ini:cust/t134/v1vrv2/file
+cbx:Bez proverki sistem. Polezno pri 2-m i bolee reysah za den:xfo/T134/full_short
+nin:TA(meters ex. 900):xfo/T134/TA
+nin:TL(meters ex. 1500):xfo/T134/TL
+nin:QFE(descend, mmhg):xfo/T134/pressureQFE
+cbx:QNH(QFE comes off):xfo/T134/QNH
+sel:RSBN database:cust/t134/rsbn/dataset:CIS:USSR
+cbx:Save options:cust/t134/test/save_make
+cbx:Save successful?:cust/t134/test/save_success
+
+cw:Оборудование Ту-134
+cbx:TCAS VSI and VBE:cust/t134/visual/modern
+cbx:KLN:cust/t134/visual/kln_show
+cbx:GNS on navigator's side:cust/t134/visual/gns_show
+cbx:Modern COM1:cust/t134/visual/modern_ukv
+cbx:TRANSAS GPS:cust/t134/visual/transas
+cbx:RDR-4B (weather radar on navigator's side):cust/t134/visual/rdr
+cbx:Save options:cust/t134/visual/make_save
+cbx:Save successful?:cust/t134/visual/save_success

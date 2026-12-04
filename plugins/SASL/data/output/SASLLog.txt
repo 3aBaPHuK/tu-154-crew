@@ -1,0 +1,398 @@
+[SCS_TU-134_A_3 INFO]: Initializing...
+[SCS_TU-134_A_3 INFO]: Path to module: D:\X-Plane12/Aircraft/Tupolev/Tu-134A-3_XP12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua
+[SCS_TU-134_A_3 INFO]: Loading module...
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	module
+[SCS_TU-134_A_3 INFO]: [LUA]: including	keyboard_handler
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	ext_2d
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	textureLit
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	clickable
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	nas_1_2D
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	textureRotate
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	textureRotate_CR
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	input_zpu
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	input_dlt_hight
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	input_vertSpd
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	input_feet_m
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	input_nm_km
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	input_gpa_mm
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	electro_syst
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	systems
+[SCS_TU-134_A_3 WARN]: [STACK]:| findCommand : Commands::luaCmdFind: command sim/systems/wipers_1_dn not found
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...4A-3/plugins/SASL/data/modules/Custom Module/systems.lua:132 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <systems>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:560 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:1133 in function <?>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| findCommand : Commands::luaCmdFind: command sim/systems/wipers_1_up not found
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...4A-3/plugins/SASL/data/modules/Custom Module/systems.lua:133 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <systems>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:560 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:1133 in function <?>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	sard_skv
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	gs_syst
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	ag_giro
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	fuel_cons_logic
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	ap
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	fl_control
+[SCS_TU-134_A_3 DEBUG]: [LUA]: "sim/flightmodel/forces/M_aero": Casting float to int
+[SCS_TU-134_A_3 DEBUG]: [LUA]: "sim/flightmodel/forces/M_plug_acf": Casting float to int
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	uvid_prss
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	uvid_alt
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	com_radio
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	com2_radio
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	instruments
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	stabilizer
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	vc_instruments
+[SCS_TU-134_A_3 DEBUG]: [LUA]: "sim/time/zulu_time_sec": Casting float to int
+[SCS_TU-134_A_3 DEBUG]: [LUA]: "sim/time/timer_elapsed_time_sec": Casting float to int
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	gears
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	diss_anu
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	sd_75_panel
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	sd_75
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	payload_balance
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	engn_logic_misc
+[SCS_TU-134_A_3 DEBUG]: [LUA]: "sim/flightmodel/engine/ENGN_N1_": Casting float array element to int array element
+[SCS_TU-134_A_3 DEBUG]: [LUA]: "sim/flightmodel/engine/ENGN_N1_": Casting float array element to int array element
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/engine_sys/left_engn_chips_inoil_lmp> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:458 in function <Cdr_i>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...gins/SASL/data/modules/Custom Module/engn_logic_misc.lua:109 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <engn_logic_misc>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:581 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/engine_sys/right_engn_chips_inoil_lmp> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:458 in function <Cdr_i>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...gins/SASL/data/modules/Custom Module/engn_logic_misc.lua:110 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <engn_logic_misc>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:581 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	iku1
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	ks_8
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	custom_sound
+[SCS_TU-134_A_3 DEBUG]: [LUA]: "sim/operation/sound/inside_ratio": Casting float array element to int array element
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	ANU
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	de_ice
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	light_boards
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/instruments/overforse_lamp> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:458 in function <Cdr_i>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...plugins/SASL/data/modules/Custom Module/light_boards.lua:388 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <light_boards>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:587 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	save_state
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	vent
+[SCS_TU-134_A_3 DEBUG]: [LUA]: "sim/flightmodel/forces/L_gear": Casting float to int
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	rsbn_logic
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	rsbn_new
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/rsbn/channel> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:458 in function <Cdr_i>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/rsbn_new.lua:11 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <rsbn_new>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:591 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/rsbn/rsbn_orbit_selector> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:343 in function <createGlobalPropertyf>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/rsbn_new.lua:30 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <rsbn_new>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:591 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/rsbn/rsbn_targetdistance_selector> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:343 in function <createGlobalPropertyf>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/rsbn_new.lua:31 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <rsbn_new>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:591 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/rsbn/rsbn_zpu_selector> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:343 in function <createGlobalPropertyf>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/rsbn_new.lua:32 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <rsbn_new>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:591 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/rsbn/rsbn_targetangle_selector> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:343 in function <createGlobalPropertyf>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/rsbn_new.lua:33 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <rsbn_new>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:591 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/rsbn/rsbn_azimut_selector> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:343 in function <createGlobalPropertyf>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/rsbn_new.lua:34 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <rsbn_new>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:591 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/rsbn/rsbn_azimut_selector_lock> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/rsbn_new.lua:41 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <rsbn_new>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:591 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/rsbn/rsbn_azimut_selector_lock> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:458 in function <Cdr_i>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/rsbn_new.lua:42 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <rsbn_new>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:591 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/rsbn/rsbn_orbit_selector_lock> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/rsbn_new.lua:43 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <rsbn_new>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:591 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/rsbn/rsbn_zpu_selector_lock> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/rsbn_new.lua:44 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <rsbn_new>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:591 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/rsbn/rsbn_targetangle_selector_lock> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/rsbn_new.lua:45 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <rsbn_new>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:591 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/rsbn/rsbn_targetdistance_selector_lock> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/rsbn_new.lua:46 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <rsbn_new>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:591 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	kkp_tu134
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	msrp_time
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	msrp_panel
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/msrp/lamp_test_msrp> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:343 in function <createGlobalPropertyf>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...3/plugins/SASL/data/modules/Custom Module/msrp_panel.lua:20 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <msrp_panel>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:594 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/msrp/msrp_night_day> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...3/plugins/SASL/data/modules/Custom Module/msrp_panel.lua:53 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <msrp_panel>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:594 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	aircraft_config_2
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	crew_sound
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	takeoff_speeds
+[SCS_TU-134_A_3 DEBUG]: [LUA]: "sim/flightmodel/weight/m_total": Casting float to int
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	vbe_altimeter
+[SCS_TU-134_A_3 WARN]: [STACK]:| findDataRef : DataRefsHandler::luaFindDataRef: <scp/api/ismaster> not found
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:297 in function <globalPropertyf>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...lugins/SASL/data/modules/Custom Module/vbe_altimeter.lua:64 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <vbe_altimeter>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:598 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| findDataRef : DataRefsHandler::luaFindDataRef: <scp/api/hascontrol_1> not found
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:297 in function <globalPropertyf>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...lugins/SASL/data/modules/Custom Module/vbe_altimeter.lua:65 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <vbe_altimeter>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:598 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	needle
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	texture
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	digitstape
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	rectangle_ctr
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	tcas
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	tcas_panel
+[SCS_TU-134_A_3 WARN]: [STACK]:| findDataRef : DataRefsHandler::luaFindDataRef: <scp/api/ismaster> not found
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:297 in function <globalPropertyf>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...gins/SASL/data/modules/Custom Module/tcas/tcas_panel.lua:86 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas_panel>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...-3/plugins/SASL/data/modules/Custom Module/tcas/tcas.lua:7 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| findDataRef : DataRefsHandler::luaFindDataRef: <scp/api/hascontrol_1> not found
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:297 in function <globalPropertyf>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...gins/SASL/data/modules/Custom Module/tcas/tcas_panel.lua:87 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas_panel>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...-3/plugins/SASL/data/modules/Custom Module/tcas/tcas.lua:7 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	tcas_text
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	text_draw
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	rectangle
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	tcas_logic
+[SCS_TU-134_A_3 WARN]: [STACK]:| findDataRef : DataRefsHandler::luaFindDataRef: <sim/operation/failures/rel_g_xpndr> not found
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:390 in function <globalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...gins/SASL/data/modules/Custom Module/tcas/tcas_logic.lua:72 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas_logic>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...-3/plugins/SASL/data/modules/Custom Module/tcas/tcas.lua:15 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 DEBUG]: [LUA]: "cust/t134/tcas/ra_scale_set": Casting float to int
+[SCS_TU-134_A_3 WARN]: [STACK]:| findDataRef : DataRefsHandler::luaFindDataRef: <scp/api/ismaster> not found
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:297 in function <globalPropertyf>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...gins/SASL/data/modules/Custom Module/tcas/tcas_logic.lua:265 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas_logic>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...-3/plugins/SASL/data/modules/Custom Module/tcas/tcas.lua:15 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| findDataRef : DataRefsHandler::luaFindDataRef: <scp/api/hascontrol_1> not found
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:297 in function <globalPropertyf>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...gins/SASL/data/modules/Custom Module/tcas/tcas_logic.lua:266 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas_logic>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...-3/plugins/SASL/data/modules/Custom Module/tcas/tcas.lua:15 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	tcas_draw
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	tcas_gau
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/tcas/tcas_on> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:458 in function <Cdr_i>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...lugins/SASL/data/modules/Custom Module/tcas/tcas_gau.lua:16 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas_gau>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...-3/plugins/SASL/data/modules/Custom Module/tcas/tcas.lua:19 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 DEBUG]: [LUA]: "cust/t134/tcas/ra_scale_set": Casting float to int
+[SCS_TU-134_A_3 WARN]: [STACK]:| findDataRef : DataRefsHandler::luaFindDataRef: <scp/api/ismaster> not found
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:297 in function <globalPropertyf>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...lugins/SASL/data/modules/Custom Module/tcas/tcas_gau.lua:105 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas_gau>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...-3/plugins/SASL/data/modules/Custom Module/tcas/tcas.lua:19 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| findDataRef : DataRefsHandler::luaFindDataRef: <scp/api/hascontrol_1> not found
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:297 in function <globalPropertyf>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...lugins/SASL/data/modules/Custom Module/tcas/tcas_gau.lua:106 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas_gau>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...-3/plugins/SASL/data/modules/Custom Module/tcas/tcas.lua:19 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	fl_text
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	needleLit
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/tcas/tcas_on> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:458 in function <Cdr_i>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...lugins/SASL/data/modules/Custom Module/tcas/tcas_gau.lua:16 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas_gau>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...-3/plugins/SASL/data/modules/Custom Module/tcas/tcas.lua:23 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/tcas/vsi_brt> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:343 in function <createGlobalPropertyf>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:454 in function <Cdref>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...lugins/SASL/data/modules/Custom Module/tcas/tcas_gau.lua:20 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas_gau>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...-3/plugins/SASL/data/modules/Custom Module/tcas/tcas.lua:23 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/tcas_vvi_left> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:343 in function <createGlobalPropertyf>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...lugins/SASL/data/modules/Custom Module/tcas/tcas_gau.lua:26 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas_gau>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...-3/plugins/SASL/data/modules/Custom Module/tcas/tcas.lua:23 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 DEBUG]: [LUA]: "cust/t134/tcas/ra_scale_set": Casting float to int
+[SCS_TU-134_A_3 WARN]: [STACK]:| findDataRef : DataRefsHandler::luaFindDataRef: <scp/api/ismaster> not found
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:297 in function <globalPropertyf>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...lugins/SASL/data/modules/Custom Module/tcas/tcas_gau.lua:105 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas_gau>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...-3/plugins/SASL/data/modules/Custom Module/tcas/tcas.lua:23 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| findDataRef : DataRefsHandler::luaFindDataRef: <scp/api/hascontrol_1> not found
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:297 in function <globalPropertyf>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...lugins/SASL/data/modules/Custom Module/tcas/tcas_gau.lua:106 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas_gau>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...-3/plugins/SASL/data/modules/Custom Module/tcas/tcas.lua:23 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <tcas>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	crew_altimeters
+[SCS_TU-134_A_3 DEBUG]: [LUA]: "cust/t134/vbe/pressure": Casting float to int
+[SCS_TU-134_A_3 DEBUG]: [LUA]: "sim/cockpit2/fuel/fuel_level_indicated_left": Casting float to int
+[SCS_TU-134_A_3 DEBUG]: [LUA]: "cust/t134/instruments/RTSV_10_LH": Casting float to int
+[SCS_TU-134_A_3 DEBUG]: [LUA]: "cust/t134/instruments/RTSV_10_RH": Casting float to int
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	ext
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	bok
+[SCS_TU-134_A_3 DEBUG]: [LUA]: "sim/cockpit2/gauges/indicators/heading_AHARS_deg_mag_pilot": Casting float to int
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	options_save
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	custom_state
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	new_anim
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/rsbn/rsbn_dalnost> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/new_anim.lua:3 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <new_anim>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:609 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/rsbn/rsbn_lamp_red> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/new_anim.lua:4 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <new_anim>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:609 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/rsbn/rsbn_lamp_green> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/new_anim.lua:5 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <new_anim>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:609 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/rsbn/rsbn_kpp_lamp> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/new_anim.lua:6 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <new_anim>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:609 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/msrp/msrp_night_day> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/new_anim.lua:8 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <new_anim>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:609 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <c>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/rsbn/rsbn_channel_selector_2> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:458 in function <Cdr_i>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/new_anim.lua:85 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <new_anim>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:609 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 WARN]: [STACK]:| createDataRef : DataRefsHandler::luaCreateDataRef: <cust/t134/instruments/vor_ils_sp50_selector> already exists
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...raft/Tu-134A-3/plugins/SASL/data/init/initProperties.lua:440 in function <createGlobalPropertyi>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:458 in function <Cdr_i>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...A-3/plugins/SASL/data/modules/Custom Module/new_anim.lua:101 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...2/Aircraft/Tu-134A-3/plugins/SASL/data/init/initMain.lua:262 in function <new_anim>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...12/Aircraft/Tu-134A-3/plugins/SASL/data/modules/main.lua:609 in function <f>
+[SCS_TU-134_A_3 WARN]: [STACK]:| ...
+[SCS_TU-134_A_3 INFO]: [LUA]: loading	xplane_twelwe
+[SCS_TU-134_A_3 DEBUG]: [LUA]: "sim/cockpit2/switches/landing_lights_switch": Casting float array element to int array element
+[SCS_TU-134_A_3 INFO]: Module loaded
+[SCS_TU-134_A_3 INFO]: [LUA]: "options_save"	reading settings
+[SCS_TU-134_A_3 INFO]: [LUA]: "options_save"	LBU	0
+[SCS_TU-134_A_3 INFO]: [LUA]: "options_save"	LD	0
+[SCS_TU-134_A_3 INFO]: [LUA]: "options_save"	VXFO	0
+[SCS_TU-134_A_3 INFO]: [LUA]: "options_save"	RSBN	0
+[SCS_TU-134_A_3 INFO]: [LUA]: "options_save"	settings read successfully
+[SCS_TU-134_A_3 INFO]: [LUA]: "aircraft_config_2"	reading settings
+[SCS_TU-134_A_3 INFO]: [LUA]: "aircraft_config_2"	modern	0
+[SCS_TU-134_A_3 INFO]: [LUA]: "aircraft_config_2"	kln	1
+[SCS_TU-134_A_3 INFO]: [LUA]: "aircraft_config_2"	gns	0
+[SCS_TU-134_A_3 INFO]: [LUA]: "aircraft_config_2"	ukv	0
+[SCS_TU-134_A_3 INFO]: [LUA]: "aircraft_config_2"	transas	0
+[SCS_TU-134_A_3 INFO]: [LUA]: "aircraft_config_2"	rdr	0
+[SCS_TU-134_A_3 INFO]: [LUA]: "aircraft_config_2"	settings read successfully
+[SCS_TU-134_A_3 INFO]: Disabling...
+[SCS_TU-134_A_3 INFO]: SASL plugin stopped...

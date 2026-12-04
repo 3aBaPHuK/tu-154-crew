@@ -1,0 +1,4655 @@
+A
+1000
+ACF_SOUNDS
+#DISABLE_LEGACY_ALERT_SOUNDS
+
+
+#####################
+# THE INSIDE SOUND SPACE
+#####################
+
+    BEGIN_SOUND_SPACE
+	SOUND_INDEX 0
+	BLEND_DEPTH 0.3   #### 0.1
+	AABB  -1.67 -1.0 -24.0 1.72 1.3 5.7
+    END_SOUND_SPACE
+
+
+#####################
+# MIXER SNAPSHOTS
+#####################
+
+ BEGIN_SOUND_ATTACHMENT
+	 SNAPSHOT_NAME /fade_in
+	 EVENT_ALWAYS
+ END_SOUND_ATTACHMENT
+
+ BEGIN_SOUND_ATTACHMENT
+	 SNAPSHOT_NAME /fade_out
+	 EVENT_ALWAYS
+ END_SOUND_ATTACHMENT
+
+
+#####################
+# ENGINE SOUNDS
+#####################
+
+######## LH INN #########
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /engn1
+	VEH_PART engine 0
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[0] > 2
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /engn2
+	VEH_PART engine 0
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[0] > 2
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMEN
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /engn3vzl
+	VEH_PART engine 0
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[0] > 2
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /engnhsound
+	VEH_PART engine 0
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[0] > 2
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /engn31
+	VEH_PART engine 0
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[0] > 2
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+-- BEGIN_SOUND_ATTACHMENT
+	-- EVENT_NAME /OUT_engines/engn31a
+	-- VEH_PART engine 0
+	-- PARAM_DREF_IDX 0
+	-- #EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	-- EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	-- EVENT_START_COND sim/flightmodel2/engines/N1_percent[0] > 2
+	-- EVENT_AUTO_END_FROM_START_COND
+-- END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /reverstrust
+	VEH_PART engine 0
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/cockpit2/engine/actuators/throttle_jet_rev_ratio_all <= 0
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+########## RH INN ##########
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /engn1
+	VEH_PART engine 1
+	PARAM_DREF_IDX 1
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[1] > 2
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /engn2
+	VEH_PART engine 1
+	PARAM_DREF_IDX 1
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[1] > 2
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMEN
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /engn3vzl
+	VEH_PART engine 1
+	PARAM_DREF_IDX 1
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[1] > 2
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /engnhsound (2)
+	VEH_PART engine 1
+	PARAM_DREF_IDX 1
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[1] > 2
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /engn31
+	VEH_PART engine 1
+	PARAM_DREF_IDX 1
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[1] > 2
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /reverstrustRH
+	VEH_PART engine 1
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/cockpit2/engine/actuators/throttle_jet_rev_ratio_all <= 0
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+###### LH out ############
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gpu_run_out_out
+	VEH_PART engine 0
+	EVENT_ALLOWED_FOR_AI
+    PARAM_DREF_IDX 0
+	EVENT_START_COND sim/operation/sound/inside_ratio[0] == 0
+	EVENT_START_COND cust/t134/electro/apu_gpu_sw < 0
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/engn1out
+	VEH_PART engine 0
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[0] > 2
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/engnvzlout
+	VEH_PART engine 0
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[0] > 2
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/engn2out
+	VEH_PART engine 0
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[0] > 2
+	-- EVENT_START_COND sim/graphics/view/pilots_head_psi < 180
+	-- EVENT_START_COND sim/graphics/view/pilots_head_psi > 90
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/engn2outCC
+	VEH_PART engine 0
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[0] > 2
+	EVENT_START_COND sim/graphics/view/pilots_head_psi > 180
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/engn2outBA
+	VEH_PART engine 0
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[0] > 2
+	-- EVENT_START_COND sim/graphics/view/pilots_head_psi < 90
+	-- EVENT_START_COND sim/graphics/view/pilots_head_psi > 0
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/engn3out
+	VEH_PART engine 0
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[0] > 2
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/reversthrustout
+	VEH_PART engine 0
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/cockpit2/engine/actuators/throttle_jet_rev_ratio_all <= 0
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/engStopSaundOut
+	VEH_PART engine 0
+	#PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/flightmodel2/engines/N2_percent[0] < 57
+	EVENT_START_COND DELTA=sim/flightmodel2/engines/N2_percent[0] < -0.01
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/engStopSaundOut
+	VEH_PART engine 1
+	#PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/flightmodel2/engines/N2_percent[1] < 57
+	EVENT_START_COND DELTA=sim/flightmodel2/engines/N2_percent[1] < -0.01
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+####### RH OUT #############
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/engn1out
+	VEH_PART engine 1
+	PARAM_DREF_IDX 1
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[1] > 2
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/engnvzlout
+	VEH_PART engine 1
+	PARAM_DREF_IDX 1
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[1] > 2
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/engn2outAB
+	VEH_PART engine 1
+	PARAM_DREF_IDX 1
+	xpevent_rel_heading -90
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[1] > 2
+	-- EVENT_START_COND sim/graphics/view/pilots_head_psi > -180
+	-- EVENT_START_COND sim/graphics/view/pilots_head_psi < -90
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/engn2outBB
+	VEH_PART engine 1
+	PARAM_DREF_IDX 1
+	xpevent_rel_heading -13
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[1] > 2
+	-- EVENT_START_COND sim/graphics/view/pilots_head_psi > -90
+	-- EVENT_START_COND sim/graphics/view/pilots_head_psi < 0
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/engn3out
+	VEH_PART engine 1
+	PARAM_DREF_IDX 1
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/flightmodel2/engines/N1_percent[1] > 2
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/reversthrustoutRH
+	VEH_PART engine 1
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/cockpit2/engine/actuators/throttle_jet_rev_ratio_all <= 0
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+##### IN COCKPIT events #########
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/swflaps
+	VEH_XYZ 0.3 0.8 -16  #VEH_PART cockpit 0
+	EVENT_CMND_DOWN sim/flight_controls/flaps_down
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/swflaps
+	VEH_XYZ 0.3 0.8 -16  #VEH_PART cockpit 0
+	EVENT_CMND_DOWN sim/flight_controls/flaps_up
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/wind
+	VEH_PART cockpit 0
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/operation/misc/frame_rate_period != 0
+	EVENT_START_COND sim/cockpit2/gauges/indicators/airspeed_kts_pilot > 0
+	EVENT_START_COND cust/t134/instruments/bleed_air_on_off > 0
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/gearmove
+	VEH_XYZ -0.1 -0.8 -15   #VEH_PART cockpit 0
+	PARAM_DREF_IDX 1
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/flightmodel2/gear/deploy_ratio[1] > 0
+	EVENT_START_COND sim/flightmodel2/gear/deploy_ratio[1] < 1
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/gearwind
+	VEH_XYZ -0.1 -0.8 -15   #VEH_PART cockpit 0
+	PARAM_DREF_IDX 1
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/flightmodel2/gear/deploy_ratio[1] > 0
+	EVENT_START_COND sim/flightmodel/position/indicated_airspeed > 110
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/gearmoveup
+	VEH_XYZ -0.1 -0.8 -15 
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND cust/t134/control/gear_dep_ratio_n_up < 0
+	EVENT_START_COND cust/t134/control/gear_dep_ratio_n_up > -1
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/diss
+	VEH_XYZ -0.4 0.4 -15 
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND cust/t134/instruments/diss_sound_handl > 0
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/ksStart
+	VEH_XYZ -0.4 0.4 -16.4
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND cust/t134/navigation/ks_8_sound_handl > 0
+	#EVENT_END_COND cust/t134/navigation/ks_8_sound_handl == 1
+	EVENT_END_COND cust/t134/navigation/ks_8_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/ksAct
+	VEH_XYZ -0.4 0.4 -16.4
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND cust/t134/navigation/ks_8_sound_handl > 0
+	EVENT_END_COND cust/t134/navigation/ks_8_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/ksStop
+	VEH_XYZ -0.4 0.4 -16.4
+	PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND cust/t134/navigation/ks_8_sound_handl_neg < 0
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /apuwor
+	VEH_XYZ -0.4 0.4 5.4
+	PARAM_DREF_IDX 0
+	EVENT_START_COND sim/cockpit2/electrical/APU_N1_percent > 1
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tapu
+	VEH_XYZ -0.4 0.4 5.4
+	PARAM_DREF_IDX 0
+	EVENT_START_COND sim/cockpit2/electrical/APU_N1_percent > 1
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/engnStart
+	VEH_PART engine 0
+	PARAM_DREF_IDX 1
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND cust/t134/engine_sys/starter_left_go == 1
+	EVENT_END_COND cust/t134/engine_sys/starter_left_go == 0
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/stopStart
+	VEH_PART engine 0
+	PARAM_DREF_IDX 1
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND cust/t134/engine_sys/starter_left_stop == 1
+	EVENT_END_COND cust/t134/engine_sys/starter_left_stop == 0
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /starterInn
+	VEH_PART engine 0
+	PARAM_DREF_IDX 1
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND cust/t134/engine_sys/starter_left_go == 1
+	EVENT_END_COND cust/t134/engine_sys/left_N2_percent > 54
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /starterInnStop
+	VEH_PART engine 0
+	PARAM_DREF_IDX 1
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND cust/t134/engine_sys/starter_left_stop == 1
+	EVENT_END_COND cust/t134/engine_sys/starter_left_stop == 0
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/engnStart
+	VEH_PART engine 1
+	PARAM_DREF_IDX 1
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND cust/t134/engine_sys/starter_right_go == 1
+	EVENT_END_COND cust/t134/engine_sys/starter_right_go == 0
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /OUT_engines/stopStart
+	VEH_PART engine 1
+	PARAM_DREF_IDX 1
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND cust/t134/engine_sys/starter_right_stop == 1
+	EVENT_END_COND cust/t134/engine_sys/starter_right_stop == 0
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /starterInn (2)
+	VEH_PART engine 1
+	PARAM_DREF_IDX 1
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND cust/t134/engine_sys/starter_right_go == 1
+	EVENT_END_COND cust/t134/engine_sys/right_N2_percent > 54
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /starterInnStop (2)
+	VEH_PART engine 1
+	PARAM_DREF_IDX 1
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND cust/t134/engine_sys/starter_right_stop == 1
+	EVENT_END_COND cust/t134/engine_sys/starter_right_stop == 0
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /engStopSaundInn
+	VEH_PART engine 0
+	#PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/flightmodel2/engines/N2_percent[0] < 57
+	EVENT_START_COND DELTA=sim/flightmodel2/engines/N2_percent[0] < -0.01
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /engStopSaundInn (2)
+	VEH_PART engine 1
+	#PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/operation/sound/inside_ratio[0] != 0
+	EVENT_START_COND sim/flightmodel2/engines/N2_percent[1] < 57
+	EVENT_START_COND DELTA=sim/flightmodel2/engines/N2_percent[1] < -0.01
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+############################################
+######### MISC ##################### 
+#BEGIN_SOUND_ATTACHMENT
+	#EVENT_NAME /IN_cockpit/lightsoff
+	#VEH_PART cockpit
+	#EVENT_START_COND DELTA=sim/flightmodel2/misc/custom_slider_ratio[20] > 0.1
+	#EVENT_START_COND DELTA=sim/flightmodel2/misc/custom_slider_ratio[21] > 0.1
+	#EVENT_START_COND cust134/lights/fuse_RHlamp_param[4] == 0
+	#EVENT_START_COND cust134/lights/fuse_LHlamp_param[4] == 0
+	#EVENT_START_COND cust134/lights/wings_RHlamp_param[4] == 0
+	#EVENT_START_COND cust134/lights/wings_LHlamp_param[4] == 0
+	#EVENT_AUTO_END_FROM_START_COND
+#END_SOUND_ATTACHMENT
+
+#BEGIN_SOUND_ATTACHMENT
+	#EVENT_NAME /IN_cockpit/parrkB
+	#VEH_PART cockpit
+	##PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/flightmodel/controls/parkbrake == 1
+	#EVENT_AUTO_END_FROM_START_COND
+#END_SOUND_ATTACHMENT
+
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/trimDWN
+	VEH_PART cockpit 0
+	EVENT_CMND_DOWN SCS/t134/commands/ele_trim_nose_up
+END_SOUND_ATTACHMENT
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/trimUp
+	VEH_PART cockpit 0
+	EVENT_CMND_UP SCS/t134/commands/ele_trim_nose_up
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/trimDWN
+	VEH_PART cockpit 0
+	EVENT_CMND_DOWN SCS/t134/commands/ele_trim_nose_dwn
+END_SOUND_ATTACHMENT
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/trimUp
+	VEH_PART cockpit 0
+	EVENT_CMND_UP SCS/t134/commands/ele_trim_nose_dwn
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/touchdwn
+	VEH_PART cockpit 0
+	#PARAM_DREF_IDX 0
+	#EVENT_START_COND sim/time/total_flight_time_sec > 10
+	EVENT_START_COND sim/flightmodel2/gear/tire_vertical_deflection_mtr[1] > 0.01
+	EVENT_END_COND sim/flightmodel2/gear/tire_vertical_deflection_mtr[1] > 0.3
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/touchdwn
+	VEH_PART cockpit 0
+	#PARAM_DREF_IDX 0
+	EVENT_START_COND sim/flightmodel2/gear/tire_vertical_deflection_mtr[2] > 0.01
+	EVENT_END_COND sim/flightmodel2/gear/tire_vertical_deflection_mtr[2] > 0.3
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/gsON
+	#VEH_PART cockpit 0
+	#        выс попер продол
+	VEH_XYZ -0.18299587 -0.8172912 -14.389457
+	#EVENT_START_COND sim/time/total_flight_time_sec > 5
+	EVENT_START_COND cust/t134/hydraulic/brake_gs_pupm_ON == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/spo4
+	#VEH_PART cockpit 0
+	#        выс попер продол
+	VEH_XYZ -2.5 -2.5 -13.7
+	#EVENT_START_COND sim/time/total_flight_time_sec > 5
+	EVENT_START_COND cust/t134/hydraulic/spo_4_ON == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/svkTestSound
+	VEH_PART cockpit 0
+	EVENT_START_COND cust/t134/instruments/test_SVK_flag == 1
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /window_open
+	VEH_PART cockpit 0
+	EVENT_START_COND cust/t134/ventilation/window_cap_0 < 0.09
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /window_open
+	VEH_PART cockpit 0
+	EVENT_START_COND cust/t134/ventilation/window_cap_1 < 0.09
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /115
+	VEH_XYZ 2.0 -3.0 -10.0  #VEH_PART cockpit 0
+	EVENT_START_COND cust/t134/electro/electro_main_network_flag == 1
+	EVENT_START_COND cust/t134/electro/po_500_sw_anim == 1
+	EVENT_END_COND cust/t134/electro/electro_main_network_flag == 0
+END_SOUND_ATTACHMENT
+
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /36V
+	VEH_XYZ -2.0 -3.0 -7.0  #VEH_PART cockpit 0
+	EVENT_START_COND cust/t134/electro/electro_main_network_flag == 1
+	EVENT_START_COND cust/t134/test/pt1500_snd == 1
+    EVENT_END_COND cust/t134/electro/electro_main_network_flag == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /pt_4500
+	VEH_XYZ 0.0 -3.0 7.0  #VEH_PART cockpit 0
+	EVENT_START_COND cust/t134/electro/electro_main_network_flag == 1
+	EVENT_START_COND cust/t134/test/pt4500_snd == 1
+    EVENT_END_COND cust/t134/electro/electro_main_network_flag == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /200с
+	VEH_XYZ 2.0 -3.0 -10.0  #VEH_PART cockpit 0
+	EVENT_START_COND cust/t134/electro/electro_main_network_flag == 1
+	EVENT_START_COND cust/t134/test/pt200c_snd == 1
+	EVENT_END_COND cust/t134/electro/electro_main_network_flag == 0
+END_SOUND_ATTACHMENT
+
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Tu-134 roll_runway
+	VEH_PART cockpit 0
+	EVENT_START_COND sim/flightmodel/forces/L_gear != 0
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /134roll
+	VEH_PART cockpit 0
+	EVENT_START_COND sim/flightmodel/forces/L_gear != 0
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/gpu_run_inn
+	VEH_XYZ 1.0 0.0 -10
+	EVENT_START_COND cust/t134/electro/apu_gpu_sw == -1
+	EVENT_END_COND cust/t134/instruments/anim_parkbrake == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/gpu_run_inn (2)
+	VEH_XYZ 1.0 0.0 -10
+	EVENT_START_COND cust/t134/electro/apu_gpu_sw == -1
+	EVENT_END_COND cust/t134/instruments/anim_parkbrake == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gpu_run_out
+	VEH_XYZ 1.0 0.0 -10
+	EVENT_START_COND cust/t134/electro/apu_gpu_sw == -1
+	EVENT_END_COND cust/t134/instruments/anim_parkbrake == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gpu_run_out (2)
+	VEH_XYZ 1.0 0.0 -10
+	EVENT_START_COND cust/t134/electro/apu_gpu_sw == -1
+	EVENT_END_COND cust/t134/instruments/anim_parkbrake == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cockpit_fan
+	VEH_PART cockpit 0
+	EVENT_START_COND cust/t134/electro/electro_main_network_flag == 1
+	EVENT_START_COND cust/t134/ventilation/vent_1_sw == 1
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cockpit_fan (2)
+	VEH_PART cockpit 0
+	EVENT_START_COND cust/t134/electro/electro_main_network_flag == 1
+	EVENT_START_COND cust/t134/ventilation/vent_2_sw == 1
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cockpit_fan (3)
+	VEH_PART cockpit 0
+	EVENT_START_COND cust/t134/electro/electro_main_network_flag == 1
+	EVENT_START_COND cust/t134/ventilation/vent_3_sw == 1
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/wipers_on
+	VEH_PART cockpit 0
+	EVENT_START_COND cust/t134/electro/electro_main_network_flag == 1
+	EVENT_START_COND sim/cockpit2/switches/wiper_speed > 0
+	EVENT_START_COND sim/cockpit2/switches/wiper_speed < 3
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /IN_cockpit/wipers_fast
+	VEH_PART cockpit 0
+	EVENT_START_COND cust/t134/electro/electro_main_network_flag == 1
+	EVENT_START_COND sim/cockpit2/switches/wiper_speed > 2
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND ABS_DELTA=cust/t134/fmod/fmod_leviy_bort != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust134/lights/cabin_flood_light_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust134/lights/cabin_flood_light_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on4
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/engine_sys/right_start_type_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off4
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/engine_sys/right_start_type_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on4
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/engine_sys/right_start_type_sw == -1
+END_SOUND_ATTACHMENT
+
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND ABS_DELTA=cust/t134/fmod/fmod_praviy_bort != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off2
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust134/lights/cabin_flood_light_sw_2 == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust134/lights/cabin_flood_light_sw_2 == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ 0.0012428318 0.7987619 -16.642792
+	EVENT_START_COND ABS_DELTA=sim/cockpit2/radios/actuators/gps2_power != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND ABS_DELTA=cust/t134/fmod/fmod_overhead_1 != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /flaps
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND ABS_DELTA=sim/cockpit2/controls/flap_ratio != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND ABS_DELTA=sim/cockpit2/switches/navigation_lights_on != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ 0.2771225 1.1337796 -15.620168
+	EVENT_START_COND ABS_DELTA=cust/t134/fmod/fmod_overhead_2 != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ 0.14976195 0.5313687 -15.312072
+	EVENT_START_COND ABS_DELTA=cust/t134/fmod/fmod_apu != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off
+	VEH_XYZ 0.14976195 0.5313687 -15.312072
+	EVENT_START_COND cust/t134/hydraulic/gs_accum_cb == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ 0.14976195 0.5313687 -15.312072
+	EVENT_START_COND cust/t134/hydraulic/gs_accum_cb == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND ABS_DELTA=cust/t134/fmod/fmod_nav_1 != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ -0.05060301 0.1385474 -18.203827
+	EVENT_START_COND ABS_DELTA=cust/t134/fmod/fmod_nav_2 != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal2
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND ABS_DELTA=cust/t134/electro/pt_voltmetr_select != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal1
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND ABS_DELTA=cust/t134/electro/voltmetr_num != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /galet
+	VEH_XYZ 0.28942326 0.2915158 -16.637774
+	EVENT_START_COND ABS_DELTA=cust/t134/fuel_system/fuel_indkr_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /galet
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND cust/t134/rsbn/rsbn_channel_selector_2 == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal5
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND cust/t134/rsbn/rsbn_channel_selector_2 == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal6
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND cust/t134/rsbn/rsbn_channel_selector_2 == 2
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal7
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND cust/t134/rsbn/rsbn_channel_selector_2 == 3
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal5
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND cust/t134/rsbn/rsbn_channel_selector_2 == 4
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /galet
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND cust/t134/rsbn/rsbn_channel_selector_2 == 5
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal6
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND cust/t134/rsbn/rsbn_channel_selector_2 == 6
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal7
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND cust/t134/rsbn/rsbn_channel_selector_2 == 7
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal5
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND cust/t134/rsbn/rsbn_channel_selector_2 == 8
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /galet
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND cust/t134/rsbn/rsbn_channel_selector_2 == 9
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /galet
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND cust/t134/rsbn/rsbn_channel_selector_1 == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal7
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND cust/t134/rsbn/rsbn_channel_selector_1 == 10
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal5
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND cust/t134/rsbn/rsbn_channel_selector_1 == 20
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal6
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND cust/t134/rsbn/rsbn_channel_selector_1 == 30
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /galet
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND cust/t134/rsbn/rsbn_channel_selector_1 == 40
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /galet
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND ABS_DELTA=cust/t134/rsbn/rsbn_mode_selector != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal3
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/navigation/MK_GPK_mode != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ARKgal1
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/adf1_mode != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ARKgal2
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/adf2_mode != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ARKout
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/adf1_left_hundred != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ARKmid
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/adf1_left_tens != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ARKint
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/adf1_left_int != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ARKout
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/adf2_left_hundred != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ARKmid
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/adf2_left_tens != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ARKint
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/adf2_left_int != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ARKout
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/adf1_right_hundred != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ARKmid
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/adf1_right_tens != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ARKint
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/adf1_right_int != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ARKout
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/adf2_right_hundred != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ARKmid
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/adf2_right_tens != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ARKint
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/adf2_right_int != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal3
+	VEH_XYZ -0.018795164 0.4847953 -16.631285
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/route_land_selector != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal4
+	VEH_XYZ -0.018795164 0.4847953 -16.631285
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/vor_ils_sp50_selector != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ARKgal1
+	VEH_XYZ 0.53076404 0.32428733 -16.605408
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/system_temperature_galet != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ 0.53076404 0.32428733 -16.605408
+	EVENT_START_COND ABS_DELTA=cust/t134/rsbn/NKP_copilot != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal2
+	VEH_XYZ -1.0101287 0.31094027 -16.008606
+	EVENT_START_COND ABS_DELTA=cust/t134/radio/spu_mode_lh != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal2
+	VEH_XYZ 0.948196 0.33108592 -16.009882
+	EVENT_START_COND ABS_DELTA=cust/t134/radio/spu_mode_rh != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ARKgal1
+	VEH_XYZ -0.2716699 1.0899833 -15.6703825
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/trspr_misc_mode != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal4
+	VEH_XYZ -0.2716699 1.0899833 -15.6703825
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/trspr_mode_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ARKgal1
+	VEH_XYZ -0.2716699 1.0899833 -15.6703825
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/trspr_1000 != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ARKgal2
+	VEH_XYZ -0.2716699 1.0899833 -15.6703825
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/trspr_100 != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal2
+	VEH_XYZ -0.2716699 1.0899833 -15.6703825
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/trspr_10 != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal1
+	VEH_XYZ -0.2716699 1.0899833 -15.6703825
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/trspr_1 != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K2OUT
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/AoA_test_knob == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K2IN
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/AoA_test_knob == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1IN
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/AoA_test_reset_knob == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1OUT
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/AoA_test_reset_knob == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1IN
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/engine_sys/left_start_knob == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1OUT
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/engine_sys/left_start_knob == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K2IN
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/engine_sys/left_stop_knob == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K2OUT
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/engine_sys/left_stop_knob == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1IN
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/engine_sys/right_stop_knob == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1OUT
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/engine_sys/right_stop_knob == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1IN
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/engine_sys/right_start_knob == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1OUT
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/engine_sys/right_start_knob == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /kpkIN
+	VEH_XYZ -0.52977425 0.5537128 -16.45699
+	EVENT_START_COND cust/t134/flight_insts/LH_arret == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /kpkOUT
+	VEH_XYZ -0.52977425 0.5537128 -16.45699
+	EVENT_START_COND cust/t134/flight_insts/LH_arret == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /knopkaLowIN
+	VEH_XYZ -0.52977425 0.5537128 -16.45699
+	EVENT_START_COND cust/t134/instruments/ra_test_pilot == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /knopkaLowOUT
+	VEH_XYZ -0.52977425 0.5537128 -16.45699
+	EVENT_START_COND cust/t134/instruments/ra_test_pilot == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ApAnuIN
+	VEH_XYZ -0.010850683 0.5400318 -16.554728
+	EVENT_START_COND cust/t134/instruments/ap_anu_knob_anim == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ApAnuOUT
+	VEH_XYZ -0.010850683 0.5400318 -16.554728
+	EVENT_START_COND cust/t134/instruments/ap_anu_knob_anim == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /knopkaHigh
+	VEH_XYZ -0.010850683 0.5400318 -16.554728
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/at_on_anim != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1IN
+	VEH_XYZ -0.010850683 0.5400318 -16.554728
+	EVENT_START_COND cust/t134/engine_sys/it_ctrl_knob_left == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1OUT
+	VEH_XYZ -0.010850683 0.5400318 -16.554728
+	EVENT_START_COND cust/t134/engine_sys/it_ctrl_knob_left == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ECAM_action
+	VEH_XYZ -0.010850683 0.5400318 -16.554728
+	EVENT_START_COND cust/t134/instruments/caution_mdl_btn == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ECAM_otzhal
+	VEH_XYZ -0.010850683 0.5400318 -16.554728
+	EVENT_START_COND cust/t134/instruments/caution_mdl_btn == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1IN
+	VEH_XYZ -0.010850683 0.5400318 -16.554728
+	EVENT_START_COND cust/t134/engine_sys/it_ctrl_knob_right == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1OUT
+	VEH_XYZ -0.010850683 0.5400318 -16.554728
+	EVENT_START_COND cust/t134/engine_sys/it_ctrl_knob_right == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /kpkIN
+	VEH_XYZ 0.51234245 0.5400318 -16.559523
+	EVENT_START_COND cust/t134/flight_insts/RH_arret == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /kpkOUT
+	VEH_XYZ 0.51234245 0.5400318 -16.559523
+	EVENT_START_COND cust/t134/flight_insts/RH_arret == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /knopkaLowOUT
+	VEH_XYZ 0.51234245 0.5400318 -16.559523
+	EVENT_START_COND cust/t134/instruments/ra_test_copilot == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /knopkaLowOUT
+	VEH_XYZ 0.51234245 0.5400318 -16.559523
+	EVENT_START_COND cust/t134/instruments/ra_test_copilot == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1IN
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust/t134/instruments/RTSV_left_test_knob == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1OUT
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust/t134/instruments/RTSV_left_test_knob == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K2IN
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust/t134/instruments/RTSV_right_test_knob == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K2OUT
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust/t134/instruments/RTSV_right_test_knob == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1IN
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust134/lights/lamp_check_knob_RH == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1OUT
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust134/lights/lamp_check_knob_RH == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /kpkOUT
+	VEH_XYZ 0.14976195 0.5313687 -15.312072
+	EVENT_START_COND cust/t134/electro/APU_start_knob_anim == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /kpkIN
+	VEH_XYZ 0.14976195 0.5313687 -15.312072
+	EVENT_START_COND cust/t134/electro/APU_start_knob_anim == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /kpkOUT
+	VEH_XYZ 0.14976195 0.5313687 -15.312072
+	EVENT_START_COND cust/t134/electro/APU_stop_knob_anim == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /kpkIN
+	VEH_XYZ 0.14976195 0.5313687 -15.312072
+	EVENT_START_COND cust/t134/electro/APU_stop_knob_anim == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1OUT
+	VEH_XYZ -0.15282498 0.2734055 -17.500053
+	EVENT_START_COND cust/t134/electro/battery_on_bus_knob == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1IN
+	VEH_XYZ -0.15282498 0.2734055 -17.500053
+	EVENT_START_COND cust/t134/electro/battery_on_bus_knob == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ApAnuIN
+	VEH_XYZ -0.15282498 0.2734055 -17.500053
+	EVENT_START_COND cust/t134/instruments/ap_anu_knob_anim == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ApAnuOUT
+	VEH_XYZ -0.15282498 0.2734055 -17.500053
+	EVENT_START_COND cust/t134/instruments/ap_anu_knob_anim == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /KS8IN
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND cust/t134/navigation/ks_8_fast_adj_knob_anim == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /KS8OUT
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND cust/t134/navigation/ks_8_fast_adj_knob_anim == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1OUT
+	VEH_XYZ -0.29212895 0.97964144 -16.288387
+	EVENT_START_COND cust/t134/instruments/test_SVK_knob == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1IN
+	VEH_XYZ -0.29212895 0.97964144 -16.288387
+	EVENT_START_COND cust/t134/instruments/test_SVK_knob == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K2IN
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND cust/t134/engine_sys/fire_test_lamp == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K2OUT
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND cust/t134/engine_sys/fire_test_lamp == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /kpkIN
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND cust/t134/instruments/ppd_AOA_pilot_heat_test_knob == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /kpkOUT
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND cust/t134/instruments/ppd_AOA_pilot_heat_test_knob == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /kpkIN
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND cust/t134/instruments/ppd_AOA_copilot_heat_test_knob == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /kpkOUT
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND cust/t134/instruments/ppd_AOA_copilot_heat_test_knob == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K2IN
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND cust/t134/hydraulic/brake_gs_accum_charg == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K2OUT
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND cust/t134/hydraulic/brake_gs_accum_charg == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_tumbON
+	VEH_XYZ -0.13122173 0.43873745 -16.557268
+	EVENT_START_COND cust/t134/instruments/at_power == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_tumbOFF
+	VEH_XYZ -0.13122173 0.43873745 -16.557268
+	EVENT_START_COND cust/t134/instruments/at_power == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_tumbON
+	VEH_XYZ -0.13122173 0.43873745 -16.557268
+	EVENT_START_COND cust/t134/instruments/speed_set_pil_copil == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_tumbOFF
+	VEH_XYZ -0.13122173 0.43873745 -16.557268
+	EVENT_START_COND cust/t134/instruments/speed_set_pil_copil == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_tumbON
+	VEH_XYZ 0.2771225 1.1337796 -15.620168
+	EVENT_START_COND cust/t134/instruments/trspr_power_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_tumbOFF
+	VEH_XYZ 0.2771225 1.1337796 -15.620168
+	EVENT_START_COND cust/t134/instruments/trspr_power_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND sim/cockpit2/electrical/battery_on[1] == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND sim/cockpit2/electrical/battery_on[1] == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND sim/cockpit2/electrical/battery_on[0] == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off2
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND sim/cockpit2/electrical/battery_on[0] == 1
+END_SOUND_ATTACHMENT
+
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_malIN
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND cust/t134/instruments/dme_pwr == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_malOUT
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND cust/t134/instruments/dme_pwr == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND cust/t134/ventilation/vent_3_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/ventilation/vent_3_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on3
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND cust/t134/instruments/navigator_windshld_dice == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off3
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND cust/t134/instruments/navigator_windshld_dice == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on3
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND cust/t134/instruments/navigator_windshld_dice == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_tumbON
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND cust/t134/navigation/dg_north_south_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_tumbOFF
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND cust/t134/navigation/dg_north_south_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_tumbON
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND cust/t134/navigation/dg_main_spare_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_tumbOFF
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND cust/t134/navigation/dg_main_spare_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_tumb2
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/navigation/ks_8_zk_correction_anim != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND ABS_DELTA=cust/t134/engine_sys/PRT_LH_cover != 0
+END_SOUND_ATTACHMENT
+
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND ABS_DELTA=cust/t134/engine_sys/PRT_RH_cover != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/anti_skid_sw_cup != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/uvid_feet_cup_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/uvid_left_cup_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND ABS_DELTA=cust/t134/flight_insts/bkk_control_cup != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/uvid_right_cup_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND ABS_DELTA=cust/t134/systems/trim_RV_off_cup != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/booster_cup != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND ABS_DELTA=cust/t134/engine_sys/firewall_left_cup != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND ABS_DELTA=cust/t134/engine_sys/cross_feed_cup != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ -0.007425967 1.1078123 -16.023426
+	EVENT_START_COND ABS_DELTA=cust/t134/engine_sys/firewall_right_cup != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND ABS_DELTA=cust/t134/electro/po_500_pilot_cover != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Cover
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/start_eng_cover_mv > 0.1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /CoverDN
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/start_eng_cover_mv < 0.9
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/gear_warn_off_cup != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cupBigOUT
+	VEH_XYZ 0.14976195 0.5313687 -15.312072
+	EVENT_START_COND cust/t134/electro/APU_main_sw_cup == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cupBigIN
+	VEH_XYZ 0.14976195 0.5313687 -15.312072
+	EVENT_START_COND cust/t134/electro/APU_main_sw_cup == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND ABS_DELTA=cust/t134/electro/battery_cup_1 != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND ABS_DELTA=cust/t134/electro/battery_cup_2 != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ 0.2771225 1.1337796 -15.620168
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/no_bleed_vent_cup != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ 0.2771225 1.1337796 -15.620168
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/APU_bleed_air_cup != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /com
+	VEH_XYZ -0.010850683 0.5400318 -16.554728
+	EVENT_START_COND ABS_DELTA=sim/cockpit/radios/com1_freq_hz != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /com
+	VEH_XYZ -0.010850683 0.5400318 -16.554728
+	EVENT_START_COND ABS_DELTA=sim/cockpit2/radios/actuators/com1_frequency_khz != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /com
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND ABS_DELTA=sim/cockpit2/radios/actuators/nav1_frequency_Mhz != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /com
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND ABS_DELTA=sim/cockpit2/radios/actuators/nav2_frequency_Mhz != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /com
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/nav1_course != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /com
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/nav2_course != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /com
+	VEH_XYZ -0.23017322 0.2064515 -17.518084
+	EVENT_START_COND ABS_DELTA=sim/cockpit/radios/com2_freq_hz != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /krut
+	VEH_XYZ -0.23017322 0.2064515 -17.518084
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/dme_freq_mz_anim != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /krut
+	VEH_XYZ -0.23017322 0.2064515 -17.518084
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/dme_freq_hz_anim != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /krut
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND ABS_DELTA=sim/cockpit2/radios/actuators/nav1_frequency_khz != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /krut
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND ABS_DELTA=sim/cockpit2/radios/actuators/nav2_frequency_khz != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_tumbON
+	VEH_XYZ -0.023871157 0.88161075 -16.449194
+	EVENT_START_COND cust/t134/instruments/ap_hor_chnl_off == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_tumbOFF
+	VEH_XYZ -0.023871157 0.88161075 -16.449194
+	EVENT_START_COND cust/t134/instruments/ap_hor_chnl_off == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_tumbON
+	VEH_XYZ -0.023871157 0.88161075 -16.449194
+	EVENT_START_COND cust/t134/instruments/ap_vert_chnl_off == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_tumbOFF
+	VEH_XYZ -0.023871157 0.88161075 -16.449194
+	EVENT_START_COND cust/t134/instruments/ap_vert_chnl_off == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_tumb2
+	VEH_XYZ -0.023871157 0.88161075 -16.449194
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/ap_zkspvor_mode != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_tumbON
+	VEH_XYZ -0.023871157 0.88161075 -16.449194
+	EVENT_START_COND cust/t134/instruments/ap_onoff == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_tumbOFF
+	VEH_XYZ -0.023871157 0.88161075 -16.449194
+	EVENT_START_COND cust/t134/instruments/ap_onoff == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_mal2
+	VEH_XYZ -0.023871157 0.88161075 -16.449194
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/ap_light_on_off_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_otshelk
+	VEH_XYZ -0.023871157 0.88161075 -16.449194
+	EVENT_START_COND cust/test/ap_vtopil == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_turn
+	VEH_XYZ -0.023871157 0.88161075 -16.449194
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/set_left_right_turn != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_pitch
+	VEH_XYZ -0.023871157 0.88161075 -16.449194
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/vvi_set != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_on
+	VEH_XYZ -0.023871157 0.88161075 -16.449194
+	EVENT_START_COND cust/t134/instruments/ap_on_anim == 1
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_off
+	VEH_XYZ -0.023871157 0.88161075 -16.449194
+	EVENT_START_COND cust/t134/instruments/ap_on_anim == 0
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /knopka
+	VEH_XYZ -0.023871157 0.88161075 -16.449194
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/a_hld_anim != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /knopkaLowIN
+	VEH_XYZ -0.023871157 0.88161075 -16.449194
+	EVENT_START_COND cust/t134/instruments/nav_state_anim == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /knopkaLowOUT
+	VEH_XYZ -0.023871157 0.88161075 -16.449194
+	EVENT_START_COND cust/t134/instruments/nav_state_anim == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /knopkaLowIN
+	VEH_XYZ -0.023871157 0.88161075 -16.449194
+	EVENT_START_COND cust/t134/instruments/gs_state_anim == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /knopkaLowOUT
+	VEH_XYZ -0.023871157 0.88161075 -16.449194
+	EVENT_START_COND cust/t134/instruments/gs_state_anim == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_mal2
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/navigation/adf1_nav1_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_mal2
+	VEH_XYZ -0.17188442 -0.017063344 -18.27453
+	EVENT_START_COND ABS_DELTA=cust/t134/navigation/adf2_nav2_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_malIN
+	VEH_XYZ -0.2962163 -0.12950364 -18.08349
+	EVENT_START_COND cust/t134/radio/spu_net_lh == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_malOUT
+	VEH_XYZ -0.2962163 -0.12950364 -18.08349
+	EVENT_START_COND cust/t134/radio/spu_net_lh == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ -0.23157038 0.014061849 -17.52427
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/cup_uvid_tog_feet != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_malIN
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND cust/t134/instruments/dme_reserv == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_malOUT
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND cust/t134/instruments/dme_reserv == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_malOUT
+	VEH_XYZ -0.2962163 -0.12950364 -18.08349
+	EVENT_START_COND cust/t134/radio/spu_radio_lh == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_malIN
+	VEH_XYZ -0.2962163 -0.12950364 -18.08349
+	EVENT_START_COND cust/t134/radio/spu_radio_lh == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_on
+	VEH_XYZ -0.45373985 0.5806034 -16.413637
+	EVENT_START_COND cust/t134/instruments/sht_b_anim == 1
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_off
+	VEH_XYZ -0.45373985 0.5806034 -16.413637
+	EVENT_START_COND cust/t134/instruments/sht_b_anim == 0
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_malIN
+	VEH_XYZ -0.24082671 1.2161582 -11.997223
+	EVENT_START_COND cust134/lights/pass_light_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_malOUT
+	VEH_XYZ -0.24082671 1.2161582 -11.997223
+	EVENT_START_COND cust134/lights/pass_light_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_on
+	VEH_XYZ 0.38525185 0.58557916 -16.42666
+	EVENT_START_COND cust/t134/instruments/sht_b_anim_2 == 1
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /ap_off
+	VEH_XYZ 0.38525185 0.58557916 -16.42666
+	EVENT_START_COND cust/t134/instruments/sht_b_anim_2 == 0
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /MapAng
+	VEH_XYZ -0.26795322 0.18601592 -17.742685
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/map_angle != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+  EVENT_NAME /gyro2
+  VEH_XYZ -0.3456483 0.59854144 -16.83287  #VEH_PART cockpit 0
+  EVENT_START_COND cust/t134/electro/electro_main_network_flag == 1
+  EVENT_START_COND cust/t134/electro/agd_sw == 1
+  EVENT_END_COND cust/t134/electro/electro_main_network_flag == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_malIN
+	VEH_XYZ 0.948196 0.33108592 -16.009882
+	EVENT_START_COND cust/t134/radio/spu_net_rh == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_malOUT
+	VEH_XYZ 0.948196 0.33108592 -16.009882
+	EVENT_START_COND cust/t134/radio/spu_net_rh == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_malIN
+	VEH_XYZ 0.948196 0.33108592 -16.009882
+	EVENT_START_COND cust/t134/radio/spu_radio_rh == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_malOUT
+	VEH_XYZ 0.948196 0.33108592 -16.009882
+	EVENT_START_COND cust/t134/radio/spu_radio_rh == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /com
+	VEH_XYZ 0.948196 0.33108592 -16.009882
+	EVENT_START_COND ABS_DELTA=cust/t134/radio/spu_volume_rh != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /com
+	VEH_XYZ -1.0101287 0.31094027 -16.008606
+	EVENT_START_COND ABS_DELTA=cust/t134/radio/spu_volume_lh != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_malIN
+	VEH_XYZ -1.0101287 0.31094027 -16.008606
+	EVENT_START_COND cust/t134/radio/spu_net_lh == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_malOUT
+	VEH_XYZ -1.0101287 0.31094027 -16.008606
+	EVENT_START_COND cust/t134/radio/spu_net_lh == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_malIN
+	VEH_XYZ -1.0101287 0.31094027 -16.008606
+	EVENT_START_COND cust/t134/radio/spu_radio_lh == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_malOUT
+	VEH_XYZ -1.0101287 0.31094027 -16.008606
+	EVENT_START_COND cust/t134/radio/spu_radio_lh == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gal2
+	VEH_XYZ -0.2962163 -0.12950364 -18.08349
+	EVENT_START_COND ABS_DELTA=cust/t134/radio/spu_mode_lh != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /com
+	VEH_XYZ -0.2962163 -0.12950364 -18.08349
+	EVENT_START_COND ABS_DELTA=cust/t134/radio/spu_volume_lh != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /RSBN
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND ABS_DELTA=cust/t134/rsbn/rsbn_azimut_set != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /RSBN
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND ABS_DELTA=cust/t134/rsbn/rsbn_orbit_set != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /RSBN
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND ABS_DELTA=cust/t134/rsbn/rsbn_targetdistance_set != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /RSBN
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND ABS_DELTA=cust/t134/rsbn/rsbn_targetangle_selector != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /RSBN
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND ABS_DELTA=cust/t134/rsbn/rsbn_zpu_selector != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /NKP
+	VEH_XYZ -0.49470505 0.34326673 -16.64991
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/nkp_needle != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /NKP
+	VEH_XYZ 0.54706264 0.36490744 -16.654016
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/nkp_needle_copilot != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+  EVENT_NAME /gyro
+  VEH_XYZ -0.5490126 0.49656603 -16.814705  #VEH_PART cockpit 0
+  EVENT_START_COND cust/t134/electro/electro_main_network_flag == 1
+  EVENT_START_COND cust/t134/electro/ag_left_sw == 1
+  EVENT_END_COND cust/t134/electro/electro_main_network_flag == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+  EVENT_NAME /GA
+  VEH_XYZ 0.32966968 -0.55047953 -17.33322  #VEH_PART cockpit 0
+  EVENT_START_COND cust/t134/electro/electro_main_network_flag == 1
+  EVENT_START_COND cust/t134/electro/agd_sw == 1
+  EVENT_START_COND cust/t134/navigation/ks_8_sw == 1
+  EVENT_END_COND cust/t134/electro/electro_main_network_flag == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+  EVENT_NAME /GA
+  VEH_XYZ -0.9210076 -0.1206829 -11.882492  #VEH_PART cockpit 0
+  EVENT_START_COND cust/t134/electro/electro_main_network_flag == 1
+  EVENT_START_COND cust/t134/electro/agd_sw == 1
+  EVENT_START_COND cust/t134/navigation/ks_8_sw == 1
+  EVENT_END_COND cust/t134/electro/electro_main_network_flag == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+  EVENT_NAME /gyro3
+  VEH_XYZ 0.5121053 0.5128104 -16.801414  #VEH_PART cockpit 0
+  EVENT_START_COND cust/t134/electro/electro_main_network_flag == 1
+  EVENT_START_COND cust/t134/electro/pt_1500c_sw == 1
+  EVENT_START_COND cust/t134/electro/ag_right_sw == 1
+  EVENT_END_COND cust/t134/electro/electro_main_network_flag == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+  EVENT_NAME /gyro3
+  VEH_XYZ 0.5121053 0.5128104 -16.801414  #VEH_PART cockpit 0
+  EVENT_START_COND cust/t134/electro/electro_main_network_flag == 1
+  EVENT_START_COND cust/t134/electro/pt_1500c_sw == -1
+  EVENT_START_COND cust/t134/electro/ag_right_sw == 1
+  EVENT_END_COND cust/t134/electro/electro_main_network_flag == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1IN
+	VEH_XYZ -0.28035828 1.0644301 -16.2021
+	EVENT_START_COND cust/t134/engine_sys/left_air_start_knob == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K1OUT
+	VEH_XYZ -0.28035828 1.0644301 -16.2021
+	EVENT_START_COND cust/t134/engine_sys/left_air_start_knob == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K2OUT
+	VEH_XYZ -0.28035828 1.0644301 -16.2021
+	EVENT_START_COND cust/t134/engine_sys/right_air_start_knob == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /K2IN
+	VEH_XYZ -0.28035828 1.0644301 -16.2021
+	EVENT_START_COND cust/t134/engine_sys/right_air_start_knob == 1
+END_SOUND_ATTACHMENT
+
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /RDR
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND ABS_DELTA=custom/rdr4b/mode != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /RDR
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND ABS_DELTA=custom/rdr4b/range != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Pedali
+	VEH_XYZ -0.5631716 0.08969259 -16.721321
+	EVENT_START_COND cust/t134/instruments/yoke_hdng_rat == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Pedali
+	VEH_XYZ -0.5631716 0.08969259 -16.721321
+	EVENT_START_COND cust/t134/instruments/yoke_hdng_rat == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Dvizh
+	VEH_XYZ -0.5631716 0.08969259 -16.721321
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/yoke_hdng_rat != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Pedali
+	VEH_XYZ 0.5506903 0.08969259 -16.721321
+	EVENT_START_COND cust/t134/instruments/yoke_hdng_rat == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Pedali
+	VEH_XYZ 0.5506903 0.08969259 -16.721321
+	EVENT_START_COND cust/t134/instruments/yoke_hdng_rat == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Dvizh
+	VEH_XYZ 0.5506903 0.08969259 -16.721321
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/yoke_hdng_rat != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Dvizh
+	VEH_XYZ 0.948196 0.33108592 -16.009882
+	EVENT_START_COND ABS_DELTA=cust/test/rud_l != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Dvizh
+	VEH_XYZ 0.948196 0.33108592 -16.009882
+	EVENT_START_COND ABS_DELTA=cust/test/rud_r != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Dvizh
+	VEH_XYZ -0.948196 0.33108592 -16.009882
+	EVENT_START_COND ABS_DELTA=cust/test/rud_l != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Dvizh
+	VEH_XYZ -0.948196 0.33108592 -16.009882
+	EVENT_START_COND ABS_DELTA=cust/test/rud_r != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Yoke2
+	VEH_XYZ -0.948196 0.33108592 -16.009882
+	EVENT_START_COND cust/test/rud_r == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Yoke2
+	VEH_XYZ -0.948196 0.33108592 -16.009882
+	EVENT_START_COND cust/test/rud_l == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Yoke2
+	VEH_XYZ 0.948196 0.33108592 -16.009882
+	EVENT_START_COND cust/test/rud_r == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Yoke2
+	VEH_XYZ 0.948196 0.33108592 -16.009882
+	EVENT_START_COND cust/test/rud_l == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Yoke2
+	VEH_XYZ -0.948196 0.33108592 -16.009882
+	EVENT_START_COND cust/test/rud_r == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Yoke2
+	VEH_XYZ -0.948196 0.33108592 -16.009882
+	EVENT_START_COND cust/test/rud_l == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Yoke2
+	VEH_XYZ 0.948196 0.33108592 -16.009882
+	EVENT_START_COND cust/test/rud_r == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Yoke2
+	VEH_XYZ 0.948196 0.33108592 -16.009882
+	EVENT_START_COND cust/test/rud_l == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Yoke
+	VEH_XYZ -0.45373985 0.5806034 -16.413637
+	EVENT_START_COND cust/t134/instruments/yoke_ptch_rat == -1
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Yoke
+	VEH_XYZ 0.45373985 0.5806034 -16.413637
+	EVENT_START_COND cust/t134/instruments/yoke_ptch_rat == -1
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Yoke
+	VEH_XYZ -0.45373985 0.5806034 -16.413637
+	EVENT_START_COND cust/t134/instruments/yoke_ptch_rat == 1
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Yoke
+	VEH_XYZ 0.45373985 0.5806034 -16.413637
+	EVENT_START_COND cust/t134/instruments/yoke_ptch_rat == 1
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Dvizh
+	VEH_XYZ -0.45373985 0.5806034 -16.413637
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/yoke_ptch_rat != 0
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Dvizh
+	VEH_XYZ 0.45373985 0.5806034 -16.413637
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/yoke_ptch_rat != 0
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Yoke2
+	VEH_XYZ -0.45373985 0.5806034 -16.413637
+	EVENT_START_COND cust/t134/instruments/yoke_rll_rat == -1
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Yoke2
+	VEH_XYZ 0.45373985 0.5806034 -16.413637
+	EVENT_START_COND cust/t134/instruments/yoke_rll_rat == -1
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Yoke2
+	VEH_XYZ -0.45373985 0.5806034 -16.413637
+	EVENT_START_COND cust/t134/instruments/yoke_rll_rat == 1
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Yoke2
+	VEH_XYZ 0.45373985 0.5806034 -16.413637
+	EVENT_START_COND cust/t134/instruments/yoke_rll_rat == 1
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Dvizh
+	VEH_XYZ -0.45373985 0.5806034 -16.413637
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/yoke_rll_rat != 0
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Dvizh
+	VEH_XYZ 0.45373985 0.5806034 -16.413637
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/yoke_rll_rat != 0
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+  EVENT_NAME /AChASS
+  PARAM_DREF_IDX 0
+  VEH_XYZ -0.26530248 0.15533379 -18.159157
+  EVENT_START_COND sim/time/total_flight_time_sec > 2
+  EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+  EVENT_NAME /AChASS
+  PARAM_DREF_IDX 0
+  VEH_XYZ 0.18849881 0.6677543 -16.672018
+  EVENT_START_COND sim/time/total_flight_time_sec > 2
+  EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Flaps0-10
+	#        выс попер продол
+	VEH_XYZ -4.2432327 -0.93563545 2.424327
+	#EVENT_START_COND sim/time/total_flight_time_sec > 5
+	EVENT_START_COND sim/cockpit2/controls/flap_ratio > 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Flaps10-20
+	#        выс попер продол
+	VEH_XYZ -4.2432327 -0.93563545 2.424327
+	#EVENT_START_COND sim/time/total_flight_time_sec > 5
+	EVENT_START_COND sim/cockpit2/controls/flap_ratio > 0.33333334
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Flaps20-30
+	#        выс попер продол
+	VEH_XYZ -4.2432327 -0.93563545 2.424327
+	#EVENT_START_COND sim/time/total_flight_time_sec > 5
+	EVENT_START_COND sim/cockpit2/controls/flap_ratio > 0.6666667
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Flaps20-30
+	#        выс попер продол
+	VEH_XYZ -4.2432327 -0.93563545 2.424327
+	#EVENT_START_COND sim/time/total_flight_time_sec > 5
+	EVENT_START_COND sim/cockpit2/controls/flap_ratio < 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Flaps20-30
+	#        выс попер продол
+	VEH_XYZ -4.2432327 -0.93563545 2.424327
+	#EVENT_START_COND sim/time/total_flight_time_sec > 5
+	EVENT_START_COND sim/cockpit2/controls/flap_ratio < 0.6666667
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Flaps10-20
+	#        выс попер продол
+	VEH_XYZ -4.2432327 -0.93563545 2.424327
+	#EVENT_START_COND sim/time/total_flight_time_sec > 5
+	EVENT_START_COND sim/cockpit2/controls/flap_ratio < 0.33333334
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Flaps0-10
+	#        выс попер продол
+	VEH_XYZ 4.2432327 -0.93563545 2.424327
+	#EVENT_START_COND sim/time/total_flight_time_sec > 5
+	EVENT_START_COND sim/cockpit2/controls/flap_ratio > 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Flaps10-20
+	#        выс попер продол
+	VEH_XYZ 4.2432327 -0.93563545 2.424327
+	#EVENT_START_COND sim/time/total_flight_time_sec > 5
+	EVENT_START_COND sim/cockpit2/controls/flap_ratio > 0.33333334
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Flaps20-30
+	#        выс попер продол
+	VEH_XYZ 4.2432327 -0.93563545 2.424327
+	#EVENT_START_COND sim/time/total_flight_time_sec > 5
+	EVENT_START_COND sim/cockpit2/controls/flap_ratio > 0.6666667
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Flaps20-30
+	#        выс попер продол
+	VEH_XYZ 4.2432327 -0.93563545 2.424327
+	#EVENT_START_COND sim/time/total_flight_time_sec > 5
+	EVENT_START_COND sim/cockpit2/controls/flap_ratio < 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Flaps20-30
+	#        выс попер продол
+	VEH_XYZ 4.2432327 -0.93563545 2.424327
+	#EVENT_START_COND sim/time/total_flight_time_sec > 5
+	EVENT_START_COND sim/cockpit2/controls/flap_ratio < 0.6666667
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Flaps10-20
+	#        выс попер продол
+	VEH_XYZ 4.2432327 -0.93563545 2.424327
+	#EVENT_START_COND sim/time/total_flight_time_sec > 5
+	EVENT_START_COND sim/cockpit2/controls/flap_ratio < 0.33333334
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /kpkIN
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND cust/t134/msrp/lamp_test_msrp == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /kpkOUT
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND cust/t134/msrp/lamp_test_msrp == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_mal2
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND cust/t134/msrp/msrp_night_day == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_mal2
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND cust/t134/msrp/msrp_night_day == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_mal2
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND cust/t134/msrp_msrp_mlp_2 == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_mal2
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND cust/t134/msrp_msrp_mlp_2 == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_mal2
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND cust/t134/msrp_msrp_mlp_1 == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_mal2
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND cust/t134/msrp_msrp_mlp_1 == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND cust/t134/instruments/MSRP_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND cust/t134/instruments/MSRP_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off2
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND cust/t134/msrp/mars_on == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ 0.0069555505 0.1385474 -17.329275
+	EVENT_START_COND cust/t134/msrp/mars_on == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /RUDOUT
+	VEH_XYZ -1.0101287 0.31094027 -16.008606
+	EVENT_START_COND cust/t134/engine_sys/engn_cutoff_left == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /RUDIN
+	VEH_XYZ -1.0101287 0.31094027 -16.008606
+	EVENT_START_COND cust/t134/engine_sys/engn_cutoff_left == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /RUDOUT
+	VEH_XYZ -1.0101287 0.31094027 -16.008606
+	EVENT_START_COND cust/t134/engine_sys/engn_cutoff_right == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /RUDIN
+	VEH_XYZ -1.0101287 0.31094027 -16.008606
+	EVENT_START_COND cust/t134/engine_sys/engn_cutoff_right == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /STOPOR
+	VEH_XYZ -1.0101287 0.31094027 -16.008606
+	EVENT_START_COND cust/t134/instruments/ailstopper == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /STOPOR
+	VEH_XYZ -1.0101287 0.31094027 -16.008606
+	EVENT_START_COND cust/t134/instruments/ailstopper == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /krivoy_rog_Sunboy_Prorock
+	VEH_XYZ -0.9269698 0.08389055 4.8486133
+	EVENT_START_COND cust/t134/int/smiv_1 == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Fekalis
+	VEH_XYZ -0.9269698 0.08389055 4.8486133
+	EVENT_START_COND ABS_DELTA=cust/t134/int/smiv_1 != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /kpkOUT
+	VEH_XYZ -0.2805056 0.2582173 -17.646492
+	EVENT_START_COND cust/t134/instruments/SAU_on_knob == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /kpkIN
+	VEH_XYZ -0.2805056 0.2582173 -17.646492
+	EVENT_START_COND cust/t134/instruments/SAU_on_knob == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off3
+	VEH_XYZ -0.030062204 0.94870204 -15.196879
+	EVENT_START_COND cust/t134/electro/pt200c_agleft == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on3
+	VEH_XYZ -0.030062204 0.94870204 -15.196879
+	EVENT_START_COND cust/t134/electro/pt200c_agleft == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off4
+	VEH_XYZ -0.030062204 0.94870204 -15.196879
+	EVENT_START_COND cust/t134/electro/pt200c_agd == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on4
+	VEH_XYZ -0.030062204 0.94870204 -15.196879
+	EVENT_START_COND cust/t134/electro/pt200c_agd == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off5
+	VEH_XYZ 0.017221127 0.5599882 -15.263542
+	EVENT_START_COND cust/t134/engine_sys/iv_50_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on5
+	VEH_XYZ 0.017221127 0.5599882 -15.263542
+	EVENT_START_COND cust/t134/engine_sys/iv_50_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /knopkaOUT
+	VEH_XYZ 0.017221127 0.5599882 -15.263542
+	EVENT_START_COND cust/t134/engine_sys/iv_50_test_knob == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /knopka
+	VEH_XYZ 0.017221127 0.5599882 -15.263542
+	EVENT_START_COND cust/t134/engine_sys/iv_50_test_knob == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on3
+	VEH_XYZ 0.14976195 0.5313687 -15.312072
+	EVENT_START_COND cust/t134/electro/APU_startup_coolspool == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off3
+	VEH_XYZ 0.14976195 0.5313687 -15.312072
+	EVENT_START_COND cust/t134/electro/APU_startup_coolspool == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ 0.14976195 0.5313687 -15.312072
+	EVENT_START_COND cust/t134/electro/APU_main_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off2
+	VEH_XYZ 0.14976195 0.5313687 -15.312072
+	EVENT_START_COND cust/t134/electro/APU_main_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ 0.14976195 0.5313687 -15.312072
+	EVENT_START_COND cust/t134/electro/APU_bleed_air_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off6
+	VEH_XYZ 0.14976195 0.5313687 -15.312072
+	EVENT_START_COND cust/t134/electro/APU_bleed_air_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gear
+	VEH_XYZ 0.08021247 1.0094441 -16.26554
+	EVENT_START_COND ABS_DELTA=cust/t134/control/gear_hdl_pos != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gear
+	VEH_XYZ -0.95948803 0.39610097 -16.14358
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/intcr_on != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gd
+	VEH_XYZ 0.914304 0.4453796 -16.243519
+	EVENT_START_COND cust/t134/controls/stab_set == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gd
+	VEH_XYZ 0.914304 0.4453796 -16.243519
+	EVENT_START_COND cust/t134/controls/stab_set == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /gd
+	VEH_XYZ 0.914304 0.4453796 -16.243519
+	EVENT_START_COND cust/t134/controls/stab_set == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.9101057 0.5714872 -15.871792
+	EVENT_START_COND ABS_DELTA=cust134/lights/center_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.9101057 0.5714872 -15.871792
+	EVENT_START_COND ABS_DELTA=cust134/lights/instr_lights_cap_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.9101057 0.5714872 -15.871792
+	EVENT_START_COND ABS_DELTA=cust134/lights/console_light_brt_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.9101057 0.5714872 -15.871792
+	EVENT_START_COND ABS_DELTA=cust134/lights/left_panel_light_brt_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.9101057 0.5638879 -15.902327
+	EVENT_START_COND ABS_DELTA=cust134/lights/instr_lights_copil_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.9101057 0.5638879 -15.902327
+	EVENT_START_COND ABS_DELTA=cust134/lights/right_panel_light_brt_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.06847345 0.27397764 -17.61884
+	EVENT_START_COND ABS_DELTA=cust134/lights/cabin_flood_light_sw_4 != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.06847345 0.27397764 -17.61884
+	EVENT_START_COND ABS_DELTA=cust134/lights/console_light_brt_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.06847345 0.27397764 -17.61884
+	EVENT_START_COND ABS_DELTA=cust134/lights/cabin_flood_light_3 != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.06847345 0.27397764 -17.61884
+	EVENT_START_COND ABS_DELTA=cust134/lights/cabin_flood_light_4 != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.3644545 1.1511035 -15.406798
+	EVENT_START_COND ABS_DELTA=cust134/lights/red_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ 1.0090988 0.24188924 -15.692302
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/cabin_press_set != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ 0.67970586 0.4526088 -16.608131
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/ra_bug_copilot != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ 0.14786616 0.49454972 -16.654058
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/RTSV_10_LH != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ 0.14786616 0.49454972 -16.654058
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/RTSV_10_RH != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.20571189 0.41981477 -16.654575
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/pressure_num_3_cop != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.20571189 0.41981477 -16.654575
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/ra_bug_pilot != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.26264012 0.24920186 -17.652624
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/lbu_coord_counter != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.26264012 0.24920186 -17.652624
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/pressure_num_3 != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.27165207 -0.11051413 -17.937658
+	EVENT_START_COND ABS_DELTA=cust/t134/navigation/kppm_course != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.21527533 0.28554472 -17.209642
+	EVENT_START_COND ABS_DELTA=cust/t134/electro/ampregulator_4_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.21527533 0.28554472 -17.209642
+	EVENT_START_COND ABS_DELTA=cust/t134/electro/ampregulator_3_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.21527533 0.28554472 -17.209642
+	EVENT_START_COND ABS_DELTA=cust/t134/electro/ampregulator_2_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.21527533 0.28554472 -17.209642
+	EVENT_START_COND ABS_DELTA=cust/t134/electro/ampregulator_1_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ -0.20571189 0.41981477 -16.654575
+	EVENT_START_COND ABS_DELTA=sim/cockpit2/gauges/actuators/barometer_setting_in_hg_stby != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on4
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND sim/cockpit2/electrical/cross_tie == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off4
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND sim/cockpit2/electrical/cross_tie == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1Off
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/rsbn/stabil_ga_reserv == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/rsbn/stabil_ga_reserv == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2Off
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/rsbn/stabil_ga_main == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2On
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/rsbn/stabil_ga_main == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3Off
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/rsbn/kppm_mode == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/rsbn/kppm_mode == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4Off
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/rsbn/vih_v_spu_nav == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4On
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/rsbn/vih_v_spu_nav == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5Off
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/radio/SPU_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5On
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/radio/SPU_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t6Off
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/instruments/uvid_feet_sw_nav == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t6On
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/instruments/uvid_feet_sw_nav == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on3
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/instruments/locator_onof == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off3
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/instruments/locator_onof == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on4
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/instruments/izd20_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off4
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/instruments/izd20_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/instruments/diss_pwr == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/instruments/diss_pwr == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/instruments/adf_2_pwr == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off2
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/instruments/adf_2_pwr == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3Off
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/instruments/adf_1_pwr == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/instruments/adf_1_pwr == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1Off
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/navigation/ks_8_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/navigation/ks_8_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t6Off
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/navigation/ks8_heat_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t6On
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/navigation/ks8_heat_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2Off
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/rsbn/rsbn_azs_nav == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2On
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/rsbn/rsbn_azs_nav == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5Off
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/instruments/galley_pwr == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5On
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/instruments/galley_pwr == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.23341459 0.15644948 -18.03576
+	EVENT_START_COND cust/t134/navigation/adf_vor_USH_1_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1Off
+	VEH_XYZ -0.23341459 0.15644948 -18.03576
+	EVENT_START_COND cust/t134/navigation/adf_vor_USH_1_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2On
+	VEH_XYZ -0.23341459 0.15644948 -18.03576
+	EVENT_START_COND cust/t134/navigation/adf_vor_USH_2_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2Off
+	VEH_XYZ -0.23341459 0.15644948 -18.03576
+	EVENT_START_COND cust/t134/navigation/adf_vor_USH_2_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/engine_sys/left_start_type_sw == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1Off
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/engine_sys/left_start_type_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/engine_sys/left_start_type_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/engine_sys/start_main_sw == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3Off
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/engine_sys/start_main_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/engine_sys/start_main_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.23164448 0.3008335 -17.53115
+	EVENT_START_COND cust/t134/instruments/nas_count_on == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3Off
+	VEH_XYZ -0.23164448 0.3008335 -17.53115
+	EVENT_START_COND cust/t134/instruments/nas_count_on == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/pt_1500c_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off6
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/pt_1500c_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/pt_1500c_sw == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/po_4500_standby_power_on_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off2
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/po_4500_standby_power_on_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4On
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/apu_gpu_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4Off
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/apu_gpu_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4On
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/apu_gpu_sw == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/generator_on_4 == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1Off
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/generator_on_4 == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/generator_on_3 == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/generator_on_3 == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2On
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/generator_on_2 == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2Off
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/generator_on_2 == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4On
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/generator_on_1 == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4Off
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/generator_on_1 == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on3
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/po_4500_sw_anim == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off3
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/po_4500_sw_anim == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on3
+	VEH_XYZ -0.21198162 0.20382096 -17.251755
+	EVENT_START_COND cust/t134/electro/po_4500_sw_anim == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/aileron_trim_sw_left == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off6
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/aileron_trim_sw_left == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/aileron_trim_sw_left == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/rudder_trim_sw_left == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off2
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/rudder_trim_sw_left == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/rudder_trim_sw_left == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4Off
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust/t134/ventilation/vent_2_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4On
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust/t134/ventilation/vent_2_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2On
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust/t134/instruments/fasten_sb_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2Off
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust/t134/instruments/fasten_sb_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3Off
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust/t134/instruments/d_smoke_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust/t134/instruments/d_smoke_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off5
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust/t134/instruments/puls_siren_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on5
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust/t134/instruments/puls_siren_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust/t134/instruments/RTSV_10_right_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1Off
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust/t134/instruments/RTSV_10_right_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5On
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust/t134/instruments/RTSV_10_left_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5Off
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND cust/t134/instruments/RTSV_10_left_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/aoa_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off2
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/aoa_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/control/nweel_stering_sys_arm == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1Off
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/control/nweel_stering_sys_arm == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3Off
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/ukv2_power_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/ukv2_power_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2Off
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/ukv1_power_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2On
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/ukv1_power_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t6Off
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/ventilation/vent_1_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t6On
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/ventilation/vent_1_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/electro/po_500_sw_anim == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/electro/po_500_sw_anim == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off6
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/airspeed_hold_set == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/airspeed_hold_set == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ -0.9350735 0.33250284 -16.04633
+	EVENT_START_COND cust/t134/instruments/airspeed_hold_set == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /load
+	VEH_XYZ -0.45373985 0.5806034 -16.413637
+	EVENT_START_COND cust/t134/misc/payload_sheet_vis == 1
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /load
+	VEH_XYZ -0.45373985 0.5806034 -16.413637
+	EVENT_START_COND cust/t134/misc/payload_sheet_vis == 0
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kar
+	VEH_XYZ -0.45373985 0.5806034 -16.413637
+	EVENT_START_COND cust/t134/misc/load_complete == 1
+	#EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/engine_sys/PRT_LH == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/engine_sys/PRT_LH == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/engine_sys/PRT_RH == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/engine_sys/PRT_RH == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on3
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/hydraulic/autunom_gs_on_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off3
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/hydraulic/autunom_gs_on_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on3
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/hydraulic/autunom_gs_on_sw == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/booster_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/booster_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/turn_ind_left_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/turn_ind_left_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/damper/damper_1_on_off == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/damper/damper_1_on_off == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t6On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/damper/damper_2_on_off2 == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t6Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/damper/damper_2_on_off2 == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/ra_pwr_pil == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/ra_pwr_pil == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/ra_pwr_copil == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off2
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/ra_pwr_copil == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on5
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/hydraulic/brake_gs_pump_manual == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off5
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/hydraulic/brake_gs_pump_manual == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/anti_skid_onoff == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/anti_skid_onoff == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/electro/agd_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/electro/agd_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/rsbn/rsbn_azs_overhead == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/rsbn/rsbn_azs_overhead == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/stu_onoff_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/stu_onoff_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/kurs_mp_1_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/kurs_mp_1_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/kurs_mp_2_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/kurs_mp_2_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t6On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/turn_ind_right_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t6Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/turn_ind_right_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/electro/beacon_on_sw_anim == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off2
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/electro/beacon_on_sw_anim == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/electro/beacon_on_sw_anim == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/electro/beacon_on_sw_anim == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/control/nweel_str_on == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/control/nweel_str_on == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on3
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/tcas/tcas_1_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off3
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/tcas/tcas_1_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on4
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/tcas/tcas_2_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off4
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/tcas/tcas_2_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3Off
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/tcas/tcas_on == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/tcas/tcas_on == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4Off
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/tcas/tcas_on == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4On
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/tcas/tcas_on == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off6
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/warm_salon2_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/warm_salon2_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/warm_salon2_sw == 2
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4On
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/warm_salon2_sw == 3
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off6
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/warm_salon1_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/warm_salon1_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/warm_salon1_sw == 2
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4Off
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/warm_salon1_sw == 3
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off6
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/warm_cockpit_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/warm_cockpit_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/warm_cockpit_sw == 2
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/warm_cockpit_sw == 3
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off2
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/vvr_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/vvr_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/vvr_sw == 2
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/vvr_sw == 3
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off2
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/tx_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/tx_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/tx_sw == 2
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/tx_sw == 3
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/air_press_syst_115_power_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1Off
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/air_press_syst_115_power_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2On
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/gps_azs == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2Off
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/gps_azs == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/APU_bleed_air_onground_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3Off
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/APU_bleed_air_onground_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/no_bleed_vent_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3Off
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/no_bleed_vent_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1Off
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/bleed_air_on_st == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/bleed_air_on_st == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/bleed_air_on_st == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4Off
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/bleed_air_on_st == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4On
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/bleed_air_on_st == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4On
+	VEH_XYZ -0.0038127445 1.1430459 -15.626141
+	EVENT_START_COND cust/t134/instruments/bleed_air_on_st == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/uvid_feet_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/uvid_feet_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/test/vbe_on == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off2
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/test/vbe_on == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/electro/ag_left_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/electro/ag_left_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off3
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/adf_to_nkp_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on3
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/adf_to_nkp_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t6Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/electro/ag_right_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t6On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/electro/ag_right_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/navigation/cgv_control_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/navigation/cgv_control_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/navigation/cgv_control_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/navigation/cgv_control_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/navigation/cgv_control_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/navigation/cgv_control_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/flight_insts/bkk_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/flight_insts/bkk_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/flight_insts/bkk_control_sw == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off6
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/flight_insts/bkk_control_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/flight_insts/bkk_control_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off2
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/test/vbe_2_on == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/test/vbe_2_on == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off2
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/uvid_right_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/uvid_right_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/uvid_left_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/uvid_left_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t6On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/systems/trim_RV_off == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t6Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/systems/trim_RV_off == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/engine_sys/firewall_left_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/engine_sys/firewall_left_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/engine_sys/cross_feed_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/engine_sys/cross_feed_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/engine_sys/firewall_right_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/engine_sys/firewall_right_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/ppd_AOA_pilot_heat == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/ppd_AOA_pilot_heat == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/pilot_windshld_dice == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/pilot_windshld_dice == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/pilot_windshld_dice == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/cockpit_glass_warm_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/cockpit_glass_warm_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/cockpit_glass_warm_sw == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off6
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/ppd_AOA_pilot_heat == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/ppd_AOA_pilot_heat == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/engine_sys/fire_system_arm_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/engine_sys/fire_system_arm_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off2
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/engine_sys/fire_system_arm_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on2
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/engine_sys/fire_system_arm_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off6
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/ZK_to_NKP_LhRh == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/ZK_to_NKP_LhRh == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/engine_sys/it_2t_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/engine_sys/it_2t_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t6Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/dply_fs_lmp_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t6On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/dply_fs_lmp_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t6On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/dply_fs_lmp_sw == 2
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/dply_wing_lmp_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/dply_wing_lmp_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/dply_wing_lmp_sw == 2
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/on_off_wings_lmp_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/on_off_wings_lmp_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/on_off_wings_lmp_sw == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/on_off_fuse_lmp_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/on_off_fuse_lmp_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/on_off_fuse_lmp_sw == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/fuel_system/fuel_transf_auto_manl == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/fuel_system/fuel_transf_auto_manl == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/fuel_system/engn_fuel_pump_2_6_LH == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/fuel_system/engn_fuel_pump_2_6_LH == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/fuel_system/engn_fuel_pump_1_5_LH == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/fuel_system/engn_fuel_pump_1_5_LH == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/fuel_system/engn_fuel_pump_1_5_RH == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/fuel_system/engn_fuel_pump_1_5_RH == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/fuel_system/engn_fuel_pump_2_6_RH == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/fuel_system/engn_fuel_pump_2_6_RH == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off3
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/fuel_system/fuel_consn_auto_LH == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on3
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/fuel_system/fuel_consn_auto_LH == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off4
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/fuel_system/fuel_consn_auto_RH == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on4
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/fuel_system/fuel_consn_auto_RH == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /cup
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND ABS_DELTA=cust/t134/flight_insts/bkk_cup != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off5
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/fuel_system/fuel_transf_manl_turn_III == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on5
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/fuel_system/fuel_transf_manl_turn_III == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off6
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/fuel_system/fuel_transf_manl_turn_I == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/fuel_system/fuel_transf_manl_turn_I == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t1Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/ppd_AOA_copilot_heat == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/ppd_AOA_copilot_heat == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/ppd_AOA_copilot_heat == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/copilot_windshld_dice == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_on6
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/copilot_windshld_dice == -1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /tumb_off6
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/copilot_windshld_dice == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/deice_detect_RIO_sw == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t2Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/deice_detect_RIO_sw == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/all_engn_dice == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t3Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/all_engn_dice == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/stab_dice == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t4Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/stab_dice == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5On
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/all_wings_dice == 1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /t5Off
+	VEH_XYZ -0.012886307 1.1090297 -16.054743
+	EVENT_START_COND cust/t134/instruments/all_wings_dice == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ 0.86858714 0.94715685 -12.112235
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/condn_temp_set_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ 0.86858714 0.94715685 -12.112235
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/salon1_temp_set_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ 0.86858714 0.94715685 -12.112235
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/salon2_temp_set_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /Kruch
+	VEH_XYZ 0.9376733 0.3770394 -16.017977
+	EVENT_START_COND ABS_DELTA=cust/t134/instruments/cabin_temp_set_sw != 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /DverOpen
+	VEH_XYZ 0.1893939 0.63489187 -15.149013
+	EVENT_START_COND sim/flightmodel2/misc/door_open_ratio[2]  > 0.1
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /DverClose
+	VEH_XYZ 0.1893939 0.63489187 -15.149013
+	EVENT_START_COND sim/flightmodel2/misc/door_open_ratio[2]  < 0.9
+END_SOUND_ATTACHMENT

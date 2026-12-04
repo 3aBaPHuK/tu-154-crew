@@ -1,0 +1,147 @@
+ml:gear:sim/cockpit2/controls/gear_handle_down:=:1:s
+iw:e
+d:cust/t134/crew/cs_195:1:4 //звук: ВЫПУСТИТЬ ШАССИ СТАБИЛИЗАТОР 2.5
+iw:e
+iw:e
+iw:e
+iw:e
+d:cust/t134/crew/cs_196:1:11 //звук: ШАССИ ВЫПУСКАЮТСЯ
+-- c:b:SCS/t134/commands/toggle_stab_down:15
+-- c:e:SCS/t134/commands/toggle_stab_down
+d:cust/t134/crew/cs_197:1:1 //звук: ШАССИ ВЫПУЩЕНЫ
+iw:e
+-- d:cust/t134/crew/cs_198:1:1 //звук: СТАБИЛИЗАТОР УСТАНОВЛЕН НА 2.5
+mc:e:gear
+pc:r
+
+ml:flaps20:sim/cockpit2/controls/flap_ratio:=:0.666667:s
+iw:e
+d:cust/t134/crew/cs_199:1:17 //звук: ЗАКРЫЛКИ 20
+iw:e
+iw:e
+iw:e
+iw:e
+iw:e
+iw:e
+iw:e
+iw:e
+iw:e
+iw:e
+iw:e
+iw:e
+iw:e
+iw:e
+iw:e
+iw:e
+iw:e
+d:cust/t134/crew/cs_200:1:2 //звук: ЗАКРЫЛКИ ВЫПУЩЕНЫ 20
+iw:e
+iw:e
+d:cust/t134/crew/cs_201:1:2 //звук: НАДДУВ ВЫКЛЮЧИТЬ
+iw:e
+iw:e
+d:cust/t134/instruments/tx_sw:0:1
+d:cust/t134/instruments/vvr_sw:0:1
+d:cust/t134/instruments/warm_cockpit_sw:0:1
+d:cust/t134/instruments/warm_salon1_sw:0:1
+d:cust/t134/instruments/warm_salon2_sw:0:1
+c:b:SCS/t134/commands/bleed_air_off:9
+c:e:SCS/t134/commands/bleed_air_off
+d:cust/t134/crew/cs_108:2:2 //звук: НАДДУВ ВЫКЛЮЧЕН
+mc:e:flaps20
+pc:r
+
+ml:flaps30:sim/cockpit2/controls/flap_ratio:=:1:s
+iw:e
+d:cust/t134/crew/cs_202:1:7 //звук: ЗАКРЫЛКИ 30
+iw:e
+iw:e
+iw:e
+iw:e
+iw:e
+iw:e
+iw:e
+d:cust/t134/crew/cs_203:1:2 //звук: ЗАКРЫЛКИ ВЫПУЩЕНЫ 30
+iw:e
+iw:e
+c:b:SCS/t134/commands/bleed_air_off:9
+c:e:SCS/t134/commands/bleed_air_off
+d:cust/t134/crew/cs_204:1:2 //звук: ФАРЫ ВЫПУСТИТЬ
+iw:e
+iw:e
+d:cust/t134/instruments/dply_fs_lmp_sw:2:1
+c:SCS/t134/commands/fuse_lght_release
+d:cust/t134/instruments/dply_wing_lmp_sw:2:14
+c:SCS/t134/commands/wings_lght_release
+iw:e
+iw:e
+iw:e
+iw:e
+iw:e
+d:cust/t134/crew/cs_205:1:2 //звук: ФАРЫ ВЫПУЩЕНЫ
+mc:e:flaps30
+pc:r
+
+ml:brakecheck:sim/flightmodel/controls/r_brake_add:>:0.2:s
+mc:e:brakecheck
+mc:e:brakecheck2
+pc:b:Rulenye2
+
+ml:brakecheck2:sim/flightmodel/controls/parkbrake:>:0:s
+mc:e:brakecheck2
+mc:e:brakecheck
+pc:b:Rulenye2
+
+ml:goaround:cust/t134/engine_sys/left_N2_percent:>:94:s
+d:cust/t134/crew/cs_1:0:0
+mc:e:goaround
+pc:b:Base
+
+ml:TA:cust/t134/crewa/TA:=:1:s
+d:cust/t134/crew/TA:1
+iw:e
+iw:e
+d:cust/t134/crew/TA2:1
+iw:e
+iw:e
+d:cust/t134/crewa/qfeg1:3
+iw:e
+iw:e
+iw:e
+d:cust/t134/crewa/qfeg2:3
+iw:e
+iw:e
+iw:e
+d:cust/t134/crewa/qfeg3:3
+iw:e
+iw:e
+iw:e
+d:cust/t134/crewa/qfeg4:3
+iw:e
+iw:e
+iw:e
+d:cust/t134/crew/TA3:1
+iw:e
+mc:e:TA
+pc:r
+
+ml:TL:cust/t134/crewa/TL:=:1:s
+d:cust/t134/crew/TL:1
+iw:e
+iw:e
+d:cust/t134/crew/cs_181:1
+if:xfo/T134/QNH:=:1
+ d:cust/t134/crewa/qfeg1:2:3 -- ставит метровый УВИД капитана на QNH
+ d:cust/t134/crewa/qfeg2:2:3 -- ставит резервный высотомер капитана на QNH
+ d:cust/t134/crewa/qfeg3:2:3 -- ставит футовый высотомер на QNH
+ d:cust/t134/crewa/qfeg4:2:3 -- ставит ВБЭ на QNH
+ end
+ if:xfo/T134/QNH:=:0
+  d:cust/t134/crewa/qfeg1:4:3 -- ставит метровый УВИД капитана на QFE
+  d:cust/t134/crewa/qfeg2:4:3 -- ставит резервный высотомер капитана на QFE
+  d:cust/t134/crewa/qfeg3:4:3 -- ставит футовый высотомер на QFE
+  d:cust/t134/crewa/qfeg4:4:3 -- ставит ВБЭ на QFE
+  end
+d:cust/t134/crew/cs_182:1
+mc:e:TL
+pc:r

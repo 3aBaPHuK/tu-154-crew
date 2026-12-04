@@ -1,0 +1,5401 @@
+I
+930 Version
+INSTRUMENTS
+
+GROUP KONTUR_L
+  SHOW_EQUAL 1.000000 sim/custom/kontur/left_power
+  GROUP_OPEN
+  GROUP KONTUR_L_data
+    SHOW_EQUAL 1.000000 sim/custom/kontur/left_on
+    GROUP_OPEN
+    GROUP mode_wx 2
+      SHOW_EQUAL 1.000000 sim/custom/kontur/left_wx
+      GROUP_OPEN
+      gen_rotary wx_test_1 2
+        POS 274.500000 1526.000000
+        IMAGE KONTUR/wxr_test_0
+        DATAREF 
+        SHOW_EQUAL 0.000000 sim/custom/kontur/left_tcas
+        SHOW_GREATER 1.000000 sim/custom/kontur/left_wx_test
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        CORNERS 0.000000 0.000000  0.000000 0.000000  -20.500000 0.000000  -20.500000 0.000000
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary wx_test_2 2
+        POS 274.500000 1526.000000
+        IMAGE KONTUR/wxr_test
+        DATAREF 
+        SHOW_GREATER 2.000000 sim/custom/kontur/left_wx_test
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+    END_GROUP
+    GROUP tcas_bg
+      SHOW_EQUAL 0.000000 sim/custom/kontur/left_taws
+      GROUP mod1
+        SHOW_EQUAL 1.000000 sim/custom/kontur/left_tcas
+        gen_rotary bg_tcas
+          POS 274.500000 1537.000000
+          IMAGE KONTUR/bg_tcas
+          DATAREF 
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary plane 2
+          POS 263.000000 1539.000000
+          IMAGE KONTUR/plane
+          DATAREF 
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+      END_GROUP
+      GROUP mod2
+        SHOW_EQUAL 2.000000 sim/custom/kontur/left_tcas
+        GROUP_OPEN
+        gen_rotary plane
+          POS 263.000000 1415.000000
+          IMAGE KONTUR/plane
+          DATAREF 
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        GROUP km_dist
+          SHOW_EQUAL 0.000000 sim/custom/kontur/dist_mode_l
+          gen_rotary bg_dist1
+            POS 274.500000 1525.000000
+            IMAGE KONTUR/bg_dist_1
+            DATAREF 
+            SHOW_EQUAL 0.000000 sim/cockpit/switches/EFIS_map_range_selector
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary bg_dist2
+            POS 274.500000 1526.000000
+            IMAGE KONTUR/bg_dist_2
+            DATAREF 
+            SHOW_EQUAL 1.000000 sim/cockpit/switches/EFIS_map_range_selector
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary bg_dist3
+            POS 274.500000 1526.000000
+            IMAGE KONTUR/bg_dist_3
+            DATAREF 
+            SHOW_EQUAL 2.000000 sim/cockpit/switches/EFIS_map_range_selector
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary bg_dist4
+            POS 274.500000 1526.000000
+            IMAGE KONTUR/bg_dist_4
+            DATAREF 
+            SHOW_EQUAL 3.000000 sim/cockpit/switches/EFIS_map_range_selector
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary bg_dist5
+            POS 274.500000 1526.000000
+            IMAGE KONTUR/bg_dist_5
+            DATAREF 
+            SHOW_EQUAL 4.000000 sim/cockpit/switches/EFIS_map_range_selector
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary bg_dist6
+            POS 274.500000 1526.000000
+            IMAGE KONTUR/bg_dist_6
+            DATAREF 
+            SHOW_EQUAL 5.000000 sim/cockpit/switches/EFIS_map_range_selector
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary bg_dist7
+            POS 274.500000 1526.000000
+            IMAGE KONTUR/bg_dist_7
+            DATAREF 
+            SHOW_EQUAL 6.000000 sim/cockpit/switches/EFIS_map_range_selector
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+        END_GROUP
+        GROUP nm_dist
+          SHOW_EQUAL 1.000000 sim/custom/kontur/dist_mode_l
+          gen_rotary bg_dist1
+            POS 274.500000 1525.000000
+            IMAGE KONTUR/MILES/bg_dist_1
+            DATAREF 
+            SHOW_EQUAL 0.000000 sim/cockpit/switches/EFIS_map_range_selector
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary bg_dist2
+            POS 274.500000 1526.000000
+            IMAGE KONTUR/MILES/bg_dist_2
+            DATAREF 
+            SHOW_EQUAL 1.000000 sim/cockpit/switches/EFIS_map_range_selector
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary bg_dist3
+            POS 274.500000 1526.000000
+            IMAGE KONTUR/MILES/bg_dist_3
+            DATAREF 
+            SHOW_EQUAL 2.000000 sim/cockpit/switches/EFIS_map_range_selector
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary bg_dist4
+            POS 274.500000 1526.000000
+            IMAGE KONTUR/MILES/bg_dist_4
+            DATAREF 
+            SHOW_EQUAL 3.000000 sim/cockpit/switches/EFIS_map_range_selector
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary bg_dist5
+            POS 274.500000 1526.000000
+            IMAGE KONTUR/MILES/bg_dist_5
+            DATAREF 
+            SHOW_EQUAL 4.000000 sim/cockpit/switches/EFIS_map_range_selector
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary bg_dist6
+            POS 274.500000 1526.000000
+            IMAGE KONTUR/MILES/bg_dist_6
+            DATAREF 
+            SHOW_EQUAL 5.000000 sim/cockpit/switches/EFIS_map_range_selector
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary bg_dist7
+            POS 274.500000 1526.000000
+            IMAGE KONTUR/MILES/bg_dist_7
+            DATAREF 
+            SHOW_EQUAL 6.000000 sim/cockpit/switches/EFIS_map_range_selector
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+        END_GROUP
+      END_GROUP
+      GROUP modes
+        SHOW_GREATER 1.000000 sim/custom/kontur/left_tcas
+        GROUP TCAS
+          SHOW_LESS 99.000000 sim/custom/tcas/screen_mode
+          GROUP New Group
+            SHOW_GREATER 0.000000 sim/custom/tcas/screen_mode
+            GROUP modes ANB
+              SHOW_GREATER 1.000000 sim/custom/kontur/left_tcas
+              GROUP_OPEN
+              GROUP ANB
+                gen_rotary BLW
+                  POS 461.000000 1500.500000
+                  IMAGE KONTUR/mode_tcas_5
+                  DATAREF 
+                  SHOW_EQUAL -1.000000 sim/custom/tcas/level_mode
+                  LIGHT_MODE GLASS_AUTO
+                  LIGHT_RHEOSTAT 14
+                  BUS_SRC 1
+                  CORNERS 0.000000 -0.500000  0.000000 0.000000  0.000000 0.000000  0.000000 -0.500000
+                  KEY_FRAME 0.000000 0.000000 1.000000
+                  KEY_FRAME 1.000000 1.000000
+                  DIGITS 1
+                  ROTARY_TYPE NO_CLICK
+                  CLICK_RADIUS 0.000000
+                  CLICK_RADIUS_DY 0.000000
+                  OFFSET 0.000000
+                  STEP1 1.000000
+                  STEP2 1.000000
+                  CURSOR DEFAULT
+                  CLICK_DX 0
+                  CLICK_DY 0
+
+                gen_rotary NRM
+                  POS 461.000000 1500.500000
+                  IMAGE KONTUR/mode_tcas_6
+                  DATAREF 
+                  SHOW_EQUAL 0.000000 sim/custom/tcas/level_mode
+                  LIGHT_MODE GLASS_AUTO
+                  LIGHT_RHEOSTAT 14
+                  BUS_SRC 1
+                  CORNERS 0.000000 -0.500000  0.000000 0.000000  0.000000 0.000000  0.000000 -0.500000
+                  KEY_FRAME 0.000000 0.000000 1.000000
+                  KEY_FRAME 1.000000 1.000000
+                  DIGITS 1
+                  ROTARY_TYPE NO_CLICK
+                  CLICK_RADIUS 0.000000
+                  CLICK_RADIUS_DY 0.000000
+                  OFFSET 0.000000
+                  STEP1 1.000000
+                  STEP2 1.000000
+                  CURSOR DEFAULT
+                  CLICK_DX 0
+                  CLICK_DY 0
+
+                gen_rotary ABV
+                  POS 461.000000 1500.500000
+                  IMAGE KONTUR/mode_tcas_7
+                  DATAREF 
+                  SHOW_EQUAL 1.000000 sim/custom/tcas/level_mode
+                  LIGHT_MODE GLASS_AUTO
+                  LIGHT_RHEOSTAT 14
+                  BUS_SRC 1
+                  CORNERS 0.000000 -0.500000  0.000000 0.000000  0.000000 0.000000  0.000000 -0.500000
+                  KEY_FRAME 0.000000 0.000000 1.000000
+                  KEY_FRAME 1.000000 1.000000
+                  DIGITS 1
+                  ROTARY_TYPE NO_CLICK
+                  CLICK_RADIUS 0.000000
+                  CLICK_RADIUS_DY 0.000000
+                  OFFSET 0.000000
+                  STEP1 1.000000
+                  STEP2 1.000000
+                  CURSOR DEFAULT
+                  CLICK_DX 0
+                  CLICK_DY 0
+
+              END_GROUP
+            END_GROUP
+            gen_rotary TA
+              POS 461.000000 1526.500000
+              IMAGE KONTUR/mode_tcas_3
+              DATAREF 
+              SHOW_EQUAL 3.000000 sim/custom/tcas/mode_set
+              LIGHT_MODE GLASS_AUTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.000000 -0.500000  0.000000 0.000000  0.000000 0.000000  0.000000 -0.500000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 1
+              ROTARY_TYPE NO_CLICK
+              CLICK_RADIUS 0.000000
+              CLICK_RADIUS_DY 0.000000
+              OFFSET 0.000000
+              STEP1 1.000000
+              STEP2 1.000000
+              CURSOR DEFAULT
+              CLICK_DX 0
+              CLICK_DY 0
+
+            gen_rotary TARA
+              POS 461.000000 1526.500000
+              IMAGE KONTUR/mode_tcas_4
+              DATAREF 
+              SHOW_EQUAL 4.000000 sim/custom/tcas/mode_set
+              LIGHT_MODE GLASS_AUTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.000000 -0.500000  0.000000 0.000000  0.000000 0.000000  0.000000 -0.500000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 1
+              ROTARY_TYPE NO_CLICK
+              CLICK_RADIUS 0.000000
+              CLICK_RADIUS_DY 0.000000
+              OFFSET 0.000000
+              STEP1 1.000000
+              STEP2 1.000000
+              CURSOR DEFAULT
+              CLICK_DX 0
+              CLICK_DY 0
+
+            gen_rotary STBY
+              POS 461.000000 1526.500000
+              IMAGE KONTUR/mode_tcas_1
+              DATAREF 
+              SHOW_EQUAL 0.000000 sim/custom/tcas/mode_set
+              LIGHT_MODE GLASS_AUTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.000000 -0.500000  0.000000 0.000000  0.000000 0.000000  0.000000 -0.500000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 1
+              ROTARY_TYPE NO_CLICK
+              CLICK_RADIUS 0.000000
+              CLICK_RADIUS_DY 0.000000
+              OFFSET 0.000000
+              STEP1 1.000000
+              STEP2 1.000000
+              CURSOR DEFAULT
+              CLICK_DX 0
+              CLICK_DY 0
+
+            gen_rotary ALT
+              POS 461.000000 1526.500000
+              IMAGE KONTUR/mode_tcas_2
+              DATAREF 
+              SHOW_LESS 2.000000 sim/custom/tcas/mode_set
+              SHOW_GREATER 1.000000 sim/custom/tcas/mode_set
+              LIGHT_MODE GLASS_AUTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.000000 -0.500000  0.000000 0.000000  0.000000 0.000000  0.000000 -0.500000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 1
+              ROTARY_TYPE NO_CLICK
+              CLICK_RADIUS 0.000000
+              CLICK_RADIUS_DY 0.000000
+              OFFSET 0.000000
+              STEP1 1.000000
+              STEP2 1.000000
+              CURSOR DEFAULT
+              CLICK_DX 0
+              CLICK_DY 0
+
+          END_GROUP
+        END_GROUP
+      END_GROUP
+    END_GROUP
+    GROUP nav_bg
+      SHOW_LESS 0.000000 sim/custom/kontur/left_taws
+      SHOW_EQUAL 0.000000 sim/custom/kontur/left_tcas
+      gen_rotary plane
+        POS 263.000000 1415.000000
+        IMAGE KONTUR/plane
+        DATAREF 
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      GROUP km_dist
+        SHOW_EQUAL 0.000000 sim/custom/kontur/dist_mode_l
+        GROUP_OPEN
+        gen_rotary bg_dist1
+          POS 274.500000 1525.000000
+          IMAGE KONTUR/bg_dist_1
+          DATAREF 
+          SHOW_EQUAL 0.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary bg_dist2
+          POS 274.500000 1526.000000
+          IMAGE KONTUR/bg_dist_2
+          DATAREF 
+          SHOW_EQUAL 1.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary bg_dist3
+          POS 274.500000 1526.000000
+          IMAGE KONTUR/bg_dist_3
+          DATAREF 
+          SHOW_EQUAL 2.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary bg_dist4
+          POS 274.500000 1526.000000
+          IMAGE KONTUR/bg_dist_4
+          DATAREF 
+          SHOW_EQUAL 3.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary bg_dist5
+          POS 274.500000 1526.000000
+          IMAGE KONTUR/bg_dist_5
+          DATAREF 
+          SHOW_EQUAL 4.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary bg_dist6
+          POS 274.500000 1526.000000
+          IMAGE KONTUR/bg_dist_6
+          DATAREF 
+          SHOW_EQUAL 5.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary bg_dist7
+          POS 274.500000 1526.000000
+          IMAGE KONTUR/bg_dist_7
+          DATAREF 
+          SHOW_EQUAL 6.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+      END_GROUP
+      GROUP nm_dist
+        SHOW_EQUAL 1.000000 sim/custom/kontur/dist_mode_l
+        gen_rotary bg_dist1
+          POS 274.500000 1525.000000
+          IMAGE KONTUR/MILES/bg_dist_1
+          DATAREF 
+          SHOW_EQUAL 0.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary bg_dist2
+          POS 274.500000 1526.000000
+          IMAGE KONTUR/MILES/bg_dist_2
+          DATAREF 
+          SHOW_EQUAL 1.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary bg_dist3
+          POS 274.500000 1526.000000
+          IMAGE KONTUR/MILES/bg_dist_3
+          DATAREF 
+          SHOW_EQUAL 2.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary bg_dist4
+          POS 274.500000 1526.000000
+          IMAGE KONTUR/MILES/bg_dist_4
+          DATAREF 
+          SHOW_EQUAL 3.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary bg_dist5
+          POS 274.500000 1526.000000
+          IMAGE KONTUR/MILES/bg_dist_5
+          DATAREF 
+          SHOW_EQUAL 4.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary bg_dist6
+          POS 274.500000 1526.000000
+          IMAGE KONTUR/MILES/bg_dist_6
+          DATAREF 
+          SHOW_EQUAL 5.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary bg_dist7
+          POS 274.500000 1526.000000
+          IMAGE KONTUR/MILES/bg_dist_7
+          DATAREF 
+          SHOW_EQUAL 6.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+      END_GROUP
+    END_GROUP
+    GROUP taws_bg
+      SHOW_EQUAL 1.000000 sim/custom/kontur/left_taws
+      gen_rotary bg_taws
+        POS 274.500000 1526.000000
+        IMAGE KONTUR/bg_taws
+        DATAREF 
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      GROUP alt
+        GROUP_OPEN
+        gen_rotary bg_alt_m
+          POS 67.000000 1673.500000
+          IMAGE KONTUR/taws_msl_m
+          DATAREF 
+          SHOW_EQUAL 0.000000 sim/custom/gauges/alt/vbe_mode_left
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary bg_alt_ft
+          POS 67.000000 1673.500000
+          IMAGE KONTUR/taws_msl_ft
+          DATAREF 
+          SHOW_EQUAL 1.000000 sim/custom/gauges/alt/vbe_mode_left
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_LED ALT_1000
+          POS 14.000000 1669.000000
+          IMAGE TYPE/dig_type_2
+          DATAREF sim/custom/gauges/alt/vbe_cm_l_alt_1000
+          SHOW_GREATER 0.000000 sim/custom/gauges/alt/vbe_cm_l_alt_100
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 1.916662 -3.500000  1.916662 20.809507  54.119057 20.809507  54.119057 -3.500000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 9.000000 9.000000 1.000000
+          KEY_FRAME 99.000000 9.000000
+          DIGITS 1
+          DECIMALS 0
+          PERIOD_WIDTH 0
+          LED_ROWS 0
+
+        GROUP 9000
+          SHOW_LESS 9.000000 sim/custom/gauges/alt/vbe_cm_l_alt_1000
+          GROUP_OPEN
+          gen_LED ALT_100
+            POS 41.000000 1662.000000
+            IMAGE TYPE/dig_type_2
+            DATAREF sim/custom/gauges/alt/vbe_cm_l_alt_100
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 37.500046 21.666670  37.500046 20.809507  22.202396 20.809507  22.202396 21.666670
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 999.000000 999.000000 1.000000
+            KEY_FRAME 100000.000000 999.000000
+            DIGITS 3
+            DECIMALS 0
+            PERIOD_WIDTH 0
+            LED_ROWS 0
+
+        END_GROUP
+        GROUP 10000
+          SHOW_GREATER 10.000000 sim/custom/gauges/alt/vbe_cm_l_alt_1000
+          GROUP_OPEN
+          gen_LED ALT_100
+            POS 41.000000 1662.000000
+            IMAGE TYPE/dig_type_2
+            DATAREF sim/custom/gauges/alt/vbe_cm_l_alt_1000
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 37.500046 21.666670  37.500046 20.809507  22.202396 20.809507  22.202396 21.666670
+            KEY_FRAME 0.000000 999.000000 1.000000
+            KEY_FRAME 100000.000000 999.000000
+            DIGITS 3
+            DECIMALS 0
+            PERIOD_WIDTH 0
+            LED_ROWS 0
+
+        END_GROUP
+      END_GROUP
+    END_GROUP
+    GROUP mode_wx
+      SHOW_GREATER 1.000000 sim/custom/kontur/left_wx
+      gen_rotary no_stab
+        POS 473.500000 1627.500000
+        IMAGE KONTUR/no_stab
+        DATAREF 
+        SHOW_EQUAL 1.000000 cust/t134/flight_insts/AG_blanc_LH
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        CORNERS 0.000000 -0.500000  0.000000 0.000000  0.000000 0.000000  0.000000 -0.500000
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_stab
+        POS 473.500000 1627.500000
+        IMAGE KONTUR/no_stab
+        DATAREF 
+        SHOW_EQUAL 0.000000 sim/custom/ubs/left_power
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        CORNERS 0.000000 -0.500000  0.000000 0.000000  0.000000 0.000000  0.000000 -0.500000
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      GROUP nav_off
+        SHOW_EQUAL 1.000000 sim/custom/kontur/weather_lit
+        GROUP RRU
+          GROUP_OPEN
+          gen_rotary RRU_BG
+            POS 77.000000 1410.500000
+            IMAGE KONTUR/tape_rru_bg
+            DATAREF 
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 6.000000
+            DIGITS 1
+            ROTARY_TYPE ROTARY
+            CLICK_RADIUS 10.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary RRU_STEP1
+            POS 35.500000 1410.000000
+            IMAGE KONTUR/tape_rru_step
+            DATAREF 
+            SHOW_GREATER 0.150000 sim/cockpit/switches/EFIS_weather_alpha
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            CORNERS 0.666667 2.000000  0.666667 -2.750000  1.833333 -2.416667  1.833333 2.333333
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 6.000000
+            DIGITS 1
+            ROTARY_TYPE ROTARY
+            CLICK_RADIUS 10.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary RRU_STEP2
+            POS 53.500000 1410.000000
+            IMAGE KONTUR/tape_rru_step
+            DATAREF 
+            SHOW_GREATER 0.340000 sim/cockpit/switches/EFIS_weather_alpha
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            CORNERS -1.666667 2.000000  -1.666667 -2.750000  0.000000 -2.750000  0.000000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 6.000000
+            DIGITS 1
+            ROTARY_TYPE ROTARY
+            CLICK_RADIUS 10.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary RRU_STEP3
+            POS 69.500000 1410.000000
+            IMAGE KONTUR/tape_rru_step
+            DATAREF 
+            SHOW_GREATER 0.510000 sim/cockpit/switches/EFIS_weather_alpha
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            CORNERS 0.000000 2.000000  0.000000 -2.750000  0.000000 -2.750000  0.000000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 6.000000
+            DIGITS 1
+            ROTARY_TYPE ROTARY
+            CLICK_RADIUS 10.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary RRU_STEP4
+            POS 86.500000 1410.000000
+            IMAGE KONTUR/tape_rru_step
+            DATAREF 
+            SHOW_GREATER 0.670000 sim/cockpit/switches/EFIS_weather_alpha
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            CORNERS 0.000000 2.000000  0.000000 -2.750000  0.000000 -2.750000  0.000000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 6.000000
+            DIGITS 1
+            ROTARY_TYPE ROTARY
+            CLICK_RADIUS 10.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary RRU_STEP5
+            POS 103.500000 1410.000000
+            IMAGE KONTUR/tape_rru_step
+            DATAREF 
+            SHOW_GREATER 0.810000 sim/cockpit/switches/EFIS_weather_alpha
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            CORNERS 0.000000 2.000000  0.000000 -2.750000  0.000000 -2.750000  0.000000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 6.000000
+            DIGITS 1
+            ROTARY_TYPE ROTARY
+            CLICK_RADIUS 10.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary RRU_STEP6
+            POS 117.500000 1410.000000
+            IMAGE KONTUR/tape_rru_step
+            DATAREF 
+            SHOW_GREATER 0.940000 sim/cockpit/switches/EFIS_weather_alpha
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            CORNERS 0.000000 2.000000  0.000000 -2.750000  0.250000 -2.750000  0.250000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 6.000000
+            DIGITS 1
+            ROTARY_TYPE ROTARY
+            CLICK_RADIUS 10.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary RRU
+            POS 77.000000 1410.500000
+            IMAGE KONTUR/tape_rru_text
+            DATAREF 
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 6.000000
+            DIGITS 1
+            ROTARY_TYPE ROTARY
+            CLICK_RADIUS 10.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary RRU_BG
+            POS 77.000000 1410.500000
+            IMAGE KONTUR/tape_rru_no
+            DATAREF 
+            SHOW_GREATER 0.010000 sim/custom/wx2000_gain
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 6.000000
+            DIGITS 1
+            ROTARY_TYPE ROTARY
+            CLICK_RADIUS 10.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+        END_GROUP
+        gen_rotary mode_rls 2
+          POS 428.500000 1428.500000
+          IMAGE KONTUR/mode_rls_1
+          DATAREF 
+          SHOW_EQUAL 1.000000 sim/custom/kontur/left_wx
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 -0.333333  0.000000 0.000000  0.000000 0.000000  0.000000 -0.333333
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary mode_rls 2
+          POS 428.500000 1428.500000
+          IMAGE KONTUR/mode_rls_2
+          DATAREF 
+          SHOW_EQUAL 2.000000 sim/custom/kontur/left_wx
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 -0.333333  0.000000 0.000000  0.000000 0.000000  0.000000 -0.333333
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary mode_rls 2
+          POS 428.500000 1428.500000
+          IMAGE KONTUR/mode_rls_3
+          DATAREF 
+          SHOW_EQUAL 3.000000 sim/custom/kontur/left_wx
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 -0.333333  0.000000 0.000000  0.000000 0.000000  0.000000 -0.333333
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+      END_GROUP
+    END_GROUP
+    GROUP tcas
+      SHOW_EQUAL 0.000000 sim/custom/kontur/left_taws
+      gen_rotary mode_tcas
+        POS 379.000000 1410.500000
+        IMAGE KONTUR/mode_tcas
+        DATAREF 
+        SHOW_GREATER 1.000000 sim/custom/kontur/left_tcas
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        CORNERS 0.000000 -0.500000  0.000000 0.000000  0.000000 0.000000  0.000000 -0.500000
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+    END_GROUP
+    GROUP DIST_KM
+      SHOW_EQUAL 0.000000 sim/custom/kontur/dist_mode_l
+      GROUP DIST
+        GROUP_OPEN
+        gen_rotary 4km
+          POS 39.500000 1622.000000
+          IMAGE KONTUR/km4
+          DATAREF 
+          SHOW_EQUAL 0.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary 8_5km
+          POS 46.000000 1622.000000
+          IMAGE KONTUR/km8_5
+          DATAREF 
+          SHOW_EQUAL 1.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary 20km
+          POS 46.000000 1622.000000
+          IMAGE KONTUR/km20
+          DATAREF 
+          SHOW_EQUAL 2.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary 35km
+          POS 46.000000 1622.000000
+          IMAGE KONTUR/km35
+          DATAREF 
+          SHOW_EQUAL 3.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary 75km
+          POS 46.000000 1622.000000
+          IMAGE KONTUR/km75
+          DATAREF 
+          SHOW_EQUAL 4.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary 140km
+          POS 52.000000 1622.000000
+          IMAGE KONTUR/km140
+          DATAREF 
+          SHOW_EQUAL 5.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary 260km
+          POS 52.000000 1622.000000
+          IMAGE KONTUR/km260
+          DATAREF 
+          SHOW_EQUAL 6.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+      END_GROUP
+    END_GROUP
+    GROUP DIST_NM
+      SHOW_EQUAL 1.000000 sim/custom/kontur/dist_mode_l
+      GROUP DIST
+        gen_rotary 4km
+          POS 39.500000 1622.000000
+          IMAGE KONTUR/MILES/km4
+          DATAREF 
+          SHOW_EQUAL 0.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary 8_5km
+          POS 46.000000 1622.000000
+          IMAGE KONTUR/MILES/km8_5
+          DATAREF 
+          SHOW_EQUAL 1.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary 20km
+          POS 46.000000 1622.000000
+          IMAGE KONTUR/MILES/km20
+          DATAREF 
+          SHOW_EQUAL 2.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary 35km
+          POS 46.000000 1622.000000
+          IMAGE KONTUR/MILES/km35
+          DATAREF 
+          SHOW_EQUAL 3.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary 75km
+          POS 46.000000 1622.000000
+          IMAGE KONTUR/MILES/km75
+          DATAREF 
+          SHOW_EQUAL 4.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary 140km
+          POS 52.000000 1622.000000
+          IMAGE KONTUR/MILES/km140
+          DATAREF 
+          SHOW_EQUAL 5.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary 260km
+          POS 52.000000 1622.000000
+          IMAGE KONTUR/MILES/km260
+          DATAREF 
+          SHOW_EQUAL 6.000000 sim/cockpit/switches/EFIS_map_range_selector
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+      END_GROUP
+    END_GROUP
+    GROUP mode_TAWS
+      SHOW_LESS 2.000000 sim/custom/taws/mode_set
+      SHOW_GREATER 1.000000 sim/custom/taws/mode_set
+      gen_rotary mode_plan
+        POS 462.000000 1410.500000
+        IMAGE KONTUR/mode_plan
+        DATAREF 
+        SHOW_EQUAL 1.000000 sim/custom/kontur/left_taws
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary mode_prof
+        POS 462.000000 1410.500000
+        IMAGE KONTUR/mode_prof
+        DATAREF 
+        SHOW_EQUAL 2.000000 sim/custom/kontur/left_taws
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary mode_taws
+        POS 390.000000 1410.500000
+        IMAGE KONTUR/mode_taws
+        DATAREF 
+        SHOW_GREATER 1.000000 sim/custom/kontur/left_taws
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+    END_GROUP
+    GROUP mode_nav
+      SHOW_EQUAL 1.000000 sim/custom/kontur/left_nav
+      GROUP HDG
+        SHOW_LESS 1.000000 sim/custom/kontur/left_taws
+        GROUP tcas_on
+          SHOW_LESS 4.000000 sim/cockpit/switches/EFIS_map_submode
+          GROUP_OPEN
+          gen_rotary bg_hdg
+            POS 267.000000 1752.500000
+            IMAGE KONTUR/bg_hdg
+            DATAREF 
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary no_hdg
+            POS 250.000000 1747.500000
+            IMAGE KONTUR/no_wp_1
+            DATAREF 
+            SHOW_EQUAL 0.000000 sim/custom/ubs/left_power
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 10.500000 4.000000  10.500000 0.000000  -2.000000 0.000000  -2.000000 4.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_LED hdg
+            POS 255.000000 1750.000000
+            IMAGE TYPE/dig_type_2
+            DATAREF sim/custom/kontur/course_gmk
+            SHOW_EQUAL 1.000000 sim/custom/ubs/left_power
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 0.000000  0.000000 1.333333  0.000000 1.333333  0.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 3
+            DECIMALS 0
+            PERIOD_WIDTH 0
+            LED_ROWS 0
+
+        END_GROUP
+      END_GROUP
+      GROUP COORD
+        gen_rotary bg_coord
+          POS 101.500000 1448.500000
+          IMAGE KONTUR/bg_coords
+          DATAREF 
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -22.000000 0.000000  -22.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_text lat
+          POS 66.500000 1449.000000
+          IMAGE TYPE/text
+          DATAREF sim/custom/kontur/latitude
+          SIZE 0.660000
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -72.500000 0.000000  -72.500000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          OFFSET_X 0
+          OFFSET_Y 0.000000
+
+        gen_text long
+          POS 67.500000 1428.000000
+          IMAGE TYPE/text
+          DATAREF sim/custom/kontur/longitude
+          SIZE 0.660000
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -75.500000 0.000000  -75.500000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          OFFSET_X 0
+          OFFSET_Y 0.000000
+
+      END_GROUP
+      GROUP DTK
+        GROUP_OPEN
+        GROUP dist_km
+          SHOW_EQUAL 0.000000 sim/custom/kontur/dist_mode_l
+          GROUP_OPEN
+          gen_rotary bg_dtk
+            POS 105.500000 1733.000000
+            IMAGE KONTUR/bg_dtk
+            DATAREF 
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+        END_GROUP
+        GROUP dist_nm
+          SHOW_EQUAL 1.000000 sim/custom/kontur/dist_mode_l
+          gen_rotary bg_dtk
+            POS 105.500000 1733.000000
+            IMAGE KONTUR/MILES/bg_dtk
+            DATAREF 
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+        END_GROUP
+        gen_LED TK
+          POS 90.000000 1734.000000
+          IMAGE TYPE/dig_type_2
+          DATAREF sim/custom/kontur/course_fpu
+          SHOW_EQUAL 1.000000 sim/custom/ubs/left_power
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 0.000000  0.000000 1.333333  0.000000 1.333333  0.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 3
+          DECIMALS 0
+          PERIOD_WIDTH 0
+          LED_ROWS 0
+
+        gen_rotary TK
+          POS 85.000000 1730.500000
+          IMAGE KONTUR/no_wp_1
+          DATAREF 
+          SHOW_EQUAL 0.000000 sim/custom/ubs/left_power
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 10.500000 4.000000  10.500000 0.000000  -2.000000 0.000000  -2.000000 4.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        GROUP no_wp
+          SHOW_EQUAL 0.000000 sim/custom/uns1_on
+          gen_rotary DTK
+            POS 85.000000 1752.500000
+            IMAGE KONTUR/no_wp_1
+            DATAREF 
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 10.500000 4.000000  10.500000 0.000000  -2.000000 0.000000  -2.000000 4.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary Z
+            POS 71.500000 1709.500000
+            IMAGE KONTUR/no_wp_3
+            DATAREF 
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 20.500000 4.500000  20.500000 0.000000  -2.000000 0.000000  -2.000000 4.500000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+        END_GROUP
+        GROUP wp
+          SHOW_EQUAL 1.000000 sim/custom/uns1_on
+          GROUP_OPEN
+          gen_LED DTK
+            POS 90.000000 1756.000000
+            IMAGE TYPE/dig_type_2
+            DATAREF sim/cockpit/radios/gps_course_degtm
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 0.000000  0.000000 1.333333  0.000000 1.333333  0.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 3
+            DECIMALS 0
+            PERIOD_WIDTH 0
+            LED_ROWS 0
+
+          GROUP dist_km
+            SHOW_EQUAL 0.000000 sim/custom/kontur/dist_mode_l
+            GROUP_OPEN
+            gen_rotary plus_z
+              POS 45.666748 1711.000000
+              IMAGE KONTUR/INFO/plus_nobg
+              DATAREF 
+              SHOW_GREATER 0.000000 sim/custom/kontur/zbok
+              SIZE 0.900000
+              LIGHT_MODE GLASS_AUTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 1
+              ROTARY_TYPE NO_CLICK
+              CLICK_RADIUS 0.000000
+              CLICK_RADIUS_DY 0.000000
+              OFFSET 0.000000
+              STEP1 1.000000
+              STEP2 1.000000
+              CURSOR DEFAULT
+              CLICK_DX 0
+              CLICK_DY 0
+
+            gen_LED Z
+              POS 80.000000 1712.000000
+              IMAGE TYPE/dig_type_2
+              DATAREF sim/custom/kontur/zbok
+              LIGHT_MODE GLASS_TRANS_AUOTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.000000 0.000000  0.000000 1.333333  0.000000 1.333333  0.000000 0.000000
+              KEY_FRAME -1.000000 -1.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 4
+              DECIMALS 1
+              PERIOD_WIDTH 3
+              LED_ROWS 0
+
+          END_GROUP
+          GROUP dist_nm
+            SHOW_EQUAL 1.000000 sim/custom/kontur/dist_mode_l
+            GROUP_OPEN
+            gen_rotary plus_z
+              POS 45.000000 1711.000000
+              IMAGE KONTUR/INFO/plus_nobg
+              DATAREF 
+              SHOW_GREATER 0.000000 sim/custom/kontur/zbok_nm
+              SIZE 0.900000
+              LIGHT_MODE GLASS_AUTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 1
+              ROTARY_TYPE NO_CLICK
+              CLICK_RADIUS 0.000000
+              CLICK_RADIUS_DY 0.000000
+              OFFSET 0.000000
+              STEP1 1.000000
+              STEP2 1.000000
+              CURSOR DEFAULT
+              CLICK_DX 0
+              CLICK_DY 0
+
+            gen_LED Z
+              POS 80.000000 1712.000000
+              IMAGE TYPE/dig_type_2
+              DATAREF sim/custom/kontur/zbok_nm
+              LIGHT_MODE GLASS_TRANS_AUOTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.000000 0.000000  0.000000 1.333333  0.000000 1.333333  0.000000 0.000000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 4
+              DECIMALS 1
+              PERIOD_WIDTH 3
+              LED_ROWS 0
+
+          END_GROUP
+        END_GROUP
+      END_GROUP
+      gen_rotary PU
+        POS 164.500000 1752.500000
+        IMAGE KONTUR/bg_dtk_pu
+        DATAREF 
+        SHOW_EQUAL 5.000000 sim/cockpit/switches/EFIS_map_submode
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      GROUP WPT
+        GROUP_OPEN
+        GROUP dist_km
+          SHOW_EQUAL 0.000000 sim/custom/kontur/dist_mode_l
+          GROUP_OPEN
+          gen_rotary bg_wpt
+            POS 451.000000 1716.000000
+            IMAGE KONTUR/bg_wpt
+            DATAREF 
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+        END_GROUP
+        GROUP dist_nm
+          SHOW_EQUAL 1.000000 sim/custom/kontur/dist_mode_l
+          GROUP_OPEN
+          gen_rotary bg_wpt
+            POS 451.000000 1716.000000
+            IMAGE KONTUR/MILES/bg_wpt
+            DATAREF 
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+        END_GROUP
+        GROUP no_wp
+          SHOW_EQUAL 0.000000 sim/custom/uns1_on
+          GROUP_OPEN
+          gen_rotary W1
+            POS 439.500000 1727.500000
+            IMAGE KONTUR/no_wp_2
+            DATAREF 
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 9.666666 4.000000  9.666666 0.000000  -1.166667 0.000000  -1.166667 4.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary W2
+            POS 466.500000 1727.500000
+            IMAGE KONTUR/no_wp_2
+            DATAREF 
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 9.666666 4.000000  9.666666 0.000000  -1.166667 0.000000  -1.166667 4.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary WPT
+            POS 428.000000 1750.500000
+            IMAGE KONTUR/no_wp_1
+            DATAREF 
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 10.500000 4.000000  10.500000 0.000000  -2.000000 0.000000  -2.000000 4.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary WPT 2
+            POS 458.000000 1750.500000
+            IMAGE KONTUR/no_wp_1
+            DATAREF 
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 10.500000 4.000000  10.500000 0.000000  -2.000000 0.000000  -2.000000 4.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary h
+            POS 418.500000 1673.500000
+            IMAGE KONTUR/no_wp_2
+            DATAREF 
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 10.500000 4.000000  10.500000 0.000000  -2.000000 0.000000  -2.000000 4.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary min
+            POS 462.500000 1673.500000
+            IMAGE KONTUR/no_wp_2
+            DATAREF 
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 10.500000 4.000000  10.500000 0.000000  -2.000000 0.000000  -2.000000 4.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary gps_nm
+            POS 428.500000 1697.500000
+            IMAGE KONTUR/no_wp_3
+            DATAREF 
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 20.500000 4.500000  20.500000 0.000000  -2.000000 0.000000  -2.000000 4.500000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+        END_GROUP
+        GROUP wp
+          SHOW_EQUAL 1.000000 sim/custom/uns1_on
+          GROUP_OPEN
+          gen_text wpt_name
+            POS 409.500000 1745.000000
+            IMAGE TYPE/text
+            DATAREF sim/cockpit2/radios/indicators/gps_nav_id
+            SIZE 0.660000
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            OFFSET_X 0
+            OFFSET_Y 0.000000
+
+          GROUP dist_km
+            SHOW_EQUAL 0.000000 sim/custom/kontur/dist_mode_l
+            GROUP_OPEN
+            gen_LED gps_gs
+              POS 458.000000 1730.000000
+              IMAGE TYPE/dig_type_2
+              DATAREF sim/custom/kontur/gs_kmh
+              LIGHT_MODE GLASS_TRANS_AUOTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.000000 0.000000  0.000000 1.333333  0.000000 1.333333  0.000000 0.000000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 4
+              DECIMALS 0
+              PERIOD_WIDTH 0
+              LED_ROWS 0
+
+            gen_LED gps_nm
+              POS 439.000000 1704.000000
+              IMAGE TYPE/dig_type_2
+              DATAREF sim/custom/kontur/gps_dme_km
+              LIGHT_MODE GLASS_TRANS_AUOTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.000000 0.000000  0.000000 1.333333  0.000000 1.333333  0.000000 0.000000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 4
+              DECIMALS 1
+              PERIOD_WIDTH 2
+              LED_ROWS 0
+
+          END_GROUP
+          GROUP dist_nm
+            SHOW_EQUAL 1.000000 sim/custom/kontur/dist_mode_l
+            GROUP_OPEN
+            gen_LED gps_gs
+              POS 458.000000 1730.000000
+              IMAGE TYPE/dig_type_2
+              DATAREF sim/custom/kontur/gs_kts
+              LIGHT_MODE GLASS_TRANS_AUOTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.000000 0.000000  0.000000 1.333333  0.000000 1.333333  0.000000 0.000000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 4
+              DECIMALS 0
+              PERIOD_WIDTH 0
+              LED_ROWS 0
+
+            gen_LED gps_nm
+              POS 439.000000 1704.000000
+              IMAGE TYPE/dig_type_2
+              DATAREF sim/cockpit2/radios/indicators/gps_dme_distance_nm
+              LIGHT_MODE GLASS_TRANS_AUOTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.000000 0.000000  0.000000 1.333333  0.000000 1.333333  0.000000 0.000000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 4
+              DECIMALS 1
+              PERIOD_WIDTH 2
+              LED_ROWS 0
+
+          END_GROUP
+          GROUP ETE
+            SHOW_EQUAL 0.000000 sim/custom/kontur/left_gps_time_mod
+            GROUP_OPEN
+            gen_LED h
+              POS 424.000000 1678.000000
+              IMAGE TYPE/dig_type_2
+              DATAREF sim/custom/kontur/gps_dme_hours
+              LIGHT_MODE GLASS_TRANS_AUOTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.000000 0.000000  0.000000 1.333333  0.000000 1.333333  0.000000 0.000000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 2
+              DECIMALS 0
+              PERIOD_WIDTH 0
+              LED_ROWS 0
+
+            gen_LED min
+              POS 467.000000 1678.000000
+              IMAGE TYPE/dig_type_2
+              DATAREF sim/custom/kontur/gps_dme_min
+              LIGHT_MODE GLASS_TRANS_AUOTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.000000 0.000000  0.000000 1.333333  0.000000 1.333333  0.000000 0.000000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 2
+              DECIMALS 0
+              PERIOD_WIDTH 0
+              LED_ROWS 0
+
+          END_GROUP
+          GROUP ETA
+            SHOW_EQUAL 1.000000 sim/custom/kontur/left_gps_time_mod
+            gen_LED h
+              POS 424.000000 1678.000000
+              IMAGE TYPE/dig_type_2
+              DATAREF sim/custom/kontur/gps_dme_hours_eta
+              LIGHT_MODE GLASS_TRANS_AUOTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.000000 0.000000  0.000000 1.333333  0.000000 1.333333  0.000000 0.000000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 2
+              DECIMALS 0
+              PERIOD_WIDTH 0
+              LED_ROWS 0
+
+            gen_LED min
+              POS 467.000000 1678.000000
+              IMAGE TYPE/dig_type_2
+              DATAREF sim/custom/kontur/gps_dme_min_eta
+              LIGHT_MODE GLASS_TRANS_AUOTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.000000 0.000000  0.000000 1.333333  0.000000 1.333333  0.000000 0.000000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 2
+              DECIMALS 0
+              PERIOD_WIDTH 0
+              LED_ROWS 0
+
+          END_GROUP
+        END_GROUP
+      END_GROUP
+    END_GROUP
+    GROUP HDG_UBSON
+      SHOW_LESS 4.000000 sim/cockpit/switches/EFIS_map_submode
+      SHOW_EQUAL 0.000000 sim/custom/kontur/left_nav
+      GROUP HDG_no_nav
+        SHOW_EQUAL 1.000000 sim/custom/ubs/left_power
+        GROUP_OPEN
+        GROUP HD
+          SHOW_EQUAL 0.000000 sim/custom/kontur/left_taws
+          GROUP_OPEN
+          gen_rotary bg_hdg 2
+            POS 288.500000 1757.500000
+            IMAGE KONTUR/hdg_deg
+            DATAREF 
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_LED hdg
+            POS 265.000000 1750.000000
+            IMAGE TYPE/info_type_6
+            DATAREF sim/custom/kontur/course_gmk
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 0.000000  0.000000 1.333333  0.000000 1.333333  0.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 3
+            DECIMALS 0
+            PERIOD_WIDTH 0
+            LED_ROWS 0
+
+        END_GROUP
+      END_GROUP
+    END_GROUP
+    GROUP no_data
+      gen_rotary no_mode
+        POS 45.500000 1547.500000
+        IMAGE KONTUR/NOMODE/no_mode1
+        DATAREF 
+        SHOW_EQUAL 1.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1554.000000
+        IMAGE KONTUR/NOMODE/no_mode2
+        DATAREF 
+        SHOW_EQUAL 2.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1554.000000
+        IMAGE KONTUR/NOMODE/no_mode3
+        DATAREF 
+        SHOW_EQUAL 3.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1554.000000
+        IMAGE KONTUR/NOMODE/no_mode4
+        DATAREF 
+        SHOW_EQUAL 4.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1560.000000
+        IMAGE KONTUR/NOMODE/no_mode5
+        DATAREF 
+        SHOW_EQUAL 5.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1560.000000
+        IMAGE KONTUR/NOMODE/no_mode6
+        DATAREF 
+        SHOW_EQUAL 6.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1560.000000
+        IMAGE KONTUR/NOMODE/no_mode7
+        DATAREF 
+        SHOW_EQUAL 7.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1560.000000
+        IMAGE KONTUR/NOMODE/no_mode8
+        DATAREF 
+        SHOW_EQUAL 8.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1560.000000
+        IMAGE KONTUR/NOMODE/no_mode9
+        DATAREF 
+        SHOW_EQUAL 9.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1560.000000
+        IMAGE KONTUR/NOMODE/no_mode10
+        DATAREF 
+        SHOW_EQUAL 10.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1566.500000
+        IMAGE KONTUR/NOMODE/no_mode11
+        DATAREF 
+        SHOW_EQUAL 11.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1566.500000
+        IMAGE KONTUR/NOMODE/no_mode12
+        DATAREF 
+        SHOW_EQUAL 12.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1566.500000
+        IMAGE KONTUR/NOMODE/no_mode13
+        DATAREF 
+        SHOW_EQUAL 13.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1540.500000
+        IMAGE KONTUR/NOMODE/no_mode15
+        DATAREF 
+        SHOW_EQUAL 15.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1547.000000
+        IMAGE KONTUR/NOMODE/no_mode16
+        DATAREF 
+        SHOW_EQUAL 16.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1547.000000
+        IMAGE KONTUR/NOMODE/no_mode17
+        DATAREF 
+        SHOW_EQUAL 17.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1547.000000
+        IMAGE KONTUR/NOMODE/no_mode18
+        DATAREF 
+        SHOW_EQUAL 18.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1553.000000
+        IMAGE KONTUR/NOMODE/no_mode19
+        DATAREF 
+        SHOW_EQUAL 19.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1553.000000
+        IMAGE KONTUR/NOMODE/no_mode20
+        DATAREF 
+        SHOW_EQUAL 20.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1553.000000
+        IMAGE KONTUR/NOMODE/no_mode21
+        DATAREF 
+        SHOW_EQUAL 21.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1553.000000
+        IMAGE KONTUR/NOMODE/no_mode22
+        DATAREF 
+        SHOW_EQUAL 22.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1553.000000
+        IMAGE KONTUR/NOMODE/no_mode23
+        DATAREF 
+        SHOW_EQUAL 23.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1553.000000
+        IMAGE KONTUR/NOMODE/no_mode24
+        DATAREF 
+        SHOW_EQUAL 24.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1560.000000
+        IMAGE KONTUR/NOMODE/no_mode25
+        DATAREF 
+        SHOW_EQUAL 25.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1560.000000
+        IMAGE KONTUR/NOMODE/no_mode26
+        DATAREF 
+        SHOW_EQUAL 26.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1560.000000
+        IMAGE KONTUR/NOMODE/no_mode27
+        DATAREF 
+        SHOW_EQUAL 27.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1560.000000
+        IMAGE KONTUR/NOMODE/no_mode28
+        DATAREF 
+        SHOW_EQUAL 28.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary no_mode
+        POS 45.500000 1566.500000
+        IMAGE KONTUR/NOMODE/no_mode14
+        DATAREF 
+        SHOW_EQUAL 14.000000 sim/custom/kontur/nodata
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+    END_GROUP
+    GROUP menu
+      SHOW_GREATER 1.000000 sim/custom/kontur/left_nav_menu
+      gen_rotary btn_enter
+        POS 461.000000 1584.500000
+        IMAGE KONTUR/MENU/mode_enter
+        DATAREF 
+        SHOW_GREATER 2.000000 sim/custom/kontur/left_nav_menu
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        CORNERS 0.000000 -0.500000  0.000000 0.000000  0.000000 0.000000  0.000000 -0.500000
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary bg1
+        POS 264.000000 1597.000000
+        IMAGE KONTUR/MENU/bg1
+        DATAREF 
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        CORNERS 4.000000 25.000000  4.000000 11.000000  -19.142872 11.000000  -19.142872 25.000000
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary bg2
+        POS 264.000000 1548.000000
+        IMAGE KONTUR/MENU/bg2
+        DATAREF 
+        SHOW_EQUAL 1.000000 sim/custom/kontur/left_nav
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        CORNERS 4.000000 17.142866  4.000000 11.000000  -19.142872 11.000000  -19.142872 17.142866
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary dist_km
+        POS 263.000000 1577.000000
+        IMAGE KONTUR/MENU/dist1
+        DATAREF 
+        SHOW_EQUAL 1.000000 sim/custom/kontur/dist_mode_l
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        CORNERS 8.000000 13.976199  8.000000 10.000000  -14.142868 10.000000  -14.142868 13.976199
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_rotary dist_nm
+        POS 263.000000 1577.000000
+        IMAGE KONTUR/MENU/dist2
+        DATAREF 
+        SHOW_EQUAL 0.000000 sim/custom/kontur/dist_mode_l
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        CORNERS 8.000000 13.976199  8.000000 10.000000  -14.142868 10.000000  -14.142868 13.976199
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 1.000000 1.000000
+        DIGITS 1
+        ROTARY_TYPE NO_CLICK
+        CLICK_RADIUS 0.000000
+        CLICK_RADIUS_DY 0.000000
+        OFFSET 0.000000
+        STEP1 1.000000
+        STEP2 1.000000
+        CURSOR DEFAULT
+        CLICK_DX 0
+        CLICK_DY 0
+
+      gen_LED btn_lit
+        POS 381.000000 1617.000000
+        IMAGE TYPE/dig_type_bl
+        DATAREF sim/custom/kontur/button_lights_l
+        LIGHT_MODE GLASS_AUTO
+        LIGHT_RHEOSTAT 14
+        BUS_SRC 1
+        CORNERS 0.000000 0.000000  0.000000 -2.666667  -6.000000 -2.666667  -6.000000 0.000000
+        KEY_FRAME 0.000000 0.000000 1.000000
+        KEY_FRAME 0.900000 9.000000 1.000000
+        KEY_FRAME 1.000000 9.000000
+        DIGITS 2
+        DECIMALS 0
+        PERIOD_WIDTH 0
+        LED_ROWS 0
+
+      GROUP times
+        SHOW_EQUAL 1.000000 sim/custom/kontur/left_nav
+        gen_rotary time_eta
+          POS 381.000000 1553.000000
+          IMAGE KONTUR/MENU/time2
+          DATAREF 
+          SHOW_EQUAL 0.000000 sim/custom/kontur/left_gps_time_mod
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 8.000000 13.976200  8.000000 10.000000  -4.642868 10.000000  -4.642868 13.976200
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary time_ete
+          POS 381.000000 1553.000000
+          IMAGE KONTUR/MENU/time1
+          DATAREF 
+          SHOW_EQUAL 1.000000 sim/custom/kontur/left_gps_time_mod
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 8.000000 13.976200  8.000000 10.000000  -4.642868 10.000000  -4.642868 13.976200
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+      END_GROUP
+      GROUP LIT BTN
+        SHOW_EQUAL 1.000000 sim/custom/kontur/left_nav_menu
+        gen_rotary h_light1
+          POS 263.000000 1602.000000
+          IMAGE KONTUR/MENU/h_light1
+          DATAREF 
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 8.000000 13.976199  8.000000 10.000000  -14.142868 10.000000  -14.142868 13.976199
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_LED h_btn_lit
+          POS 381.000000 1617.000000
+          IMAGE TYPE/dig_type
+          DATAREF sim/custom/kontur/button_lights_l
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 0.000000  0.000000 -2.666667  -6.000000 -2.666667  -6.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 0.900000 9.000000 1.000000
+          KEY_FRAME 1.000000 9.000000
+          DIGITS 2
+          DECIMALS 0
+          PERIOD_WIDTH 0
+          LED_ROWS 0
+
+      END_GROUP
+      GROUP DIST
+        SHOW_EQUAL 2.000000 sim/custom/kontur/left_nav_menu
+        gen_rotary h_light2
+          POS 263.000000 1577.000000
+          IMAGE KONTUR/MENU/h_light2
+          DATAREF 
+          SHOW_EQUAL 1.000000 sim/custom/kontur/dist_mode_l
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 8.000000 13.976199  8.000000 10.000000  -14.142868 10.000000  -14.142868 13.976199
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary h_light3
+          POS 263.000000 1577.000000
+          IMAGE KONTUR/MENU/h_light3
+          DATAREF 
+          SHOW_EQUAL 0.000000 sim/custom/kontur/dist_mode_l
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 8.000000 13.976199  8.000000 10.000000  -14.142868 10.000000  -14.142868 13.976199
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+      END_GROUP
+      GROUP TIME
+        SHOW_EQUAL 3.000000 sim/custom/kontur/left_nav_menu
+        gen_rotary h_light4
+          POS 263.000000 1553.000000
+          IMAGE KONTUR/MENU/h_light4
+          DATAREF 
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 8.000000 13.976199  8.000000 10.000000  -14.142868 10.000000  -14.142868 13.976199
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary h_time_eta
+          POS 381.000000 1553.000000
+          IMAGE KONTUR/MENU/time_hl2
+          DATAREF 
+          SHOW_EQUAL 0.000000 sim/custom/kontur/left_gps_time_mod
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 8.000000 13.976200  8.000000 10.000000  -4.642868 10.000000  -4.642868 13.976200
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary h_time_ete
+          POS 381.000000 1553.000000
+          IMAGE KONTUR/MENU/time_hl1
+          DATAREF 
+          SHOW_EQUAL 1.000000 sim/custom/kontur/left_gps_time_mod
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 8.000000 13.976200  8.000000 10.000000  -4.642868 10.000000  -4.642868 13.976200
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+      END_GROUP
+    END_GROUP
+    GROUP MSG
+      SHOW_EQUAL 1.000000 sim/custom/kontur/left_on
+      HIDE
+      GROUP New Group
+        SHOW_GREATER 999999.000000 sim/custom/kontur/left_info_page
+        HIDE
+        gen_rotary check_alt
+          POS 262.000000 1742.500000
+          IMAGE KONTUR/TAWS/check-alt
+          DATAREF 
+          SHOW_EQUAL 99999.000000 sim/custom/kontur/left_info_page
+          SIZE 0.700000
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary dontsink
+          POS 262.000000 1742.500000
+          IMAGE KONTUR/TAWS/dontsink
+          DATAREF 
+          SHOW_EQUAL 99999.000000 sim/custom/kontur/left_info_page
+          SIZE 0.700000
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary gs
+          POS 262.500000 1742.500000
+          IMAGE KONTUR/TAWS/gs
+          DATAREF 
+          SHOW_EQUAL 13.000000 sim/custom/taws/taws_message
+          SIZE 0.700000
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary lowflaps
+          POS 262.000000 1742.500000
+          IMAGE KONTUR/TAWS/lowflaps
+          DATAREF 
+          SHOW_EQUAL 9.000000 sim/custom/taws/taws_message
+          SIZE 0.700000
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary lowgear
+          POS 262.000000 1742.500000
+          IMAGE KONTUR/TAWS/lowgear
+          DATAREF 
+          SHOW_EQUAL 8.000000 sim/custom/taws/taws_message
+          SIZE 0.700000
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary lowterr
+          POS 262.500000 1742.500000
+          IMAGE KONTUR/TAWS/lowterr
+          DATAREF 
+          SHOW_EQUAL 6.000000 sim/custom/taws/taws_message
+          SIZE 0.700000
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary pullup
+          POS 262.000000 1742.500000
+          IMAGE KONTUR/TAWS/pull_up
+          DATAREF 
+          SHOW_EQUAL 1.000000 sim/custom/taws/taws_message
+          SIZE 0.700000
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary pullup2
+          POS 262.000000 1742.500000
+          IMAGE KONTUR/TAWS/pull_up
+          DATAREF 
+          SHOW_EQUAL 3.000000 sim/custom/taws/taws_message
+          SIZE 0.700000
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary sinkrate
+          POS 262.000000 1742.500000
+          IMAGE KONTUR/TAWS/sinkrate
+          DATAREF 
+          SHOW_EQUAL 11.000000 sim/custom/taws/taws_message
+          SIZE 0.700000
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary traffic
+          POS 262.000000 1742.500000
+          IMAGE KONTUR/trafficallert
+          DATAREF 
+          SHOW_EQUAL 1.000000 sim/custom/kontur/left_tcas_on
+          SHOW_GREATER 1.000000 sim/custom/tcas/traffic_det
+          SIZE 0.700000
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary terrain
+          POS 262.000000 1742.500000
+          IMAGE KONTUR/TAWS/terrain
+          DATAREF 
+          SHOW_EQUAL 4.000000 sim/custom/taws/taws_message
+          SIZE 0.700000
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary terrainahead
+          POS 262.000000 1742.500000
+          IMAGE KONTUR/TAWS/terrainahead
+          DATAREF 
+          SHOW_EQUAL 5.000000 sim/custom/taws/taws_message
+          SIZE 0.700000
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+      END_GROUP
+      GROUP TCAS
+        SHOW_GREATER 1.000000 sim/custom/kontur/left_tcas
+        HIDE
+        gen_rotary no_tcas
+          POS 262.000000 1742.000000
+          IMAGE KONTUR/no_tcas
+          DATAREF 
+          SHOW_EQUAL 100.000000 sim/custom/tcas/screen_mode
+          SIZE 0.700000
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+      END_GROUP
+      GROUP TAWS
+        SHOW_GREATER 1.000000 sim/custom/kontur/left_taws
+        HIDE
+        gen_rotary no_taws
+          POS 262.000000 1742.000000
+          IMAGE KONTUR/no_taws
+          DATAREF 
+          SHOW_EQUAL 0.000000 sim/custom/taws/mode_set
+          SIZE 0.700000
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary no_taws2
+          POS 262.000000 1742.000000
+          IMAGE KONTUR/no_taws
+          DATAREF 
+          SHOW_EQUAL 4.000000 sim/custom/taws/mode_set
+          SIZE 0.700000
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+      END_GROUP
+      GROUP RLS
+        SHOW_EQUAL 1.000000 sim/custom/kontur/left_wx
+        HIDE
+        gen_rotary no_rls
+          POS 262.500000 1742.500000
+          IMAGE KONTUR/no_rls
+          DATAREF 
+          SHOW_EQUAL 0.000000 sim/custom/kontur/weather_lit
+          SIZE 0.700000
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+      END_GROUP
+    END_GROUP
+    GROUP infopage
+      SHOW_GREATER 1.000000 sim/custom/kontur/left_info_page
+      HIDE
+      GROUP_OPEN
+      GROUP SNS
+        SHOW_EQUAL 1.000000 sim/custom/kontur/left_info_page
+        HIDE
+        gen_rotary bg_info
+          POS 276.500000 1562.000000
+          IMAGE KONTUR/INFO/bg_info_1
+          DATAREF 
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 4.000000 25.000000  4.000000 11.000000  -19.142872 11.000000  -19.142872 25.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_LED ALT
+          POS 187.000000 1564.000000
+          IMAGE TYPE/dig_type
+          DATAREF sim/custom/svs/altitude
+          HIDE
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 2.000000  0.000000 1.333333  -13.500001 1.333333  -13.500001 2.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 5
+          DECIMALS 0
+          PERIOD_WIDTH 0
+          LED_ROWS 0
+
+        gen_LED GS
+          POS 190.000000 1542.000000
+          IMAGE TYPE/dig_type
+          DATAREF sim/custom/kontur/gs_kmh
+          HIDE
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 2.000000  0.000000 1.333333  -9.833339 1.333333  -9.833339 2.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 4
+          DECIMALS 0
+          PERIOD_WIDTH 0
+          LED_ROWS 0
+
+        gen_LED TK
+          POS 194.000000 1519.000000
+          IMAGE TYPE/dig_type_2
+          DATAREF sim/cockpit2/gauges/indicators/ground_track_mag_pilot
+          HIDE
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 2.000000  0.000000 1.333333  -6.500006 1.333333  -6.500006 2.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 3
+          DECIMALS 0
+          PERIOD_WIDTH 0
+          LED_ROWS 0
+
+        gen_LED ZH
+          POS 150.000000 1658.000000
+          IMAGE TYPE/dig_type_2
+          DATAREF sim/cockpit2/clock_timer/zulu_time_hours
+          HIDE
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 2.000000  0.000000 4.333333  -8.500000 4.333333  -8.500000 2.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 2
+          DECIMALS 0
+          PERIOD_WIDTH 0
+          LED_ROWS 0
+
+        gen_LED ZM
+          POS 189.000000 1658.000000
+          IMAGE TYPE/dig_type_2
+          DATAREF sim/cockpit2/clock_timer/zulu_time_minutes
+          HIDE
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 2.000000  0.000000 4.333333  -8.500000 4.333333  -8.500000 2.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 2
+          DECIMALS 0
+          PERIOD_WIDTH 0
+          LED_ROWS 0
+
+        gen_LED ZS
+          POS 224.000000 1658.000000
+          IMAGE TYPE/dig_type_2
+          DATAREF sim/cockpit2/clock_timer/zulu_time_seconds
+          HIDE
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 2.000000  0.000000 4.333333  -8.500000 4.333333  -8.500000 2.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 2
+          DECIMALS 0
+          PERIOD_WIDTH 0
+          LED_ROWS 0
+
+        gen_text lat
+          POS 149.500000 1625.000000
+          IMAGE TYPE/text
+          DATAREF sim/custom/kontur/latitude
+          SIZE 0.660000
+          HIDE
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -32.499962 0.000000  -32.499962 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          OFFSET_X 0
+          OFFSET_Y 0.000000
+
+        gen_text long
+          POS 150.500000 1604.000000
+          IMAGE TYPE/text
+          DATAREF sim/custom/kontur/longitude
+          SIZE 0.660000
+          HIDE
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          CORNERS 0.000000 0.000000  0.000000 0.000000  -34.785690 0.000000  -34.785690 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          OFFSET_X 0
+          OFFSET_Y 0.000000
+
+        gen_LED TOD
+          POS 383.000000 1561.000000
+          IMAGE TYPE/dig_type_2
+          DATAREF sim/cockpit2/radios/indicators/fms_distance_to_tod_pilot
+          HIDE
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 4
+          DECIMALS 1
+          PERIOD_WIDTH 4
+          LED_ROWS 0
+
+        gen_LED TOD2
+          POS 383.000000 1537.000000
+          IMAGE TYPE/dig_type_2
+          DATAREF sim/cockpit2/radios/indicators/fms_distance_to_tod_pilot
+          HIDE
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 4
+          DECIMALS 1
+          PERIOD_WIDTH 4
+          LED_ROWS 0
+
+        gen_rotary takeoff
+          POS 383.000000 1607.500000
+          IMAGE KONTUR/INFO/mode_gr
+          DATAREF 
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        GROUP Flying
+          SHOW_EQUAL 0.000000 sim/flightmodel/failures/onground_any
+          HIDE
+          GROUP_OPEN
+          gen_rotary flying
+            POS 383.000000 1607.500000
+            IMAGE KONTUR/INFO/mode_fl
+            DATAREF 
+            SHOW_LESS 0.740000 sim/flightmodel2/controls/flap_handle_deploy_ratio
+            HIDE
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+        END_GROUP
+        GROUP Landing
+          SHOW_EQUAL 0.000000 sim/flightmodel/failures/onground_any
+          HIDE
+          GROUP_OPEN
+          gen_rotary landing
+            POS 381.000000 1607.500000
+            IMAGE KONTUR/INFO/mode_ld
+            DATAREF 
+            SHOW_GREATER 0.750000 sim/flightmodel2/controls/flap_handle_deploy_ratio
+            HIDE
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 15
+            BUS_SRC 1
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+        END_GROUP
+      END_GROUP
+      GROUP TTA12
+        SHOW_EQUAL 2.000000 sim/custom/kontur/left_info_page
+        HIDE
+        gen_rotary bg_info
+          POS 276.500000 1562.000000
+          IMAGE KONTUR/INFO/bg_info_2
+          DATAREF 
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 4.000000 25.000000  4.000000 11.000000  -19.142872 11.000000  -19.142872 25.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_text TU154
+          POS 176.000000 1628.000000
+          IMAGE TYPE/textgr
+          DATAREF sim/aircraft/view/acf_ICAO
+          SIZE 0.660000
+          HIDE
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          OFFSET_X 0
+          OFFSET_Y 0.000000
+
+        gen_LED Tnar
+          POS 440.000000 1747.000000
+          IMAGE TYPE/info_type_4
+          DATAREF sim/cockpit2/clock_timer/hobbs_time_hours
+          HIDE
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 5
+          DECIMALS 0
+          PERIOD_WIDTH 0
+          LED_ROWS 0
+
+      END_GROUP
+      GROUP BS
+        SHOW_EQUAL 3.000000 sim/custom/kontur/left_info_page
+        HIDE
+        gen_rotary bg_info
+          POS 276.500000 1562.000000
+          IMAGE KONTUR/INFO/bg_info
+          DATAREF 
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 4.000000 25.000000  4.000000 11.000000  -19.142872 11.000000  -19.142872 25.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        GROUP RV_OFF
+          SHOW_EQUAL 0.000000 sim/custom/switchers/ovhd/rv5_1_on
+          HIDE
+          GROUP_OPEN
+          gen_rotary ground 2
+            POS 235.000000 1725.000000
+            IMAGE KONTUR/INFO/mtr_blue
+            DATAREF 
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.500000 0.000000  0.500000 0.000000  0.000000 0.000000  0.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_LED Ralt
+            POS 213.000000 1725.000000
+            IMAGE TYPE/blue_type
+            DATAREF sim/custom/kontur/radioalt
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 3
+            DECIMALS 0
+            PERIOD_WIDTH 0
+            LED_ROWS 0
+
+        END_GROUP
+        GROUP RV_ON
+          SHOW_EQUAL 1.000000 sim/custom/switchers/ovhd/rv5_1_on
+          HIDE
+          GROUP dn780
+            SHOW_LESS 779.989990 sim/custom/kontur/radioalt
+            HIDE
+            gen_rotary ground 2
+              POS 235.000000 1725.000000
+              IMAGE KONTUR/INFO/mtr_white
+              DATAREF 
+              HIDE
+              LIGHT_MODE GLASS_TRANS_AUOTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.500000 0.000000  0.500000 0.000000  0.000000 0.000000  0.000000 0.000000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 1
+              ROTARY_TYPE NO_CLICK
+              CLICK_RADIUS 0.000000
+              CLICK_RADIUS_DY 0.000000
+              OFFSET 0.000000
+              STEP1 1.000000
+              STEP2 1.000000
+              CURSOR DEFAULT
+              CLICK_DX 0
+              CLICK_DY 0
+
+            gen_LED Ralt
+              POS 213.000000 1725.000000
+              IMAGE TYPE/dig_type
+              DATAREF sim/custom/kontur/radioalt
+              HIDE
+              LIGHT_MODE GLASS_TRANS_AUOTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 3
+              DECIMALS 0
+              PERIOD_WIDTH 0
+              LED_ROWS 0
+
+          END_GROUP
+          GROUP up780
+            SHOW_GREATER 780.000000 sim/custom/kontur/radioalt
+            HIDE
+            gen_rotary ground 2
+              POS 235.000000 1725.000000
+              IMAGE KONTUR/INFO/mtr_purp
+              DATAREF 
+              HIDE
+              LIGHT_MODE GLASS_TRANS_AUOTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.500000 0.000000  0.500000 0.000000  0.000000 0.000000  0.000000 0.000000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 1
+              ROTARY_TYPE NO_CLICK
+              CLICK_RADIUS 0.000000
+              CLICK_RADIUS_DY 0.000000
+              OFFSET 0.000000
+              STEP1 1.000000
+              STEP2 1.000000
+              CURSOR DEFAULT
+              CLICK_DX 0
+              CLICK_DY 0
+
+            gen_LED Ralt
+              POS 213.000000 1725.000000
+              IMAGE TYPE/info_type_2
+              DATAREF sim/custom/kontur/radioalt
+              HIDE
+              LIGHT_MODE GLASS_TRANS_AUOTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 3
+              DECIMALS 0
+              PERIOD_WIDTH 0
+              LED_ROWS 0
+
+          END_GROUP
+        END_GROUP
+        GROUP VBE_OFF
+          SHOW_EQUAL 0.000000 sim/custom/switchers/ovhd/vbe_1_on
+          HIDE
+          gen_rotary ground 2
+            POS 235.000000 1703.000000
+            IMAGE KONTUR/INFO/mtr_blue
+            DATAREF 
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.500000 0.000000  0.500000 0.000000  0.000000 0.000000  0.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_LED Ralt
+            POS 201.000000 1703.000000
+            IMAGE TYPE/blue_type
+            DATAREF sim/custom/switchers/ovhd/vbe_1_on
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 5
+            DECIMALS 0
+            PERIOD_WIDTH 0
+            LED_ROWS 0
+
+        END_GROUP
+        GROUP VBE_ON
+          SHOW_EQUAL 1.000000 sim/custom/switchers/ovhd/vbe_1_on
+          HIDE
+          gen_rotary ground 2
+            POS 235.000000 1703.000000
+            IMAGE KONTUR/INFO/mtr_white
+            DATAREF 
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.500000 0.000000  0.500000 0.000000  0.000000 0.000000  0.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_LED Ralt
+            POS 201.000000 1703.000000
+            IMAGE TYPE/dig_type
+            DATAREF sim/custom/gauges/alt/vbe_alt_left
+            SHOW_LESS -0.010000 sim/custom/gauges/alt/vbe_alt_left
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 5
+            DECIMALS 0
+            PERIOD_WIDTH 0
+            LED_ROWS 0
+
+          gen_LED Ralt
+            POS 201.000000 1703.000000
+            IMAGE TYPE/dig_type_5
+            DATAREF sim/custom/gauges/alt/vbe_alt_left
+            SHOW_GREATER 0.000000 sim/custom/gauges/alt/vbe_alt_left
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 20000.000000 -20000.000000
+            DIGITS 5
+            DECIMALS 0
+            PERIOD_WIDTH 0
+            LED_ROWS 0
+
+        END_GROUP
+        GROUP VVI_ON
+          SHOW_EQUAL 1.000000 sim/custom/switchers/ovhd/var_left
+          HIDE
+          GROUP_OPEN
+          gen_rotary ground 2 2
+            POS 248.000000 1681.000000
+            IMAGE KONTUR/INFO/mps_white
+            DATAREF 
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.500000 0.000000  0.500000 0.000000  0.000000 0.000000  0.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_LED VVI
+            POS 204.000000 1680.000000
+            IMAGE TYPE/info_type_1
+            DATAREF sim/custom/gauges/vvi_left_new
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 4
+            DECIMALS 2
+            PERIOD_WIDTH 4
+            LED_ROWS 0
+
+        END_GROUP
+        GROUP VVI_OFF
+          SHOW_EQUAL 0.000000 sim/custom/switchers/ovhd/var_left
+          HIDE
+          GROUP_OPEN
+          gen_rotary ground 2 2
+            POS 248.000000 1681.000000
+            IMAGE KONTUR/INFO/mps_blue
+            DATAREF 
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.500000 0.000000  0.500000 0.000000  0.000000 0.000000  0.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_LED VVI
+            POS 204.000000 1680.000000
+            IMAGE TYPE/info_type_3
+            DATAREF sim/custom/switchers/ovhd/var_left
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 4
+            DECIMALS 2
+            PERIOD_WIDTH 4
+            LED_ROWS 0
+
+        END_GROUP
+        GROUP SVSON
+          SHOW_EQUAL 1.000000 sim/custom/switchers/ovhd/svs_on
+          HIDE
+          GROUP_OPEN
+          gen_rotary ground 2 2 2
+            POS 239.000000 1636.000000
+            IMAGE KONTUR/INFO/c_white
+            DATAREF 
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.500000 0.000000  0.500000 0.000000  0.000000 0.000000  0.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_rotary plus
+            POS 190.000000 1636.000000
+            IMAGE KONTUR/INFO/plus
+            DATAREF 
+            SHOW_GREATER 1.000000 sim/cockpit2/temperature/outside_air_temp_deg
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.500000 0.000000  0.500000 0.000000  0.000000 0.000000  0.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_LED M
+            POS 210.000000 1658.000000
+            IMAGE TYPE/info_type_1
+            DATAREF sim/cockpit2/gauges/indicators/mach_pilot
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 3
+            DECIMALS 2
+            PERIOD_WIDTH 4
+            LED_ROWS 0
+
+          gen_LED T
+            POS 219.000000 1636.000000
+            IMAGE TYPE/dig_type
+            DATAREF sim/cockpit2/temperature/outside_air_temp_deg
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 2
+            DECIMALS 0
+            PERIOD_WIDTH 0
+            LED_ROWS 0
+
+        END_GROUP
+        GROUP SVSOFF
+          SHOW_EQUAL 0.000000 sim/custom/switchers/ovhd/svs_on
+          HIDE
+          gen_rotary ground 2 2 2
+            POS 239.000000 1636.000000
+            IMAGE KONTUR/INFO/c_blue
+            DATAREF 
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.500000 0.000000  0.500000 0.000000  0.000000 0.000000  0.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_LED M
+            POS 210.000000 1658.000000
+            IMAGE TYPE/info_type_3
+            DATAREF sim/custom/switchers/ovhd/svs_on
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 3
+            DECIMALS 2
+            PERIOD_WIDTH 4
+            LED_ROWS 0
+
+          gen_LED T
+            POS 219.000000 1636.000000
+            IMAGE TYPE/blue_type
+            DATAREF sim/custom/switchers/ovhd/svs_on
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 2
+            DECIMALS 0
+            PERIOD_WIDTH 0
+            LED_ROWS 0
+
+        END_GROUP
+        GROUP VVI_RV_ON
+          SHOW_EQUAL 1.000000 sim/custom/switchers/ovhd/var_left
+          HIDE
+          GROUP_OPEN
+          GROUP blw780
+            SHOW_LESS 779.989990 sim/custom/kontur/radioalt
+            HIDE
+            gen_rotary ground 2 2
+              POS 248.000000 1615.000000
+              IMAGE KONTUR/INFO/mps_white
+              DATAREF 
+              HIDE
+              LIGHT_MODE GLASS_TRANS_AUOTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.500000 0.000000  0.500000 0.000000  0.000000 0.000000  0.000000 0.000000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 1
+              ROTARY_TYPE NO_CLICK
+              CLICK_RADIUS 0.000000
+              CLICK_RADIUS_DY 0.000000
+              OFFSET 0.000000
+              STEP1 1.000000
+              STEP2 1.000000
+              CURSOR DEFAULT
+              CLICK_DX 0
+              CLICK_DY 0
+
+            gen_LED VVI
+              POS 204.000000 1614.000000
+              IMAGE TYPE/info_type_1
+              DATAREF sim/custom/kontur/vvi_rv
+              HIDE
+              LIGHT_MODE GLASS_TRANS_AUOTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 4
+              DECIMALS 2
+              PERIOD_WIDTH 4
+              LED_ROWS 0
+
+          END_GROUP
+          GROUP abv780
+            SHOW_GREATER 780.000000 sim/custom/kontur/radioalt
+            HIDE
+            gen_rotary ground 2 2
+              POS 248.000000 1615.000000
+              IMAGE KONTUR/INFO/mps_blue
+              DATAREF 
+              HIDE
+              LIGHT_MODE GLASS_TRANS_AUOTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.500000 0.000000  0.500000 0.000000  0.000000 0.000000  0.000000 0.000000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 1
+              ROTARY_TYPE NO_CLICK
+              CLICK_RADIUS 0.000000
+              CLICK_RADIUS_DY 0.000000
+              OFFSET 0.000000
+              STEP1 1.000000
+              STEP2 1.000000
+              CURSOR DEFAULT
+              CLICK_DX 0
+              CLICK_DY 0
+
+            gen_LED VVI
+              POS 204.000000 1614.000000
+              IMAGE TYPE/info_type_3
+              DATAREF sim/custom/kontur/vvi_rv
+              HIDE
+              LIGHT_MODE GLASS_TRANS_AUOTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 4
+              DECIMALS 2
+              PERIOD_WIDTH 4
+              LED_ROWS 0
+
+          END_GROUP
+        END_GROUP
+        GROUP VVI_RV_OFF
+          SHOW_EQUAL 0.000000 sim/custom/switchers/ovhd/var_left
+          HIDE
+          gen_rotary ground 2 2
+            POS 248.000000 1615.000000
+            IMAGE KONTUR/INFO/mps_blue
+            DATAREF 
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.500000 0.000000  0.500000 0.000000  0.000000 0.000000  0.000000 0.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          gen_LED VVI
+            POS 204.000000 1614.000000
+            IMAGE TYPE/info_type_3
+            DATAREF sim/custom/kontur/vvi_rv
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 4
+            DECIMALS 2
+            PERIOD_WIDTH 4
+            LED_ROWS 0
+
+        END_GROUP
+        gen_rotary ground
+          POS 298.000000 1726.000000
+          IMAGE KONTUR/INFO/green
+          DATAREF 
+          SHOW_EQUAL 1.000000 sim/flightmodel/failures/onground_any
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        GROUP TAWS_ON
+          SHOW_LESS 3.000000 sim/custom/taws/mode_set
+          SHOW_GREATER 1.000000 sim/custom/taws/mode_set
+          HIDE
+          GROUP_OPEN
+          gen_rotary takeoff
+            POS 216.000000 1592.500000
+            IMAGE KONTUR/INFO/mode_gr
+            DATAREF 
+            HIDE
+            LIGHT_MODE GLASS_AUTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            ROTARY_TYPE NO_CLICK
+            CLICK_RADIUS 0.000000
+            CLICK_RADIUS_DY 0.000000
+            OFFSET 0.000000
+            STEP1 1.000000
+            STEP2 1.000000
+            CURSOR DEFAULT
+            CLICK_DX 0
+            CLICK_DY 0
+
+          GROUP Flying
+            SHOW_EQUAL 0.000000 sim/flightmodel/failures/onground_any
+            HIDE
+            GROUP_OPEN
+            gen_rotary flying
+              POS 217.000000 1592.500000
+              IMAGE KONTUR/INFO/mode_fl
+              DATAREF 
+              SHOW_LESS 0.740000 sim/flightmodel2/controls/flap_handle_deploy_ratio
+              HIDE
+              LIGHT_MODE GLASS_AUTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 1
+              ROTARY_TYPE NO_CLICK
+              CLICK_RADIUS 0.000000
+              CLICK_RADIUS_DY 0.000000
+              OFFSET 0.000000
+              STEP1 1.000000
+              STEP2 1.000000
+              CURSOR DEFAULT
+              CLICK_DX 0
+              CLICK_DY 0
+
+          END_GROUP
+          GROUP Landing
+            SHOW_EQUAL 0.000000 sim/flightmodel/failures/onground_any
+            HIDE
+            GROUP_OPEN
+            gen_rotary landing
+              POS 218.000000 1592.500000
+              IMAGE KONTUR/INFO/mode_ld
+              DATAREF 
+              SHOW_GREATER 0.750000 sim/flightmodel2/controls/flap_handle_deploy_ratio
+              HIDE
+              LIGHT_MODE GLASS_AUTO
+              LIGHT_RHEOSTAT 14
+              BUS_SRC 1
+              KEY_FRAME 0.000000 0.000000 1.000000
+              KEY_FRAME 1.000000 1.000000
+              DIGITS 1
+              ROTARY_TYPE NO_CLICK
+              CLICK_RADIUS 0.000000
+              CLICK_RADIUS_DY 0.000000
+              OFFSET 0.000000
+              STEP1 1.000000
+              STEP2 1.000000
+              CURSOR DEFAULT
+              CLICK_DX 0
+              CLICK_DY 0
+
+          END_GROUP
+        END_GROUP
+        gen_rotary TAWS_OFF
+          POS 219.000000 1591.000000
+          IMAGE KONTUR/INFO/no_taws
+          DATAREF 
+          SHOW_EQUAL 0.000000 sim/custom/taws/mode_set
+          HIDE
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.500000 0.000000  0.500000 0.000000  0.000000 0.000000  0.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary TAWS_OFF2
+          POS 219.000000 1591.000000
+          IMAGE KONTUR/INFO/no_taws
+          DATAREF 
+          SHOW_EQUAL 4.000000 sim/custom/taws/mode_set
+          HIDE
+          LIGHT_MODE GLASS_TRANS_AUOTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          CORNERS 0.500000 0.000000  0.500000 0.000000  0.000000 0.000000  0.000000 0.000000
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        GROUP CRS
+          HIDE
+          gen_LED CRSON
+            POS 215.000000 1570.000000
+            IMAGE TYPE/info_type_5
+            DATAREF sim/custom/kontur/crs_fl
+            SHOW_EQUAL 0.000000 sim/custom/kontur/crs_fl
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 4
+            DECIMALS 3
+            PERIOD_WIDTH 4
+            LED_ROWS 0
+
+          gen_LED CRSON2
+            POS 247.000000 1570.000000
+            IMAGE TYPE/info_type_5
+            DATAREF sim/custom/anim/RXP
+            SHOW_EQUAL 0.000000 sim/custom/kontur/crs_fl
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            DECIMALS 0
+            PERIOD_WIDTH 4
+            LED_ROWS 0
+
+          gen_LED CRSOFF2
+            POS 247.000000 1570.000000
+            IMAGE TYPE/dig_type_2
+            DATAREF sim/custom/anim/RXP
+            SHOW_EQUAL 1.000000 sim/custom/kontur/crs_fl
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            DECIMALS 0
+            PERIOD_WIDTH 4
+            LED_ROWS 0
+
+          gen_LED CRSOFF
+            POS 215.000000 1570.000000
+            IMAGE TYPE/dig_type_2
+            DATAREF sim/custom/kontur/crs_diff
+            SHOW_EQUAL 1.000000 sim/custom/kontur/crs_fl
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 4
+            DECIMALS 3
+            PERIOD_WIDTH 4
+            LED_ROWS 0
+
+        END_GROUP
+        GROUP GS
+          HIDE
+          gen_LED GSON
+            POS 215.000000 1544.000000
+            IMAGE TYPE/info_type_5
+            DATAREF sim/custom/kontur/gs_fl
+            SHOW_EQUAL 0.000000 sim/custom/kontur/gs_fl
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 4
+            DECIMALS 3
+            PERIOD_WIDTH 4
+            LED_ROWS 0
+
+          gen_LED GSON2
+            POS 247.000000 1544.000000
+            IMAGE TYPE/info_type_5
+            DATAREF sim/custom/anim/RXP
+            SHOW_EQUAL 0.000000 sim/custom/kontur/gs_fl
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            DECIMALS 0
+            PERIOD_WIDTH 4
+            LED_ROWS 0
+
+          gen_LED GSOFF2
+            POS 247.000000 1544.000000
+            IMAGE TYPE/dig_type_2
+            DATAREF sim/custom/anim/RXP
+            SHOW_EQUAL 1.000000 sim/custom/kontur/gs_fl
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 1
+            DECIMALS 0
+            PERIOD_WIDTH 5
+            LED_ROWS 0
+
+          gen_LED GSOFF
+            POS 215.000000 1544.000000
+            IMAGE TYPE/dig_type_2
+            DATAREF sim/custom/kontur/gs_diff
+            SHOW_EQUAL 1.000000 sim/custom/kontur/gs_fl
+            HIDE
+            LIGHT_MODE GLASS_TRANS_AUOTO
+            LIGHT_RHEOSTAT 14
+            BUS_SRC 1
+            CORNERS 0.000000 2.000000  0.000000 1.333333  -14.500000 1.333333  -14.500000 2.000000
+            KEY_FRAME 0.000000 0.000000 1.000000
+            KEY_FRAME 1.000000 1.000000
+            DIGITS 4
+            DECIMALS 3
+            PERIOD_WIDTH 4
+            LED_ROWS 0
+
+        END_GROUP
+        gen_rotary gear
+          POS 298.000000 1704.000000
+          IMAGE KONTUR/INFO/green
+          DATAREF 
+          SHOW_GREATER 0.700000 sim/custom/lights/gears_green_front
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary flaps
+          POS 298.000000 1682.000000
+          IMAGE KONTUR/INFO/green
+          DATAREF 
+          SHOW_GREATER 0.750000 sim/flightmodel2/controls/flap_handle_deploy_ratio
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary 760
+          POS 298.000000 1660.000000
+          IMAGE KONTUR/INFO/green
+          DATAREF 
+          SHOW_EQUAL 1013.000000 sim/custom/gauges/alt/vbe_press_left
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary LOC
+          POS 298.000000 1638.000000
+          IMAGE KONTUR/INFO/green
+          DATAREF 
+          SHOW_EQUAL 1.000000 sim/custom/kontur/crs_fl
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+        gen_rotary GS
+          POS 298.000000 1616.000000
+          IMAGE KONTUR/INFO/green
+          DATAREF 
+          SHOW_EQUAL 1.000000 sim/custom/kontur/gs_fl
+          HIDE
+          LIGHT_MODE GLASS_AUTO
+          LIGHT_RHEOSTAT 14
+          BUS_SRC 1
+          KEY_FRAME 0.000000 0.000000 1.000000
+          KEY_FRAME 1.000000 1.000000
+          DIGITS 1
+          ROTARY_TYPE NO_CLICK
+          CLICK_RADIUS 0.000000
+          CLICK_RADIUS_DY 0.000000
+          OFFSET 0.000000
+          STEP1 1.000000
+          STEP2 1.000000
+          CURSOR DEFAULT
+          CLICK_DX 0
+          CLICK_DY 0
+
+      END_GROUP
+    END_GROUP
+    gen_rotary bg_test
+      POS 275.000000 1562.000000
+      IMAGE KONTUR/bg_taws_test
+      DATAREF 
+      SHOW_EQUAL 99999.000000 sim/custom/kontur/left_info_page
+      HIDE
+      LIGHT_MODE GLASS_AUTO
+      LIGHT_RHEOSTAT 14
+      BUS_SRC 1
+      CORNERS 4.000000 25.000000  4.000000 11.000000  -19.142872 11.000000  -19.142872 25.000000
+      KEY_FRAME 0.000000 0.000000 1.000000
+      KEY_FRAME 1.000000 1.000000
+      DIGITS 1
+      ROTARY_TYPE NO_CLICK
+      CLICK_RADIUS 0.000000
+      CLICK_RADIUS_DY 0.000000
+      OFFSET 0.000000
+      STEP1 1.000000
+      STEP2 1.000000
+      CURSOR DEFAULT
+      CLICK_DX 0
+      CLICK_DY 0
+
+  END_GROUP
+  GROUP KONTUR_L_TEST
+    SHOW_GREATER 1.000000 sim/custom/kontur/left_test
+    HIDE
+    GROUP_OPEN
+    gen_rotary bg_test
+      POS 275.000000 1562.000000
+      IMAGE KONTUR/bg_test
+      DATAREF 
+      SHOW_GREATER 1.000000 sim/custom/kontur/left_test
+      HIDE
+      LIGHT_MODE GLASS_AUTO
+      LIGHT_RHEOSTAT 14
+      BUS_SRC 1
+      CORNERS -7.000000 25.000000  -7.000000 8.000000  -18.000000 8.000000  -18.000000 25.000000
+      KEY_FRAME 0.000000 0.000000 1.000000
+      KEY_FRAME 1.000000 1.000000
+      DIGITS 1
+      ROTARY_TYPE NO_CLICK
+      CLICK_RADIUS 0.000000
+      CLICK_RADIUS_DY 0.000000
+      OFFSET 0.000000
+      STEP1 1.000000
+      STEP2 1.000000
+      CURSOR DEFAULT
+      CLICK_DX 0
+      CLICK_DY 0
+
+    gen_rotary test_ok_1
+      POS 474.000000 1563.000000
+      IMAGE KONTUR/test_ok
+      DATAREF 
+      SHOW_GREATER 2.000000 sim/custom/kontur/left_test
+      HIDE
+      LIGHT_MODE GLASS_AUTO
+      LIGHT_RHEOSTAT 14
+      BUS_SRC 1
+      KEY_FRAME 0.000000 0.000000 1.000000
+      KEY_FRAME 1.000000 1.000000
+      DIGITS 1
+      ROTARY_TYPE NO_CLICK
+      CLICK_RADIUS 0.000000
+      CLICK_RADIUS_DY 0.000000
+      OFFSET 0.000000
+      STEP1 1.000000
+      STEP2 1.000000
+      CURSOR DEFAULT
+      CLICK_DX 0
+      CLICK_DY 0
+
+    gen_rotary test_ok_2
+      POS 474.000000 1535.000000
+      IMAGE KONTUR/test_ok
+      DATAREF 
+      SHOW_GREATER 3.000000 sim/custom/kontur/left_test
+      HIDE
+      LIGHT_MODE GLASS_AUTO
+      LIGHT_RHEOSTAT 14
+      BUS_SRC 1
+      KEY_FRAME 0.000000 0.000000 1.000000
+      KEY_FRAME 1.000000 1.000000
+      DIGITS 1
+      ROTARY_TYPE NO_CLICK
+      CLICK_RADIUS 0.000000
+      CLICK_RADIUS_DY 0.000000
+      OFFSET 0.000000
+      STEP1 1.000000
+      STEP2 1.000000
+      CURSOR DEFAULT
+      CLICK_DX 0
+      CLICK_DY 0
+
+    gen_rotary test_rad1
+      POS 129.000000 1563.000000
+      IMAGE KONTUR/test_rad1
+      DATAREF 
+      SHOW_GREATER 0.000000 sim/graphics/animation/sin_wave_2
+      HIDE
+      LIGHT_MODE GLASS_AUTO
+      LIGHT_RHEOSTAT 14
+      BUS_SRC 1
+      KEY_FRAME 0.000000 0.000000 1.000000
+      KEY_FRAME 1.000000 1.000000
+      DIGITS 1
+      ROTARY_TYPE NO_CLICK
+      CLICK_RADIUS 0.000000
+      CLICK_RADIUS_DY 0.000000
+      OFFSET 0.000000
+      STEP1 1.000000
+      STEP2 1.000000
+      CURSOR DEFAULT
+      CLICK_DX 0
+      CLICK_DY 0
+
+    gen_rotary test_rad2
+      POS 129.000000 1563.000000
+      IMAGE KONTUR/test_rad2
+      DATAREF 
+      SHOW_LESS 0.000000 sim/graphics/animation/sin_wave_2
+      HIDE
+      LIGHT_MODE GLASS_AUTO
+      LIGHT_RHEOSTAT 14
+      BUS_SRC 1
+      KEY_FRAME 0.000000 0.000000 1.000000
+      KEY_FRAME 1.000000 1.000000
+      DIGITS 1
+      ROTARY_TYPE NO_CLICK
+      CLICK_RADIUS 0.000000
+      CLICK_RADIUS_DY 0.000000
+      OFFSET 0.000000
+      STEP1 1.000000
+      STEP2 1.000000
+      CURSOR DEFAULT
+      CLICK_DX 0
+      CLICK_DY 0
+
+    gen_rotary test_gl
+      POS 280.500000 1427.000000
+      IMAGE KONTUR/test_gl
+      DATAREF 
+      SHOW_GREATER 5.000000 sim/custom/kontur/left_test
+      HIDE
+      LIGHT_MODE GLASS_AUTO
+      LIGHT_RHEOSTAT 14
+      BUS_SRC 1
+      CORNERS -7.000000 14.000000  -7.000000 8.000000  -27.000000 8.000000  -27.000000 14.000000
+      KEY_FRAME 0.000000 0.000000 1.000000
+      KEY_FRAME 1.000000 1.000000
+      DIGITS 1
+      ROTARY_TYPE NO_CLICK
+      CLICK_RADIUS 0.000000
+      CLICK_RADIUS_DY 0.000000
+      OFFSET 0.000000
+      STEP1 1.000000
+      STEP2 1.000000
+      CURSOR DEFAULT
+      CLICK_DX 0
+      CLICK_DY 0
+
+    gen_rotary test_ok_3
+      POS 474.000000 1507.000000
+      IMAGE KONTUR/test_ok
+      DATAREF 
+      SHOW_GREATER 4.000000 sim/custom/kontur/left_test
+      HIDE
+      LIGHT_MODE GLASS_AUTO
+      LIGHT_RHEOSTAT 14
+      BUS_SRC 1
+      KEY_FRAME 0.000000 0.000000 1.000000
+      KEY_FRAME 1.000000 1.000000
+      DIGITS 1
+      ROTARY_TYPE NO_CLICK
+      CLICK_RADIUS 0.000000
+      CLICK_RADIUS_DY 0.000000
+      OFFSET 0.000000
+      STEP1 1.000000
+      STEP2 1.000000
+      CURSOR DEFAULT
+      CLICK_DX 0
+      CLICK_DY 0
+
+  END_GROUP
+END_GROUP
+gen_rotary glass_kontur_l
+  POS 275.500000 1560.000000
+  IMAGE GLASS/glass1
+  DATAREF 
+  SHOW_EQUAL 1.000000 sim/custom/kontur/left_power
+  SIZE 1.030000
+  LIGHT_MODE GLASS_TRANS_AUOTO
+  LIGHT_RHEOSTAT 14
+  CORNERS 4.000000 25.000000  4.000000 11.000000  -32.000000 11.000000  -32.000000 25.000000
+  KEY_FRAME 0.000000 0.000000 1.000000
+  KEY_FRAME 1.000000 1.000000
+  DIGITS 1
+  ROTARY_TYPE NO_CLICK
+  CLICK_RADIUS 0.000000
+  CLICK_RADIUS_DY 0.000000
+  OFFSET 0.000000
+  STEP1 1.000000
+  STEP2 1.000000
+  CURSOR DEFAULT
+  CLICK_DX 0
+  CLICK_DY 0
+

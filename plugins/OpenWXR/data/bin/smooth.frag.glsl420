@@ -1,0 +1,22 @@
+#version 420
+
+uniform vec2 tex_sz;
+layout(binding = 0) uniform sampler2D tex;
+uniform float smooth_val;
+
+layout(location = 0) out vec4 color_out;
+
+void main()
+{
+    vec2 pos = gl_FragCoord.xy / tex_sz;
+    vec4 intens;
+    for (int i = -2; i <= 2; i++)
+    {
+        for (int j = -2; j <= 2; j++)
+        {
+            intens += texture(tex, vec2(pos.x + (float(i) * smooth_val), pos.y + (float(j) * smooth_val)));
+        }
+    }
+    color_out = intens / vec4(25.0);
+}
+

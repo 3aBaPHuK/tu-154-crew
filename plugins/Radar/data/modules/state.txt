@@ -1,0 +1,18 @@
+state = {
+    ['contextWindows'] = {
+        ['Radar'] = {
+            ['visible'] = false;
+            ['mode'] = {
+                [1] = 0;
+            };
+            ['position'] = {
+                [1] = 1243;
+                [2] = 471;
+                [3] = 471;
+                [4] = 530;
+            };
+        };
+    };
+    ['legacyPopups'] = {
+    };
+};

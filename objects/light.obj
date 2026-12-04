@@ -1,0 +1,182 @@
+I
+800
+OBJ
+
+TEXTURE 
+POINT_COUNTS 0 0 0 0
+#------------wings------------
+ANIM_begin
+	ANIM_show	-1	1	cust/t134/instruments/on_off_wings_lmp_sw
+	ANIM_hide	0	0	cust/t134/instruments/on_off_wings_lmp_sw
+ANIM_trans -4.496920 -0.052365 18.886700 -4.496920 -0.052365 18.886700 0.000000 0.000000 none
+ANIM_rotate 0.000000 1.000000 0.000000 0.000000 -85.000000 0.000000 1.000000 cust/t134/instruments/deploy_wing_lmp
+ANIM_trans 4.496920 0.052365 -18.886700 4.496920 0.052365 -18.886700 0.000000 0.000000 none
+#### #                                            R   G  B   Brt  dist. trn_LR  Up_Dn Fwd_Bwd  cone_W
+
+LIGHT_PARAM airplane_taxi_flare -4.378372 -0.062109 18.876472 0.00 0.00 -1.00 0.00 2.00
+LIGHT_PARAM airplane_taxi_glow -4.378372 -0.062109 18.876472 0.00 0.00 -1.00 0.00 1.00
+LIGHT_PARAM airplane_taxi_core -4.378372 -0.062109 18.876472 0.00 0.00 -1.00 0.00 0.50
+LIGHT_PARAM airplane_taxi_sp -4.378372 -0.062109 18.876472 1.00 0.77 0.56 0.00 120.00 0.98
+
+LIGHT_PARAM airplane_landing_flare -4.378372 -0.062109 18.876472 0.00 0.00 -1.00 2.00 2.00 
+LIGHT_PARAM airplane_landing_glow -4.378372 -0.062109 18.876472 0.00 0.00 -1.00 2.00 1.00 
+LIGHT_PARAM airplane_landing_core -4.378372 -0.062109 18.876472 0.00 0.00 -1.00 2.00 0.50
+LIGHT_PARAM airplane_landing_sp -4.378372 -0.062109 18.876472 1.00	0.72 0.30 2.00 250.00 0.98
+
+-- LIGHT_SPILL_CUSTOM -4.378372 -0.062109 18.876472 30 18 5  60  306   -0.13   -0.08   -0.89   0.98  cust134/lights/wings_RHlamp_param 
+#LIGHT_PARAM full_custom_halo -4.378372 -0.062109 18.876472 30 18 5 60 306 -0.13   -0.08   -0.89   0.975 
+###                                                                                   INDEX SIZE 
+-- LIGHT_PARAM airplane_generic_core -4.378372 -0.062109 18.876472    0	 0		-0.8	1	0.5
+-- LIGHT_PARAM airplane_generic_glow -4.378372 -0.062109 18.876472    0	-0.12	-1.2	1	0.2
+-- LIGHT_PARAM airplane_generic_flare -4.378372 -0.062109 18.876472   0	-1.8	-18		1	0.8
+ANIM_end
+ANIM_begin
+	ANIM_show	-1	1	cust/t134/instruments/on_off_wings_lmp_sw
+	ANIM_hide	0	0	cust/t134/instruments/on_off_wings_lmp_sw
+ANIM_trans 4.487920 -0.052365 18.886700 4.487920 -0.052365 18.886700 0.000000 0.000000 none
+ANIM_rotate 0.000000 1.000000 0.000000 0.000000 85.000000 0.000000 1.000000 cust/t134/instruments/deploy_wing_lmp
+ANIM_trans -4.487920 0.052365 -18.886700 -4.487920 0.052365 -18.886700 0.000000 0.000000 none
+
+LIGHT_PARAM airplane_taxi_flare 4.369404 -0.054942 18.875225 0.00 0.00 -1.00 0.00 2.00
+LIGHT_PARAM airplane_taxi_glow 4.369404 -0.054942 18.875225 0.00 0.00 -1.00 0.00 1.00
+LIGHT_PARAM airplane_taxi_core 4.369404 -0.054942 18.875225 0.00 0.00 -1.00 0.00 0.50
+LIGHT_PARAM airplane_taxi_sp 4.369404 -0.054942 18.875225 1.00 0.77 0.56 0.00 120.00 0.98
+
+LIGHT_PARAM airplane_landing_flare 4.369404 -0.054942 18.875225 0.00 0.00 -1.00 2.00 2.00 
+LIGHT_PARAM airplane_landing_glow 4.369404 -0.054942 18.875225 0.00 0.00 -1.00 2.00 1.00 
+LIGHT_PARAM airplane_landing_core 4.369404 -0.054942 18.875225 0.00 0.00 -1.00 2.00 0.50
+LIGHT_PARAM airplane_landing_sp 4.369404 -0.054942 18.875225 1.00	0.72 0.30 2.00 250.00 0.98
+
+-- LIGHT_SPILL_CUSTOM 4.369404 -0.054942 18.875225 30 18 5 60 306  0.13   -0.08   -0.89    0.975  cust134/lights/wings_LHlamp_param
+#LIGHT_PARAM full_custom_halo 4.369404 -0.054942 18.875225 30 18 5 60 306  0.13   -0.08   -0.89    0.98
+###                                                                               INDEX SIZE 
+-- LIGHT_PARAM airplane_generic_core 4.369404 -0.054942 18.875225   0	 0		-0.8	1	0.5
+-- LIGHT_PARAM airplane_generic_glow 4.369404 -0.054942 18.875225   0	-0.12	-1.2	1	0.2
+-- LIGHT_PARAM airplane_generic_flare 4.369404 -0.054942 18.875225	 0	-1.8	-18		1	0.8 
+ANIM_end
+#-----------fuse---------------
+
+ANIM_begin
+	ANIM_show	-1	1	cust/t134/instruments/on_off_fuse_lmp_sw
+	ANIM_hide	0	0	cust/t134/instruments/on_off_fuse_lmp_sw
+ANIM_trans 0.806568 0.377132 2.751930 0.806568 0.377132 2.751930 0.000000 0.000000 none
+ANIM_rotate 0.707107 0.707106 0.000000 0.000000 -90.000000 0.000000 1.000000 cust/t134/instruments/deploy_fuse_lmp
+ANIM_trans -0.806568 -0.377132 -2.751930 -0.806568 -0.377132 -2.751930 0.000000 0.000000 none
+-- LIGHT_SPILL_CUSTOM 0.876257 0.281917 2.734452 30 18 5 60 306 -0.13   -0.08   -0.89   0.975 
+
+LIGHT_PARAM airplane_taxi_flare 0.876257 0.281917 2.7344525 0.00 0.00 -1.00 0.00 2.00
+LIGHT_PARAM airplane_taxi_glow 0.876257 0.281917 2.734452 0.00 0.00 -1.00 0.00 1.00
+LIGHT_PARAM airplane_taxi_core 0.876257 0.281917 2.734452 0.00 0.00 -1.00 0.00 0.50
+LIGHT_PARAM airplane_taxi_sp 0.876257 0.281917 2.734452 1.00 0.77 0.56 0.00 120.00 0.95
+
+LIGHT_PARAM airplane_landing_flare 0.876257 0.281917 2.734452 0.00 0.00 -1.00 2.00 2.00
+LIGHT_PARAM airplane_landing_glow 0.876257 0.281917 2.734452 0.00 0.00 -1.00 2.00 1.00
+LIGHT_PARAM airplane_landing_core 0.876257 0.281917 2.734452 0.00 0.00 -1.00 2.00 0.50
+LIGHT_PARAM airplane_landing_sp 0.876257 0.281917 2.734452 1.00	0.72 0.30 2.00 250.00 0.95 
+
+-- cust134/lights/fuse_RHlamp_param  # -0.13
+#LIGHT_PARAM full_custom_halo 0.876257 0.281917 2.734452 30 18 5 60 306 -0.13   -0.08   -0.89   0.98
+###                                                                               INDEX SIZE 
+-- LIGHT_PARAM airplane_generic_core 0.876257 0.281917 2.734452    0	 0		-0.8	2	0.5
+-- LIGHT_PARAM airplane_generic_glow 0.876257 0.281917 2.734452    0	-0.12	-1.2	2	0.2
+-- LIGHT_PARAM airplane_generic_flare 0.876257 0.281917 2.734452	0	-1.8	-18		2	0.8
+ANIM_end
+ANIM_begin
+	ANIM_show	-1	1	cust/t134/instruments/on_off_fuse_lmp_sw
+	ANIM_hide	0	0	cust/t134/instruments/on_off_fuse_lmp_sw
+ANIM_trans -0.820668 0.380076 2.751930 -0.820668 0.380076 2.751930 0.000000 0.000000 none
+ANIM_rotate -0.707107 0.707107 0.000000 0.000000 90.000000 0.000000 1.000000 cust/t134/instruments/deploy_fuse_lmp
+ANIM_trans 0.820668 -0.380076 -2.751930 0.820668 -0.380076 -2.751930 0.000000 0.000000 none
+-- LIGHT_SPILL_CUSTOM -0.887847 0.286915 2.734642 30 18 5 60 306  0.13   -0.08   -0.89    0.975 cust134/lights/fuse_LHlamp_param # 0.13
+
+
+LIGHT_PARAM airplane_taxi_flare -0.887847 0.286915 2.734642 0.00 0.00 -1.00 0.00 2.00
+LIGHT_PARAM airplane_taxi_glow -0.887847 0.286915 2.734642 0.00 0.00 -1.00 0.00 1.00
+LIGHT_PARAM airplane_taxi_core -0.887847 0.286915 2.734642 0.00 0.00 -1.00 0.00 0.50
+LIGHT_PARAM airplane_taxi_sp -0.887847 0.286915 2.734642 1.00 0.77 0.56 0.00 120.00 0.95
+
+LIGHT_PARAM airplane_landing_flare -0.887847 0.286915 2.734642 0.00 0.00 -1.00 2.00 2.00
+LIGHT_PARAM airplane_landing_glow -0.887847 0.286915 2.734642 0.00 0.00 -1.00 2.00 1.00 
+LIGHT_PARAM airplane_landing_core -0.887847 0.286915 2.734642 0.00 0.00 -1.00 2.00 0.50
+LIGHT_PARAM airplane_landing_sp -0.887847 0.286915 2.734642 1.00 0.72 0.30 2.00 250.00 0.95
+
+#LIGHT_PARAM full_custom_halo -0.887847 0.286915 2.734642 30 18 5 60 306  0.13   -0.08   -0.89    0.98
+###                                                                                INDEX SIZE 
+-- LIGHT_PARAM airplane_generic_core -0.887847 0.286915 2.734642   0	 0		-0.8	2	0.5
+-- LIGHT_PARAM airplane_generic_glow -0.887847 0.286915 2.734642   0	-0.12	-1.2	2	0.2
+-- LIGHT_PARAM airplane_generic_flare -0.887847 0.286915 2.734642	0	-1.8	-18		2	0.8 
+ANIM_end
+#----------beacon-------------
+#LIGHT_PARAM airplane_beacon_rotate_sp -0.0097952867 0.083174601 10.496224  0.57  0.5   7.0  0.08715
+#LIGHT_PARAM airplane_beacon_rotate -0.0097952867 0.083174601 10.496224     0.57  0 #????
+#LIGHT_PARAM airplane_beacon_rotate_sp -0.012567755 2.9984128 10.894323   0.57  0.5 7.0  0.17364
+#LIGHT_PARAM airplane_beacon_rotate -0.012567755 2.9984128 10.894323     0.57  0.5
+#                                                                  I1 I2 I3 INDEX      SIZE  
+##LIGHT_PARAM airplane_strobe_omni -0.008186 -0.027967 10.52620      0  0  0    0      5.0
+##LIGHT_PARAM airplane_strobe_omni -0.008186 2.886970 10.905100      0  0  0    1      5.0
+#                                                                   SIZE  INDEX
+LIGHT_PARAM airplane_beacon_strobe_sp -0.0097952867 -0.060547113 10.496224 2.0   0     --7.0  0  
+LIGHT_PARAM	airplane_beacon_strobe -0.0097952867 -0.060547113 10.496224     0.7   0     --0.7  0
+LIGHT_PARAM	airplane_beacon_strobe_sp -0.012567755 2.9350224 10.894323   2.0   1
+LIGHT_PARAM	airplane_beacon_strobe  -0.012567755 2.9350224 10.894323    0.7   1
+#----------nav Lt---------
+-- ANIM_begin                                                 R   G    B   Brt dist. XX(курс)YY(продол)ZZ(vert)cone!
+	-- ANIM_trans_begin	sim/flightmodel2/misc/gforce_normal
+	-- ANIM_trans_key	0	5.4670601	0.63571	19.138731
+	-- ANIM_trans_key	2	5.4471798	0.63502002	19.138731
+	-- ANIM_trans_end
+	-- ANIM_rotate_begin	0	0	-1	sim/flightmodel2/misc/gforce_normal
+	-- ANIM_rotate_key	0	2.0001957
+	-- ANIM_rotate_key	2	-2.0001957
+	-- ANIM_rotate_end
+-- LIGHT_SPILL_CUSTOM 14.890491 0.052300051 24.741215 0   1    0   0.3  4     0       -1          0    0.5 cust134/lights/nav_light_right #
+
+-- #                                                                  SIZE      FOCUS
+-- LIGHT_PARAM airplane_nav_right_size 14.890491 0.052300051 24.741215 0.5       0.5
+-- #LIGHT_PARAM full_custom_halo 014.901338 0 24.739063   0     1    0  0.66  3  0  -1  0  1
+-- #                                                            R     G    B  A  INDEX    SIZE    X    Y    Z    W
+-- ANIM_end
+-- ANIM_begin
+	-- ANIM_trans_begin	sim/flightmodel2/misc/gforce_normal
+	-- ANIM_trans_key	0	-5.4958701	0.66566998	19.338848
+	-- ANIM_trans_key	2	-5.4588799	0.66308999	19.328588
+	-- ANIM_trans_end
+	-- ANIM_rotate_begin	0	0	-1	sim/flightmodel2/misc/gforce_normal
+	-- ANIM_rotate_key	0	-2.0001957
+	-- ANIM_rotate_key	2	2.0001957
+	-- ANIM_rotate_end
+-- LIGHT_SPILL_CUSTOM -14.886793 0.071307756 24.693214 1   0    0   0.3  4     0       -1          0    0.5 cust134/lights/nav_light_left #
+
+-- LIGHT_PARAM airplane_nav_left_size -14.886793 0.071307756 24.693214   0.5       0.5
+-- #LIGHT_PARAM full_custom_halo -14.904458 0 24.740671  1      0    0  0.66   3  0 -1 0 1
+-- #                                                                           A
+-- ANIM_end
+LIGHT_PARAM airplane_nav_tail_size -0.011211313 6.8425488 35.501968    0.55       0.74515
+#LIGHT_NAMED airplane_nav_tail -0.011211313 6.9862704 35.501968
+
+
+
+	ANIM_begin
+	ANIM_trans_begin	sim/flightmodel2/misc/gforce_normal
+	ANIM_trans_key	0	-5.4958701	0.66566998	19.338848
+	ANIM_trans_key	2	-5.4588799	0.66308999	19.328588
+	ANIM_trans_end
+	ANIM_rotate_begin	0	0	-1	sim/flightmodel2/misc/gforce_normal
+	ANIM_rotate_key	0	-2.0001957
+	ANIM_rotate_key	2	2.0001957
+	ANIM_rotate_end
+		LIGHT_PARAM airplane_nav_left_size -9.3909197 -0.59436643 5.3543587   0.5       0.5	
+		LIGHT_SPILL_CUSTOM -9.3909197 -0.59436643 5.3543587 2.53 2.4400001 2.2 1 0.16 0 -1 -0 0.92387953 cust134/lights/nav_light_left #
+	ANIM_end
+	ANIM_begin
+	ANIM_trans_begin	sim/flightmodel2/misc/gforce_normal
+	ANIM_trans_key	0	5.4670601	0.63571	19.138731
+	ANIM_trans_key	2	5.4471798	0.63502002	19.138731
+	ANIM_trans_end
+	ANIM_rotate_begin	0	0	-1	sim/flightmodel2/misc/gforce_normal
+	ANIM_rotate_key	0	2.0001957
+	ANIM_rotate_key	2	-2.0001957
+	ANIM_rotate_end
+        LIGHT_PARAM airplane_nav_right_size 9.4234314 -0.58341324 5.6024837 0.5       0.5
+		LIGHT_SPILL_CUSTOM 9.4234314 -0.58341324 5.6024837 2.53 2.4400001 2.2 1 0.16 0 -1 -0 0.92387953 cust134/lights/nav_light_right #
+	ANIM_end
